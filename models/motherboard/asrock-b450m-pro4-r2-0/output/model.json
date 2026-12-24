@@ -1,0 +1,18 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "body",
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "motherboard",
+    "version": "0.4.0"
+  }
+}

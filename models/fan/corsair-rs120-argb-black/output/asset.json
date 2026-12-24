@@ -1,0 +1,3370 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "corsair-rs120-argb-120mm-pwm-fan-black",
+  "identity": {
+    "manufacturer": "Corsair",
+    "model": "RS120 ARGB 120mm PWM Fan - Black",
+    "revision": "CO-9050180-WW"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_spec",
+      "file": "resources/product.html",
+      "locator": "Exact Corsair product page, CO-9050180-WW. Black, single pack. Specifications, dimensions, technical specifications, package contents and connector descriptions.",
+      "url": "https://www-corsair-com.translate.goog/us/en/p/case-fans/co-9050180-ww/rs120-argb-120mm-pwm-fan-co-9050180-ww?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
+      "license": "restricted"
+    },
+    {
+      "id": "guide",
+      "kind": "manufacturer_manual",
+      "file": "resources/guide.html",
+      "locator": "Corsair quick start guide for RS ARGB Series, including the RS120 model. Installation, wiring, airflow FAQ and power ratings.",
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs-argb-series/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
+      "license": "restricted"
+    },
+    {
+      "id": "intake",
+      "kind": "manufacturer_photo",
+      "file": "resources/intake.png",
+      "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-4.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
+      "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "exhaust",
+      "kind": "manufacturer_photo",
+      "file": "resources/exhaust.png",
+      "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-8.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
+      "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
+      "view": "back",
+      "license": "restricted"
+    },
+    {
+      "id": "edge-left",
+      "kind": "manufacturer_photo",
+      "file": "resources/edge-left.png",
+      "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-2.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
+      "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "edge-right",
+      "kind": "manufacturer_photo",
+      "file": "resources/edge-right.png",
+      "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-6.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
+      "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "contents",
+      "kind": "manufacturer_photo",
+      "file": "resources/contents.png",
+      "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-10.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
+      "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "dimension-drawing",
+      "kind": "manufacturer_drawing",
+      "file": "resources/dimension-drawing.png",
+      "locator": "Corsair 120 mm × 120 mm × 25 mm fan-envelope diagram from the exact product page.",
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/v1719009901/products/Fans/base-rs-argb-series-config/content/120/Image_Dimensions_RS120_ARGB_Black.png",
+      "license": "restricted"
+    },
+    {
+      "id": "pwm-input",
+      "kind": "manufacturer_illustration",
+      "file": "resources/pwm-input.png",
+      "locator": "Exact series quick-start guide, figure for the four-position PWM connection to the motherboard and daisy-chained fans.",
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_RGB_Fans_Connecting_PWM_10.width-2160.png",
+      "license": "restricted"
+    },
+    {
+      "id": "pwm-chain",
+      "kind": "manufacturer_illustration",
+      "file": "resources/pwm-chain.png",
+      "locator": "RS ARGB quick-start guide, PWM wires for adjacent fans.",
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_PWM.width-2160.png",
+      "license": "restricted"
+    },
+    {
+      "id": "argb-ends",
+      "kind": "manufacturer_photo",
+      "file": "resources/argb-ends.png",
+      "locator": "CO-9050180-WW Corsair gallery photograph 13, black 5 V ARGB input and exposed male pass-through.",
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_13.png",
+      "license": "restricted"
+    },
+    {
+      "id": "chain-diagram",
+      "kind": "manufacturer_illustration",
+      "file": "resources/chain-diagram.png",
+      "locator": "RS ARGB quick-start guide, separate lighting daisy-chain with male and female plugs on each fan.",
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_ARGB.width-2160.png",
+      "license": "restricted"
+    },
+    {
+      "id": "pwm-coupling",
+      "kind": "manufacturer_photo",
+      "file": "resources/pwm-coupling.png",
+      "locator": "Exact CO-9050180-WW press gallery image 04. At [500,590,985,810] px, the black PWM output carries four wires and its loop returns to the input backshell. Terminal metal is occluded in the shown coupled pose.",
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_04.png",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    },
+    "depth": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    },
+    "thickness": {
+      "value": 25,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    },
+    "envelopeX": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    },
+    "envelopeY": {
+      "value": 25,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    },
+    "envelopeZ": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "dimension-drawing",
+        "product"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "MOUNT_NW",
+      "nodeName": "interface:MOUNT_NW",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "intake",
+        "dimension-drawing"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "dimension-drawing"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.359,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.259,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "dimension-drawing"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          25,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_NE",
+      "nodeName": "interface:MOUNT_NE",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "intake",
+        "dimension-drawing"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "dimension-drawing"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.359,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.259,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "dimension-drawing"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          112.5,
+          25,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_SW",
+      "nodeName": "interface:MOUNT_SW",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "intake",
+        "dimension-drawing"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "dimension-drawing"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.359,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.259,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "dimension-drawing"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          25,
+          112.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_SE",
+      "nodeName": "interface:MOUNT_SE",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "intake",
+        "dimension-drawing"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "intake",
+            "dimension-drawing",
+            "intake",
+            "dimension-drawing"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "dimension-drawing"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.359,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.259,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "dimension-drawing"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "intake"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          112.5,
+          25,
+          112.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "dimension-drawing"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PWM_IN",
+      "nodeName": "interface:PWM_IN",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-input",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "guide",
+        "pwm-input",
+        "pwm-coupling"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ],
+          "locator": "Nominal keyed four-position PWM path. Hidden contact population, crimp geometry and the tach routing of the pass-through are unresolved."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ],
+          "locator": "Nominal keyed four-position PWM path. Hidden contact population, crimp geometry and the tach routing of the pass-through are unresolved."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "two asymmetrically placed longitudinal guides on the PWM connector wall",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "guide",
+          "pwm-input",
+          "pwm-coupling",
+          "pwm-input",
+          "guide",
+          "pwm-chain"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "pwm-chain"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.64,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 5.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.84,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.23,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideLeft",
+            "value": 3.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideRight",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "noseWidth",
+            "value": 10.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "noseDepth",
+            "value": 4.52,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "noseLength",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideWidth",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideRise",
+            "value": 0.63,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideSide",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -63,
+          4.4,
+          73
+        ],
+        "quaternion": [
+          -0.4999999999999999,
+          -0.5,
+          0.5000000000000001,
+          0.5
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PWM_OUT",
+      "nodeName": "interface:PWM_OUT",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-output",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "guide",
+        "pwm-input",
+        "pwm-coupling"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ],
+          "locator": "Nominal keyed four-position PWM path. Hidden contact population, crimp geometry and the tach routing of the pass-through are unresolved."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "guide",
+            "pwm-input",
+            "pwm-coupling"
+          ],
+          "locator": "Nominal keyed four-position PWM path. Hidden contact population, crimp geometry and the tach routing of the pass-through are unresolved."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "two asymmetrically placed longitudinal guides on the PWM connector wall",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "guide",
+          "pwm-input",
+          "pwm-coupling",
+          "pwm-input",
+          "guide",
+          "pwm-chain",
+          "pwm-coupling"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "pwm-chain"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 12.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 7.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.64,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.84,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.23,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideLeft",
+            "value": 3.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideRight",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "openingWidth",
+            "value": 10.61,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "openingDepth",
+            "value": 4.99,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "wellDepth",
+            "value": 7.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideWidth",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideRise",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "guideSide",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "pwm-input"
+            ]
+          },
+          {
+            "name": "slotCutLength",
+            "value": 4.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "pwm-coupling"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -63,
+          4.4,
+          84.5
+        ],
+        "quaternion": [
+          -0.4999999999999999,
+          -0.5,
+          0.5000000000000001,
+          0.5
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "ARGB_IN",
+      "nodeName": "interface:ARGB_IN",
+      "label": "argb-5v-3pin",
+      "family": "argb-5v-3pin",
+      "component": "argb-input",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "guide",
+        "argb-ends"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "guide",
+            "argb-ends"
+          ],
+          "locator": "Nominal three mating sleeves at positions 1, 2 and 4, with site 3 blank. The interiors are not visible in the manufacturer photo."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "guide",
+            "argb-ends"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            3
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "guide",
+            "argb-ends"
+          ]
+        },
+        "modeledCount": 3,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "guide",
+            "argb-ends"
+          ],
+          "locator": "Nominal three mating sleeves at positions 1, 2 and 4, with site 3 blank. The interiors are not visible in the manufacturer photo."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "1/2/4 populated with a closed position 3 from the marked arrow end",
+        "status": "verified",
+        "sourceIds": [
+          "guide",
+          "argb-ends",
+          "argb-ends",
+          "guide",
+          "pwm-chain"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "pwm-chain"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "pinDiameter",
+            "value": 0.66,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "wellDiameter",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "lipDiameter",
+            "value": 1.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "barrelBore",
+            "value": 0.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 5.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "contactInset",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowOffset",
+            "value": 3.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowHeight",
+            "value": 0.14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowWidth",
+            "value": 1.06,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowLength",
+            "value": 2.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowRear",
+            "value": 3.37,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowHead",
+            "value": 1.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowStem",
+            "value": 0.49,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripCount",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripSpan",
+            "value": 8.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripWidth",
+            "value": 0.28,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripPitch",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripForward",
+            "value": 5.98,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripRelief",
+            "value": 0.16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarWidth",
+            "value": 8.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarDepth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarLength",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -63,
+          4.4,
+          108.5
+        ],
+        "quaternion": [
+          -0.4999999999999999,
+          -0.5,
+          0.5000000000000001,
+          0.5
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "ARGB_THRU",
+      "nodeName": "interface:ARGB_THRU",
+      "label": "argb-5v-3pin",
+      "family": "argb-5v-3pin",
+      "component": "argb-output",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "guide",
+        "argb-ends"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "verified",
+          "sourceIds": [
+            "guide",
+            "argb-ends",
+            "argb-ends",
+            "guide",
+            "pwm-chain"
+          ]
+        },
+        "positions": {
+          "value": 4,
+          "status": "verified",
+          "sourceIds": [
+            "guide",
+            "argb-ends",
+            "argb-ends",
+            "guide",
+            "pwm-chain"
+          ]
+        },
+        "populated": {
+          "value": 3,
+          "status": "verified",
+          "sourceIds": [
+            "guide",
+            "argb-ends",
+            "argb-ends",
+            "guide",
+            "pwm-chain"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            3
+          ],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "guide",
+            "argb-ends",
+            "argb-ends",
+            "guide",
+            "pwm-chain"
+          ]
+        },
+        "modeledCount": 3,
+        "pin1": {
+          "localMm": [
+            -3.81,
+            2.375,
+            0
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "argb-ends",
+            "guide"
+          ],
+          "locator": "Arrow at the occupied end position in the connector close-up. Installation step 5 assigns that arrow to +5 V."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "1/2/4 populated with a closed position 3 from the marked arrow end",
+        "status": "verified",
+        "sourceIds": [
+          "guide",
+          "argb-ends",
+          "argb-ends",
+          "guide",
+          "pwm-chain"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "pwm-chain"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "pinDiameter",
+            "value": 0.66,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "wellDiameter",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "lipDiameter",
+            "value": 1.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "barrelBore",
+            "value": 0.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 5.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "contactInset",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "shoulderDepth",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "shoulderWidth",
+            "value": 9.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "shoulderHeight",
+            "value": 3.32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "shoulderRadius",
+            "value": 0.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "pinProjection",
+            "value": 4.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "grooveWidth",
+            "value": 0.21,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "grooveDepth",
+            "value": 0.34,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.35,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowHeight",
+            "value": 0.14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowLength",
+            "value": 2.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowWidth",
+            "value": 1.06,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowOffset",
+            "value": 3.81,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowRear",
+            "value": 3.37,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowHead",
+            "value": 1.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "arrowStem",
+            "value": 0.49,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripCount",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripSpan",
+            "value": 8.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripWidth",
+            "value": 0.28,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripPitch",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripForward",
+            "value": 5.98,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.22,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "gripRelief",
+            "value": 0.16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarWidth",
+            "value": 8.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarDepth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          },
+          {
+            "name": "collarLength",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "argb-ends"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -63,
+          4.4,
+          120
+        ],
+        "quaternion": [
+          -0.4999999999999999,
+          -0.5,
+          0.5000000000000001,
+          0.5
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "pwm-chain"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_1",
+      "nodeName": "interface:CASE_SCREWS_1",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "contents",
+        "guide"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "contents"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "threadHeight",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_2",
+      "nodeName": "interface:CASE_SCREWS_2",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "contents",
+        "guide"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "contents"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "threadHeight",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          12,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_3",
+      "nodeName": "interface:CASE_SCREWS_3",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "contents",
+        "guide"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "contents"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "threadHeight",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          24,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_4",
+      "nodeName": "interface:CASE_SCREWS_4",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "contents",
+        "guide"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "contents",
+            "guide",
+            "contents",
+            "guide"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "contents"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "threadHeight",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "contents"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          36,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "contents"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "accessories": [
+    {
+      "id": "case-screws",
+      "label": "4 × Short fan mounting screw",
+      "members": [
+        "CASE_SCREWS_1",
+        "CASE_SCREWS_2",
+        "CASE_SCREWS_3",
+        "CASE_SCREWS_4"
+      ],
+      "glb": "output/accessories/case-screws.glb",
+      "sha256": "a5f83f59759367faa627c5071a4d3471ade6cdff47c12ae9e373097bd0c90b04"
+    }
+  ]
+}

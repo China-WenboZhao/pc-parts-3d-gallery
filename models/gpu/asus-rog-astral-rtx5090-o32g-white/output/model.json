@@ -1,0 +1,32 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "body",
+      "features",
+      "rear-shield",
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "gpu",
+    "version": "0.1.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -9.9,
+      -9.83,
+      -4.6
+    ],
+    "max": [
+      356.6,
+      69.78,
+      151.107
+    ]
+  }
+}

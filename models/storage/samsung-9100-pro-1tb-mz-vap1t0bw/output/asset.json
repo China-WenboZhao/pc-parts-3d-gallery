@@ -1,0 +1,873 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "samsung-9100-pro-1tb-mz-vap1t0bw",
+  "identity": {
+    "manufacturer": "Samsung",
+    "model": "9100 PRO 1TB (MZ-VAP1T0BW)",
+    "revision": "MZ-VAP1T0BW"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "title": "9100 PRO 1TB (MZ-VAP1T0BW) product specifications",
+      "file": "resources/product.html",
+      "locator": "Selected model, gallery, host interface, capacity and dimensions.",
+      "url": "https://www.samsung.com/uk/memory-storage/nvme-ssd/9100-pro-1tb-nvme-pcie-gen-5-mz-vap1t0bw/",
+      "license": "restricted"
+    },
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_manual",
+      "title": "9100 PRO 1TB (MZ-VAP1T0BW) documentation",
+      "file": "resources/datasheet.pdf",
+      "locator": "Model lineup, technical specifications or physical installation. MZ-VAP1T0BW is identified by the SKU product page.",
+      "url": "https://downloadcenter.samsung.com/content/UM/202512/20251203103717377/Samsung_NVMe_SSD_9100_PRO_Datasheet_Rev.2.0.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "label-face",
+      "kind": "manufacturer_photo",
+      "title": "9100 PRO 1TB (MZ-VAP1T0BW) gallery 0",
+      "file": "resources/label-face.png",
+      "locator": "Full label face, capacity and M-key visible.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-549094578?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "reverse-face",
+      "kind": "manufacturer_photo",
+      "title": "9100 PRO 1TB (MZ-VAP1T0BW) gallery 1",
+      "file": "resources/reverse-face.png",
+      "locator": "Flat reverse elevation. This gallery is registered on the underside.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-545203217?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "perspective",
+      "kind": "manufacturer_photo",
+      "title": "9100 PRO 1TB (MZ-VAP1T0BW) gallery 2",
+      "file": "resources/perspective.png",
+      "locator": "Perspective of the populated face showing package relief and contact tongue.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-549094579?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "pcisig-m2",
+      "kind": "standard",
+      "title": "PCI Express M.2 Specification Revision 1.0",
+      "file": "resources/pcisig-m2.pdf",
+      "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 80,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "label-face",
+        "pcisig-m2",
+        "product"
+      ]
+    },
+    "depth": {
+      "value": 22,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "label-face",
+        "pcisig-m2",
+        "product"
+      ]
+    },
+    "thickness": {
+      "value": 0.78,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "perspective"
+      ]
+    },
+    "envelopeX": {
+      "value": 80.15,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face",
+        "reverse-face"
+      ]
+    },
+    "envelopeY": {
+      "value": 2.38,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face",
+        "reverse-face"
+      ]
+    },
+    "envelopeZ": {
+      "value": 22.15,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face",
+        "reverse-face"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "M2-EDGE",
+      "nodeName": "interface:M2-EDGE",
+      "label": "M-key module edge",
+      "family": "m2",
+      "component": "module-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "pcisig-m2",
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "product",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "positions": {
+          "value": 75,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "product",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "populated": {
+          "value": 67,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "product",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 37,
+              "numbering": "column_major"
+            },
+            {
+              "firstPosition": 75,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "product",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "modeledCount": 67,
+        "pin1": {
+          "localMm": [
+            0.02499999999999991,
+            0.395,
+            -9.25
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2"
+          ],
+          "locator": "Outer top finger on the long field, on the opposite side from the short M-key lobe. Match key to figure 19."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "m2-key-m",
+        "status": "verified",
+        "sourceIds": [
+          "label-face",
+          "reverse-face",
+          "pcisig-m2",
+          "product",
+          "label-face",
+          "reverse-face",
+          "perspective",
+          "pcisig-m2"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "rowSpan",
+            "value": 18.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyGap",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "faceThickness",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "upperReach",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerReach",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 19.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyOffset",
+            "value": 6.125,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "setback",
+            "value": 0.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "film",
+            "value": 0.01,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bevelRun",
+            "value": 0.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.25,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "bevelDrop",
+            "value": 0.10919,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.03,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "noseCorner",
+            "value": 0.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          78.75,
+          -0.39,
+          11
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RETENTION",
+      "nodeName": "interface:RETENTION",
+      "label": "Open M.2 retention seat",
+      "family": "m2-module-retention",
+      "component": "retention-seat",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "pcisig-m2"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "reverse-face",
+            "pcisig-m2",
+            "label-face",
+            "reverse-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "cutRadius",
+            "value": 1.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padRadius",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "edgeFilm",
+            "value": 0.015,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "topRadius",
+            "value": 2.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerExtension",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "pcbThickness",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          -0.78,
+          11
+        ],
+        "quaternion": [
+          0.7071067811865476,
+          0,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "retail-model",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "retail-model",
+      "value": "MZ-VAP1T0BW",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ],
+      "locator": "Product name and exact capacity selected in the manufacturer gallery and specifications."
+    },
+    {
+      "id": "capacity",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "capacity",
+      "value": "1TB",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "label-face"
+      ],
+      "locator": "Product specifications and front label."
+    },
+    {
+      "id": "host-interface",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "host-interface",
+      "value": "PCIe 5.0 x4, NVMe 2.0",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Product specifications, Interface."
+    },
+    {
+      "id": "form-factor",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "form-factor",
+      "value": "M.2 2280",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Specifications, Form Factor."
+    },
+    {
+      "id": "published-dimensions-mm",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "published-dimensions-mm",
+      "value": [
+        80.15,
+        22.15,
+        2.38
+      ],
+      "status": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "SKU product page, Dimension (WxHxD); length, width, height."
+    },
+    {
+      "id": "physical-contact-count",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "physical-contact-count",
+      "value": {
+        "front": 34,
+        "reverse": 33
+      },
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "pcisig-m2"
+      ],
+      "locator": "Two complete visible fields keyed at positions 59–66; opposite sides have staggered numbering."
+    },
+    {
+      "id": "retention",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "retention",
+      "value": "One open end seat. Motherboard supplies the retainer.",
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "pcisig-m2"
+      ],
+      "locator": "Module-end plated cutout in both exact gallery faces and nominal PCI-SIG open retention diameter."
+    },
+    {
+      "id": "factory-heatsink",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "factory-heatsink",
+      "value": false,
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "perspective"
+      ],
+      "locator": "Exact bare card has a face label over packages and no separate metal heat sink."
+    },
+    {
+      "id": "host-clearance-mm",
+      "subject": "9100 PRO 1TB (MZ-VAP1T0BW)",
+      "predicate": "host-clearance-mm",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "datasheet",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "The exact host socket, pad and cooler determine the free gap."
+    },
+    {
+      "id": "corner-opening-function",
+      "subject": "Two columns of five plated openings",
+      "predicate": "corner-opening-function",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "datasheet"
+      ],
+      "locator": "Clear centers in both faces near label-face x=119/138, y=708–777. Their electrical or mating function and factory drill/plating dimensions are undocumented. Diameters are photo estimates."
+    },
+    {
+      "id": "exposed-package-heights",
+      "subject": "Two bodies in the component-side margin",
+      "predicate": "exposed-package-heights",
+      "value": {
+        "IC": 0.65,
+        "endCappedBody": 0.82,
+        "endCaps": 0.84
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "datasheet"
+      ],
+      "locator": "Heights in mm. The label-face boxes locate the IC near (1117,449) and the capped part near (766,446). The angled view shows their sidewalls. Datasheet p. 3 dimensions the overall module only."
+    },
+    {
+      "id": "retention-axis",
+      "subject": "RETENTION",
+      "predicate": "retention-axis",
+      "value": "Nominal screw axis at (0,11) mm in board X/Z. The lower land extends a nominal 4 mm inboard from the end.",
+      "status": "verified",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "reverse-face"
+      ],
+      "locator": "Fig. 19 p. 42 and both exact face photos. The half-land has an inboard bounding-box midpoint 2 mm from the screw axis, which the generic centering check flags. Both faces show a thin inner rim and five surface marks; their depth is unresolved."
+    },
+    {
+      "id": "insertion-bevel",
+      "subject": "M2-EDGE",
+      "predicate": "insertion-bevel",
+      "value": 0.3,
+      "status": "estimated",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "Fig. 15 p. 38 gives a nominal 0.30 mm bevel run. The full-thickness laminate stops at x=79.70 mm and the modeled bevel continues to the x=80.00 mm tip. The outline check compares tip vertices to the laminate footprint."
+    },
+    {
+      "id": "m-key-profile",
+      "subject": "M2-EDGE",
+      "predicate": "nominal-mating-profile-mm",
+      "value": {
+        "tongueWidth": 19.85,
+        "keyWidth": 1.2,
+        "keyCenterFromMidline": 6.125,
+        "keyDepth": 3.5
+      },
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "reverse-face"
+      ],
+      "locator": "PCI-SIG Fig. 16 p. 39, Table 4 p. 40 (key M), and Fig. 19 p. 42 give the width, offset and full-radius root. The same banks flank open rows 694–715 at x=1465 and 1487 in label-face. Their photographed boundaries differ from the projected nominal datums by up to about 3 px. Exact factory dimensions of this sample are unknown."
+    },
+    {
+      "id": "controller-lid-step",
+      "subject": "Silver-lidded package nearest M2-EDGE",
+      "predicate": "lid-step-mm",
+      "value": 0.2,
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "datasheet"
+      ],
+      "locator": "Label-face shows the long diagonal from (1389,462) to (1407,480) over an exposed black corner. Perspective shows the thin bright edge above the black carrier at the right side. Modeled carrier top 1.27 mm and lid top 1.47 mm from the PCB. Samsung datasheet p. 3 dimensions the complete module. The lid step, hidden stack and alloy are undocumented."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Corsair RS120",
+    "filters": [
+      {
+        "key": "color",
+        "label": "Color"
+      },
+      {
+        "key": "lighting",
+        "label": "Lighting"
+      }
+    ],
+    "variants": [
+      {
+        "job": "jobs/fan/corsair-rs120-argb-black",
+        "sku": "CO-9050180-WW",
+        "color": "Black",
+        "lighting": "ARGB"
+      },
+      {
+        "job": "jobs/fan/corsair-rs120-black",
+        "sku": "CO-9050188-WW",
+        "color": "Black",
+        "lighting": "Non-ARGB"
+      }
+    ]
+  }
+]

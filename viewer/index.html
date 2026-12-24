@@ -1,0 +1,71 @@
+<!doctype html>
+<html data-catalog="current-rebuilds.json" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>PC part model viewer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eaedef; color: #1e272c; font: 14px 'Segoe UI', Arial, sans-serif; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; height: 100dvh; }
+    #stage { position: relative; min-width: 0; overflow: hidden; background: radial-gradient(ellipse at 45% 40%, #fafbfc, #d4dadd); }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #note { position: absolute; bottom: 15px; left: 18px; color: #506168; pointer-events: none; }
+    aside { background: #fff; padding: 24px 22px; overflow: auto; border-left: 1px solid #d7dddf; }
+    small { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #5d696e; }
+    h1 { font-size: 21px; line-height: 1.15; margin: 8px 0 12px; word-break: break-word; }
+    label { display: block; font-weight: 600; margin: 18px 0 8px; }
+    select, button { font: inherit; }
+    select { width: 100%; padding: 8px; background: #fff; border: 1px solid #b7c1c5; border-radius: 5px; }
+    button { border: 1px solid #b6c0c5; background: #fff; color: #253239; border-radius: 5px; padding: 7px 10px; cursor: pointer; }
+    button:hover, button[aria-pressed=true] { background: #dae7e8; }
+    #controls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    dt { font-size: 12px; color: #59696f; margin-top: 10px; }
+    dd { margin: 2px 0; }
+    #case-options p, #case-summary p { margin: 6px 0; line-height: 1.4; }
+    summary { cursor: pointer; font-weight: 600; margin: 12px 0 8px; }
+    #contacts { max-height: 260px; overflow: auto; font: 12px ui-monospace, Menlo, monospace; white-space: pre; }
+    #status { color: #485d63; }
+    @media (max-width: 720px) { main { display: flex; flex-direction: column; } #stage { min-height: 58dvh; } aside { border: 0; } }
+  </style>
+  <script type="importmap">
+    {"imports": {"three": "../node_modules/three/build/three.module.js", "three/addons/": "../node_modules/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <main>
+    <section id="stage">
+      <canvas aria-label="Interactive part model"></canvas>
+      <span id="note">Drag to orbit · Scroll to zoom · Click a part to select its interface</span>
+    </section>
+    <aside>
+      <small>Model viewer</small>
+      <h1 id="title">No job selected</h1>
+      <p id="status" role="status">Open /viewer/?job=&lt;repository-relative job path&gt;</p>
+      <div id="model-choice" hidden>
+        <label for="model">Model</label>
+        <select id="model"><option value="">Main component</option></select>
+      </div>
+      <label for="view">View</label>
+      <select id="view"><option value="">Whole model</option></select>
+      <div id="controls">
+        <button id="whole">Whole part</button>
+        <button id="cables" aria-pressed="false" hidden>Hide supplied cables</button>
+        <button id="panels" aria-pressed="false" hidden>Hide panels</button>
+        <button id="isolate" aria-pressed="false" disabled>Isolate</button>
+        <button id="geometry" aria-pressed="false">Geometry only</button>
+      </div>
+      <label for="interfaces">Interface</label>
+      <select id="interfaces"><option value="">Whole part</option></select>
+      <section id="case-options"></section>
+      <details id="case-summary" hidden><summary>Mounts and clearances</summary><div></div></details>
+      <details id="product-facts" hidden><summary>Specifications</summary><div></div></details>
+      <details id="cable-kit" hidden><summary>Supplied cables</summary><div></div></details>
+      <dl id="info"></dl>
+      <div id="contacts"></div>
+    </aside>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "body",
+      "rear-shield",
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "gpu",
+    "version": "0.1.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -11.8,
+      -4,
+      0
+    ],
+    "max": [
+      320,
+      68,
+      151.6
+    ]
+  },
+  "cableNotes": {
+    "SYNC_TO_CARD": "One separately supplied ARGB synchronization cable, laid alongside the card.",
+    "SYNC_TO_MOTHERBOARD": "One separately supplied ARGB synchronization cable, laid alongside the card."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "jobs/case/corsair-frame-4500x-rs-r-argb-white": {
+    "prefix": "models/case/corsair-frame-4500x-rs-r-argb-white",
+    "state": "Reviewed",
+    "major": 8,
+    "thumbnail": "previews/case--corsair-frame-4500x-rs-r-argb-white-94f74455e-side.png"
+  },
+  "jobs/case/fractal-design-core-1100-black": {
+    "prefix": "models/case/fractal-design-core-1100-black",
+    "state": "Reviewed",
+    "major": 5,
+    "thumbnail": "previews/case--fractal-design-core-1100-black-fccea3075-side.png"
+  },
+  "jobs/case/jonsbo-nv10-black": {
+    "prefix": "models/case/jonsbo-nv10-black",
+    "state": "Reviewed",
+    "major": 3,
+    "thumbnail": "previews/case--jonsbo-nv10-black-fc527c9d0-side.png"
+  },
+  "jobs/cooler/sama-sm360-white": {
+    "prefix": "models/cooler/sama-sm360-white",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/cooler--sama-sm360-white-512909210-side.png"
+  },
+  "jobs/cooler/thermalright-peerless-assassin-120-se": {
+    "prefix": "models/cooler/thermalright-peerless-assassin-120-se",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/cooler--thermalright-peerless-assassin-120-se-40e17f27e-side.png"
+  },
+  "jobs/cooler/thermalright-axp120-x67": {
+    "prefix": "models/cooler/thermalright-axp120-x67",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/cooler--thermalright-axp120-x67-5a97231b0-side.png"
+  },
+  "jobs/cpu/amd-ryzen-7-9800x3d": {
+    "prefix": "models/cpu/amd-ryzen-7-9800x3d",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/cpu--amd-ryzen-7-9800x3d-1a2065b31-side.png"
+  },
+  "jobs/cpu/intel-core-ultra-5-250k-plus": {
+    "prefix": "models/cpu/intel-core-ultra-5-250k-plus",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/cpu--intel-core-ultra-5-250k-plus-e14152661-side.png"
+  },
+  "jobs/cpu/intel-core-i7-8700": {
+    "prefix": "models/cpu/intel-core-i7-8700",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/cpu--intel-core-i7-8700-398acd14d-side.png"
+  },
+  "jobs/fan/corsair-rs120-argb-black": {
+    "prefix": "models/fan/corsair-rs120-argb-black",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/fan--corsair-rs120-argb-black-693ea6891-side.png"
+  },
+  "jobs/fan/corsair-rs120-black": {
+    "prefix": "models/fan/corsair-rs120-black",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/fan--corsair-rs120-black-d268f2891-side.png"
+  },
+  "jobs/fan/thermalright-tl-c12r-s": {
+    "prefix": "models/fan/thermalright-tl-c12r-s",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/fan--thermalright-tl-c12r-s-7b0cfe5d5-side.png"
+  },
+  "jobs/gpu/asus-rog-astral-rtx5090-o32g-white": {
+    "prefix": "models/gpu/asus-rog-astral-rtx5090-o32g-white",
+    "state": "Reviewed",
+    "major": 4,
+    "thumbnail": "previews/gpu--asus-rog-astral-rtx5090-o32g-white-11eed3282-side.png"
+  },
+  "jobs/gpu/sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6": {
+    "prefix": "models/gpu/sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6",
+    "state": "Reviewed",
+    "major": 2,
+    "thumbnail": "previews/gpu--sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6-c830d497a-side.png"
+  },
+  "jobs/gpu/sapphire-pulse-radeon-rx-6400-4g-gddr6": {
+    "prefix": "models/gpu/sapphire-pulse-radeon-rx-6400-4g-gddr6",
+    "state": "Reviewed",
+    "major": 4,
+    "thumbnail": "previews/gpu--sapphire-pulse-radeon-rx-6400-4g-gddr6-9095d150e-side.png"
+  },
+  "jobs/memory/adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk": {
+    "prefix": "models/memory/adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/memory--adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk-3c1fa34aa-side.png"
+  },
+  "jobs/memory/kingston-fury-renegade-kf436c16rb12k2-32": {
+    "prefix": "models/memory/kingston-fury-renegade-kf436c16rb12k2-32",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/memory--kingston-fury-renegade-kf436c16rb12k2-32-e3be41170-side.png"
+  },
+  "jobs/memory/kingston-hyperx-fury-blue-hx318c10f-8": {
+    "prefix": "models/memory/kingston-hyperx-fury-blue-hx318c10f-8",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/memory--kingston-hyperx-fury-blue-hx318c10f-8-2f97cd864-side.png"
+  },
+  "jobs/motherboard/asus-b650e-max-gaming-wifi-w": {
+    "prefix": "models/motherboard/asus-b650e-max-gaming-wifi-w",
+    "state": "Reviewed",
+    "major": 4,
+    "thumbnail": "previews/motherboard--asus-b650e-max-gaming-wifi-w-b228488f0-side.png"
+  },
+  "jobs/motherboard/asrock-b450m-pro4-r2-0": {
+    "prefix": "models/motherboard/asrock-b450m-pro4-r2-0",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/motherboard--asrock-b450m-pro4-r2-0-2c9a1a3f8-side.png"
+  },
+  "jobs/motherboard/asus-m5a97": {
+    "prefix": "models/motherboard/asus-m5a97",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/motherboard--asus-m5a97-ec7d44c25-side.png"
+  },
+  "jobs/psu/corsair-rm850e-white-cp-9020293-na": {
+    "prefix": "models/psu/corsair-rm850e-white-cp-9020293-na",
+    "state": "Reviewed",
+    "major": 4,
+    "thumbnail": "previews/psu--corsair-rm850e-white-cp-9020293-na-f502516a5-side.png"
+  },
+  "jobs/psu/thermalright-tg-500s": {
+    "prefix": "models/psu/thermalright-tg-500s",
+    "state": "Reviewed",
+    "major": 3,
+    "thumbnail": "previews/psu--thermalright-tg-500s-43bba36c3-side.png"
+  },
+  "jobs/psu/thermalright-tg-1650": {
+    "prefix": "models/psu/thermalright-tg-1650",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/psu--thermalright-tg-1650-e16f7205d-side.png"
+  },
+  "jobs/storage/samsung-9100-pro-1tb-mz-vap1t0bw": {
+    "prefix": "models/storage/samsung-9100-pro-1tb-mz-vap1t0bw",
+    "state": "Reviewed",
+    "major": 0,
+    "thumbnail": "previews/storage--samsung-9100-pro-1tb-mz-vap1t0bw-fedd0a020-side.png"
+  },
+  "jobs/storage/samsung-870-evo-1tb-mz-77e1t0b-eu": {
+    "prefix": "models/storage/samsung-870-evo-1tb-mz-77e1t0b-eu",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/storage--samsung-870-evo-1tb-mz-77e1t0b-eu-fdb9e34e7-side.png"
+  },
+  "jobs/storage/toshiba-n300-nas-22tb-hdwg62cuzsva": {
+    "prefix": "models/storage/toshiba-n300-nas-22tb-hdwg62cuzsva",
+    "state": "Reviewed",
+    "major": 1,
+    "thumbnail": "previews/storage--toshiba-n300-nas-22tb-hdwg62cuzsva-9162751f8-side.png"
+  }
+}

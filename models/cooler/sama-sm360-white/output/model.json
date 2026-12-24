@@ -1,0 +1,41 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "cooler",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -6,
+      -5,
+      -114
+    ],
+    "max": [
+      404,
+      116,
+      245
+    ]
+  },
+  "cableNotes": {
+    "PUMP_POWER_3P": "Board-side plug of a flexible lead. The displayed pose is estimated. Usable reach is unknown.",
+    "FAN_BANK_PWM": "Flexible lead, shown at illustrative reach; exact wire length and factory assembly route unknown.",
+    "ARGB_5V_INPUT": "Flexible lead, shown at illustrative reach; exact wire length and factory assembly route unknown.",
+    "ARGB_5V_PASS": "Flexible lead, shown at illustrative reach; exact wire length and factory assembly route unknown.",
+    "PUMP_POWER_WIRE": "Fitted electrical lead in an estimated display pose. Exact length and assembly reach unknown.",
+    "PWM_LEAD_WIRE": "Illustrative flexible wire routing",
+    "ARGB_INPUT_WIRE": "Illustrative flexible wire routing",
+    "ARGB_PASS_WIRE": "Illustrative flexible wire routing",
+    "LCD_USB_2": "Board-side plug of a flexible lead. The displayed pose is estimated. Usable reach is unknown.",
+    "LCD_WIRE": "Fitted electrical lead in an estimated display pose. Exact length and assembly reach unknown."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "case",
+    "version": "1.0.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      205,
+      108,
+      205
+    ]
+  }
+}

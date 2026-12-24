@@ -1,0 +1,6362 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "thermalright-tg-500s",
+  "identity": {
+    "manufacturer": "Thermalright",
+    "model": "TG-500S",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y above the housing base",
+    "origin": "Rear left bottom corner of the PSU housing. +X across its width and +Z from the AC inlet toward the DC leads."
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "title": "TG-500S product",
+      "file": "resources/product.html",
+      "locator": "Technical Spec section, model name and official image gallery.",
+      "url": "https://www.thermalright.com/product/tg-500s/",
+      "license": "restricted"
+    },
+    {
+      "id": "wiring",
+      "kind": "manufacturer_drawing",
+      "title": "TG-500S wiring",
+      "file": "resources/wiring.png",
+      "locator": "Gallery image 6. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Cable lengths and connector distribution drawing.",
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/TG500S.jpg",
+      "license": "restricted"
+    },
+    {
+      "id": "side",
+      "kind": "manufacturer_photo",
+      "title": "TG-500S side",
+      "file": "resources/side.png",
+      "locator": "Gallery image 4. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/4-9.jpg",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "ac",
+      "kind": "manufacturer_photo",
+      "title": "TG-500S ac",
+      "file": "resources/ac.png",
+      "locator": "Gallery image 3. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/3-9.jpg",
+      "view": "rear_io",
+      "license": "restricted"
+    },
+    {
+      "id": "fan",
+      "kind": "manufacturer_photo",
+      "title": "TG-500S fan",
+      "file": "resources/fan.png",
+      "locator": "Gallery image 5. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/5-9.jpg",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "fixed",
+      "kind": "manufacturer_photo",
+      "title": "TG-500S fixed",
+      "file": "resources/fixed.png",
+      "locator": "Gallery image 1. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/1-9.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "atx-mount",
+      "kind": "industry_standard",
+      "title": "Intel ATX12V Power Supply Design Guide v2.2",
+      "file": "resources/atx-mount.pdf",
+      "locator": "Industry reference for the device-side connector or ATX case mount; exact Thermalright drawing and photographs determine fitted interfaces.",
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "intel-dc",
+      "kind": "industry_standard",
+      "title": "Intel ATX12VO 2.11 desktop power supply design guide, DC Connectors",
+      "file": "resources/intel-dc.html",
+      "locator": "Industry reference for the device-side connector or ATX case mount; exact Thermalright drawing and photographs determine fitted interfaces.",
+      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 150,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    },
+    "depth": {
+      "value": 140,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    },
+    "thickness": {
+      "value": 86,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    },
+    "envelopeX": {
+      "value": 150,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    },
+    "envelopeY": {
+      "value": 86,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    },
+    "envelopeZ": {
+      "value": 140,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "MOUNT_1",
+      "nodeName": "interface:MOUNT_1",
+      "label": "atx-psu-case-mount",
+      "family": "atx-psu-case-mount",
+      "component": "threaded-boss",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "atx-mount"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "atx-mount"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          120,
+          80,
+          0
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_2",
+      "nodeName": "interface:MOUNT_2",
+      "label": "atx-psu-case-mount",
+      "family": "atx-psu-case-mount",
+      "component": "threaded-boss",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "atx-mount"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "atx-mount"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          6,
+          70,
+          0
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_3",
+      "nodeName": "interface:MOUNT_3",
+      "label": "atx-psu-case-mount",
+      "family": "atx-psu-case-mount",
+      "component": "threaded-boss",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "atx-mount"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "atx-mount"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          144,
+          6,
+          0
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_4",
+      "nodeName": "interface:MOUNT_4",
+      "label": "atx-psu-case-mount",
+      "family": "atx-psu-case-mount",
+      "component": "threaded-boss",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "atx-mount"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "atx-mount",
+            "atx-mount"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "atx-mount"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "atx-mount"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          6,
+          6,
+          0
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "atx-mount"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "AC_INLET",
+      "nodeName": "interface:AC_INLET",
+      "label": "iec-c13-c14",
+      "family": "iec-c13-c14",
+      "component": "ac-c14",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "ac",
+        "side"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "estimated",
+          "sourceIds": [
+            "ac"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 3,
+          "status": "nominal",
+          "sourceIds": [
+            "ac"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 2,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 3,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "ac"
+          ]
+        },
+        "modeledCount": 3,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "ac"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "ac"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 30.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 24.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "polePitch",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 2.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "earthY",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 4.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 8.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.23,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 15.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 12.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 15.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 12.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "ac"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          118.2,
+          44.2,
+          -1.25
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "ac"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "ac"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "POWER_SWITCH",
+      "nodeName": "interface:POWER_SWITCH",
+      "label": "rme-power-rocker",
+      "family": "rme-power-rocker",
+      "component": "power-rocker",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "ac",
+        "side"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "ac",
+            "side",
+            "ac"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "ac",
+            "side",
+            "ac"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "ac",
+            "side",
+            "ac"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "ac"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 14.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 21.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 7.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 10.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 7.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 10.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "ac"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "ac"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          94.3,
+          44,
+          -1.15
+        ],
+        "quaternion": [
+          0,
+          1,
+          -1.1102230246090007e-16,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "ac"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -2.2204460492180013e-16,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "ac"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FIXED_EXIT",
+      "nodeName": "interface:FIXED_EXIT",
+      "label": "tr-fixed-grommet",
+      "family": "tr-fixed-grommet",
+      "component": "fixed-grommet",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 21,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 21,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          125,
+          68,
+          137
+        ],
+        "quaternion": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_M_1_DEVICE_1",
+      "nodeName": "interface:LEAD_M_1_DEVICE_1",
+      "label": "minifit-jr-header",
+      "family": "minifit-jr-header",
+      "component": "plug-atx-24",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 24,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 12,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 24,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 51.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 4.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "latchCentreShift",
+            "value": 0.9700000000000001,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 24.785,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 4.755,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 24.785,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 2.815,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          42,
+          78,
+          397
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_M_1_LOOM",
+      "nodeName": "interface:LEAD_M_1_LOOM",
+      "label": "tr-harness-m-1",
+      "family": "tr-harness-m-1",
+      "component": "harness-m-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 101.4209,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 52.1867,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 261.3682,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          73.3899,
+          42.2011,
+          267.9774
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_C_1_DEVICE_1",
+      "nodeName": "interface:LEAD_C_1_DEVICE_1",
+      "label": "eps12v",
+      "family": "eps12v",
+      "component": "plug-eps-4plus4",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 8,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 8,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 4.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "latchCentreShift",
+            "value": 0.9700000000000001,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 4.755,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 2.815,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          91,
+          78,
+          390
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_C_1_DEVICE_2",
+      "nodeName": "interface:LEAD_C_1_DEVICE_2",
+      "label": "eps12v",
+      "family": "eps12v",
+      "component": "plug-eps-4plus4",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 8,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 8,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 4.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "latchCentreShift",
+            "value": 0.9700000000000001,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 4.755,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 2.815,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          91,
+          78,
+          476
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_C_1_LOOM",
+      "nodeName": "interface:LEAD_C_1_LOOM",
+      "label": "tr-harness-c-1",
+      "family": "tr-harness-c-1",
+      "component": "harness-c-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 55.7816,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 57.7115,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 340.2448,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          97.4219,
+          43.5046,
+          307.4169
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_P_1_DEVICE_1",
+      "nodeName": "interface:LEAD_P_1_DEVICE_1",
+      "label": "pcie-aux-8",
+      "family": "pcie-aux-8",
+      "component": "plug-pcie-6plus2",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 8,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 8,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 4.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "latchCentreShift",
+            "value": 0.9700000000000001,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 4.755,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 2.815,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          140,
+          78,
+          380
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_P_1_DEVICE_2",
+      "nodeName": "interface:LEAD_P_1_DEVICE_2",
+      "label": "pcie-aux-8",
+      "family": "pcie-aux-8",
+      "component": "plug-pcie-6plus2",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 8,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 8,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 4.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "latchCentreShift",
+            "value": 0.9700000000000001,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowY",
+            "value": 4.755,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceLowZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighX",
+            "value": 7.985,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighY",
+            "value": 2.815,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "faceHighZ",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          140,
+          78,
+          467
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_P_1_LOOM",
+      "nodeName": "interface:LEAD_P_1_LOOM",
+      "label": "tr-harness-p-1",
+      "family": "tr-harness-p-1",
+      "component": "harness-p-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 38.8674,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 52.0047,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 331.246,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          140.2606,
+          42.3714,
+          302.9192
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_1_DEVICE_1",
+      "nodeName": "interface:LEAD_S_1_DEVICE_1",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          189,
+          78,
+          360
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_1_DEVICE_2",
+      "nodeName": "interface:LEAD_S_1_DEVICE_2",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          189,
+          78,
+          435
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_1_DEVICE_3",
+      "nodeName": "interface:LEAD_S_1_DEVICE_3",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          189,
+          78,
+          510
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_1_DEVICE_4",
+      "nodeName": "interface:LEAD_S_1_DEVICE_4",
+      "label": "lp4-peripheral-power",
+      "family": "lp4-peripheral-power",
+      "component": "pata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 8.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 5.08,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 4.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          189,
+          78,
+          560
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_1_LOOM",
+      "nodeName": "interface:LEAD_S_1_LOOM",
+      "label": "tr-harness-s-1",
+      "family": "tr-harness-s-1",
+      "component": "harness-s-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 80.3484,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 51.7007,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 423.9915,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          164.7341,
+          46.0976,
+          349.2914
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_2_DEVICE_1",
+      "nodeName": "interface:LEAD_S_2_DEVICE_1",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          238,
+          78,
+          370
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_2_DEVICE_2",
+      "nodeName": "interface:LEAD_S_2_DEVICE_2",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          238,
+          78,
+          445
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_2_DEVICE_3",
+      "nodeName": "interface:LEAD_S_2_DEVICE_3",
+      "label": "sata-power-15",
+      "family": "sata-power-15",
+      "component": "sata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 15,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 15,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 15,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 9.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 2.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "poleY",
+            "value": 0.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 4.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          238,
+          78,
+          520
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_2_DEVICE_4",
+      "nodeName": "interface:LEAD_S_2_DEVICE_4",
+      "label": "lp4-peripheral-power",
+      "family": "lp4-peripheral-power",
+      "component": "pata-device-power",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "wiring"
+          ],
+          "locator": "Nominal mating positions shown by connector class or diagram. Individual terminal loading and pin-to-wire assignments are unpublished."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 8.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 5.08,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "mainCount",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWidth",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalHeight",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalLength",
+            "value": 4.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "terminalWall",
+            "value": 0.32,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "contactDepth",
+            "value": 2.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "signalMetal",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.4,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "seatingOffset",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          238,
+          78,
+          571
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEAD_S_2_LOOM",
+      "nodeName": "interface:LEAD_S_2_LOOM",
+      "label": "tr-harness-s-2",
+      "family": "tr-harness-s-2",
+      "component": "harness-s-2",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "wiring"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "wiring",
+            "wiring"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "wiring"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 125.3631,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 46.4343,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 435.0248,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "wiring"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          188.9272,
+          45.9609,
+          354.8074
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "wiring"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "size",
+      "subject": "Thermalright TG-500S",
+      "predicate": "size",
+      "value": "L150 mm x W140 mm x H86 mm±1 mm",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "sheet-metal-case-size",
+      "subject": "Thermalright TG-500S",
+      "predicate": "nominal sheet-metal case size in mm",
+      "value": [
+        150,
+        86,
+        140
+      ],
+      "status": "documented",
+      "sourceIds": [
+        "product",
+        "side"
+      ],
+      "locator": "Technical Spec Dimension and gallery image 4 side silhouette.",
+      "conditions": "Across the AC sheet, from intake to opposite sheet, and from AC sheet to DC sheet. Mains trim projects slightly beyond the rear sheet and the captive leads are flexible.",
+      "modelMeasurement": {
+        "members": [
+          "AC_PANEL",
+          "DC_PANEL",
+          "RIGHT-WALL",
+          "LEFT-WALL",
+          "BASE-SHEET",
+          "FAN_INTAKE"
+        ],
+        "axes": [
+          "x",
+          "y",
+          "z"
+        ]
+      }
+    },
+    {
+      "id": "power",
+      "subject": "Thermalright TG-500S",
+      "predicate": "power",
+      "value": "500W",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "efficiency",
+      "subject": "Thermalright TG-500S",
+      "predicate": "efficiency",
+      "value": "80 PLUS GOLD",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "modular",
+      "subject": "Thermalright TG-500S",
+      "predicate": "modular",
+      "value": "Fixed Cable",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "fan",
+      "subject": "Thermalright TG-500S",
+      "predicate": "fan",
+      "value": "120",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "input-voltage",
+      "subject": "Thermalright TG-500S",
+      "predicate": "input voltage",
+      "value": "100-240Vac",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "input-current",
+      "subject": "Thermalright TG-500S",
+      "predicate": "input current",
+      "value": "6.5-3A",
+      "status": "documented",
+      "sourceIds": [
+        "product",
+        "wiring"
+      ],
+      "locator": "Product Technical Spec AC Input Current and gallery image 6 AC INPUT table.",
+      "conditions": "Manufacturer page and wiring chart rating. The photographed unit nameplate gives 6–3 A."
+    },
+    {
+      "id": "input-current-nameplate",
+      "subject": "Thermalright TG-500S",
+      "predicate": "input current",
+      "value": "6–3 A",
+      "status": "documented",
+      "sourceIds": [
+        "side"
+      ],
+      "locator": "Gallery image 4, nameplate AC Input row",
+      "conditions": "Rating printed on the unit shown in the photo."
+    },
+    {
+      "id": "positive-12v-nameplate",
+      "subject": "Thermalright TG-500S",
+      "predicate": "+12 V rail maximum",
+      "value": {
+        "currentA": 41.5,
+        "powerW": 498
+      },
+      "status": "documented",
+      "sourceIds": [
+        "side"
+      ],
+      "locator": "Gallery image 4, nameplate +12 V column and output power row",
+      "conditions": "Rating printed on the unit shown in the photo."
+    },
+    {
+      "id": "positive-12v-wiring",
+      "subject": "Thermalright TG-500S",
+      "predicate": "+12 V rail maximum",
+      "value": {
+        "currentA": 45.5,
+        "powerW": 546
+      },
+      "status": "documented",
+      "sourceIds": [
+        "wiring"
+      ],
+      "locator": "Gallery image 6, wiring chart DC OUTPUT table, +12 V column",
+      "conditions": "Manufacturer gallery chart. The photographed label lists 41.5 A and 498 W."
+    },
+    {
+      "id": "rating-discrepancy",
+      "subject": "Thermalright TG-500S",
+      "predicate": "resolution of listed ratings",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "product",
+        "side",
+        "wiring"
+      ],
+      "locator": "Technical Spec AC Input Current, gallery image 4 unit nameplate, gallery image 6 AC INPUT and DC OUTPUT ratings.",
+      "conditions": "The AC input current and +12 V limits conflict between the sources. A revision-specific clarification from Thermalright is unavailable."
+    },
+    {
+      "id": "frequency",
+      "subject": "Thermalright TG-500S",
+      "predicate": "frequency",
+      "value": "50-60Hz",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "warranty",
+      "subject": "Thermalright TG-500S",
+      "predicate": "warranty",
+      "value": "5 Years",
+      "status": "documented",
+      "sourceIds": [
+        "product"
+      ],
+      "locator": "Technical Spec section.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "cable-set",
+      "subject": "Thermalright TG-500S",
+      "predicate": "cable set",
+      "value": [
+        {
+          "cable": "LEAD_M_1",
+          "ends": [
+            "M"
+          ],
+          "lengthsMm": [
+            550
+          ]
+        },
+        {
+          "cable": "LEAD_C_1",
+          "ends": [
+            "C",
+            "C"
+          ],
+          "lengthsMm": [
+            600,
+            150
+          ]
+        },
+        {
+          "cable": "LEAD_P_1",
+          "ends": [
+            "P",
+            "P"
+          ],
+          "lengthsMm": [
+            500,
+            150
+          ]
+        },
+        {
+          "cable": "LEAD_S_1",
+          "ends": [
+            "S",
+            "S",
+            "S",
+            "A"
+          ],
+          "lengthsMm": [
+            450,
+            150,
+            150,
+            null
+          ]
+        },
+        {
+          "cable": "LEAD_S_2",
+          "ends": [
+            "S",
+            "S",
+            "S",
+            "A"
+          ],
+          "lengthsMm": [
+            450,
+            150,
+            150,
+            null
+          ]
+        }
+      ],
+      "status": "documented",
+      "sourceIds": [
+        "wiring"
+      ],
+      "locator": "Wiring drawing: physical cables, tap order and per-segment lengths. Null indicates unpublished inter-tap spacing.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "psu-side-pinout",
+      "subject": "Thermalright TG-500S",
+      "predicate": "psu side pinout",
+      "value": "Manufacturer wiring graphic does not provide wire-to-contact mapping.",
+      "status": "unknown",
+      "sourceIds": [
+        "wiring"
+      ],
+      "locator": "Drawing identifies plugs and cable length only.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "fixed-exit-location",
+      "subject": "Thermalright TG-500S",
+      "predicate": "fixed exit location",
+      "value": "The model illustrates one common bore on the DC sheet, centred at X=125 mm and Y=68 mm, and five attached looms. The exact exit location, gland count, bore and jacket finish are unverified.",
+      "status": "unknown",
+      "sourceIds": [
+        "product",
+        "wiring",
+        "ac",
+        "side",
+        "fan",
+        "fixed"
+      ],
+      "locator": "Technical Spec Fixed Cable and the five runs in wiring gallery image 6. Gallery images 1, 3, 4 and 5 leave the DC exit and finished harnesses out of view.",
+      "conditions": "Estimated fixed display arrangement. Product page links to gallery image 2 and the multilingual guide, which could not be fetched in this revision."
+    },
+    {
+      "id": "ac-line-cord",
+      "subject": "Thermalright TG-500S",
+      "predicate": "ac line cord",
+      "value": "Region, plug and inclusion of a detachable mains lead are not specified in the cable drawing.",
+      "status": "unknown",
+      "sourceIds": [
+        "wiring"
+      ],
+      "locator": "DC cable inventory.",
+      "conditions": "Exact retail model in the manufacturer gallery."
+    },
+    {
+      "id": "fan-rotor-shape",
+      "subject": "fan-rotor",
+      "predicate": "Blade population, visible sweep from root to tip, operating rotation and flow",
+      "value": {
+        "blades": 7,
+        "rootToTip": "counterclockwise",
+        "view": "intake face",
+        "rotation": "unknown",
+        "airflowSign": "unknown"
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "fan"
+      ],
+      "locator": "The manufacturer specifies the fan diameter. The grille hides full blade edges. Seven vanes and the illustrated counterclockwise sweep are estimates of the partial intake silhouette; actual blade population and handedness are unresolved.",
+      "conditions": "Stationary intake face. Mechanical rotation and airflow direction require a legible arrow or a manufacturer claim."
+    },
+    {
+      "id": "ac-vent-interior",
+      "subject": "Thermalright TG-500S",
+      "predicate": "visible interior appearance",
+      "value": null,
+      "status": "estimated",
+      "sourceIds": [
+        "ac",
+        "fixed"
+      ],
+      "locator": "Gallery image 3, coloured regions through the AC exhaust, and gallery image 1 oblique view.",
+      "conditions": "A recessed visual proxy represents the visible blue, copper-coloured, amber and other regions. Their actual depths, identities and hidden internal layout require an interior photo."
+    },
+    {
+      "id": "ac-mount-reference",
+      "subject": "Thermalright TG-500S",
+      "predicate": "AC mounting pattern and placement confidence",
+      "value": {
+        "mounts": 4,
+        "thread": "6-32 UNC-2B"
+      },
+      "status": "drawn",
+      "sourceIds": [
+        "atx-mount",
+        "ac"
+      ],
+      "locator": "ATX12V v2.2 Figure 10, page 33, and gallery image 3 staggered mounting holes.",
+      "conditions": "Coaxial bores follow the nominal ATX centres. Photo rectification uses four chassis landmarks with no independent landmark check. The mounting photo leaves a local residual around MOUNT_4; nearby border vents are adjusted to preserve sheet metal between openings."
+    },
+    {
+      "id": "intake-fasteners",
+      "subject": "Thermalright TG-500S",
+      "predicate": "visible intake fasteners",
+      "value": {
+        "pressedFanScrews": 4,
+        "exposedCornerScrews": 3,
+        "coveredCornerOccupancy": null
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "fan"
+      ],
+      "locator": "Gallery image 5, four square pressings, three exposed corner cross drives, and the warranty sticker over the remaining corner.",
+      "conditions": "Only the visible heads are represented. The sticker conceals the fourth corner and the grille hides threads and retention hardware."
+    },
+    {
+      "id": "fan-rear-carrier",
+      "subject": "Thermalright TG-500S",
+      "predicate": "rear hub mounting",
+      "value": null,
+      "status": "estimated",
+      "sourceIds": [
+        "fan",
+        "product"
+      ],
+      "locator": "Gallery image 5 shows partial hub and blade edges through the grille. Technical Spec gives 120 mm fan size.",
+      "conditions": "The stationary carrier joins the illustrated rear spokes to the hub at its rear plane. The actual attachment geometry is hidden."
+    },
+    {
+      "id": "ac-control-profile",
+      "subject": "Thermalright TG-500S",
+      "predicate": "mains control projection and plating",
+      "value": {
+        "inletProjectionMm": 1.25,
+        "rockerPeakProjectionMm": 1.4
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "ac",
+        "side",
+        "fan"
+      ],
+      "locator": "Gallery image 3 shows the raised C14 bezel and lifted O end. Gallery image 4 left silhouette and image 5 AC edge show the projection.",
+      "conditions": "Mechanical profile and barrel depth are estimated. The C14 blades appear silver. Plating and contact thickness are unverified."
+    },
+    {
+      "id": "device-contact-evidence",
+      "subject": "Thermalright TG-500S",
+      "predicate": "device contact population and key geometry",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "wiring",
+        "atx-mount",
+        "intel-dc"
+      ],
+      "locator": "Gallery image 6 plug drawings, ATX12V v2.2 main power table page 37, and Intel ATX12VO DC Connectors reference.",
+      "conditions": "Interfaces show nominal format, orientation and cavities. Exact plug faces and loading remain unverified, including ATX pin 20, which the cited ATX table marks Reserved / N/C. Terminal plating and exact key details need close-ups of the shipped plugs."
+    },
+    {
+      "id": "harness-display",
+      "subject": "Thermalright TG-500S",
+      "predicate": "captive cable geometry in the display pose",
+      "value": null,
+      "status": "estimated",
+      "sourceIds": [
+        "wiring",
+        "product"
+      ],
+      "locator": "Gallery image 6 gives five captive runs, thirteen plugs, and specified cable segment lengths and order. Technical Spec calls the design Fixed Cable.",
+      "conditions": "Each loom starts through the same estimated bore. Coil position, jacket section, wire entries and mating approach are illustrative. The final SATA-to-LP4 spacing is unpublished; both last spans are illustrative."
+    },
+    {
+      "id": "nameplate-side-folds",
+      "subject": "Thermalright TG-500S",
+      "predicate": "visible nameplate-side folds and slots",
+      "value": {
+        "lowerSeamYmm": 73.35,
+        "visibleStampedSlots": 2
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "side",
+        "fixed"
+      ],
+      "locator": "Gallery image 4 side elevation, seam at about y=1017–1028 px and slots near x=94 and 1346 px; gallery image 1 shows the upper shoulder and lower return obliquely.",
+      "conditions": "The exterior contours and slots are visible. Sheet gauge, return radius and rear slot details are estimates."
+    },
+    {
+      "id": "review-view-coverage",
+      "subject": "Thermalright TG-500S",
+      "predicate": "available fitted-part comparison views",
+      "value": null,
+      "status": "estimated",
+      "sourceIds": [
+        "ac",
+        "side",
+        "fan",
+        "fixed",
+        "wiring"
+      ],
+      "locator": "Gallery images 1, 3, 4 and 5 show the shell faces. Gallery image 6 is a cable diagram without a view of the actual device contact faces.",
+      "conditions": "The four retained registrations have no independent landmarks. The comparison renders project along the registered planes, which flattens adjoining faces and can show the captive leads beyond the case. The default grille render looks along +Y toward the opposite solid sheet. The underside renders show the intake at −Y. No registered device-contact photo is available."
+    }
+  ],
+  "cableAssemblies": [
+    {
+      "id": "LEAD_M_1",
+      "label": "Cable M_1 (ATX 20+4-pin)",
+      "sources": [
+        "wiring"
+      ],
+      "locator": "Exact wiring drawing, ATX 20+4-pin row. Tap distances in order: 550 mm.",
+      "lengthMm": 550,
+      "ends": [
+        {
+          "interfaceId": "LEAD_M_1_DEVICE_1",
+          "side": "device"
+        }
+      ],
+      "bodies": [
+        "LEAD_M_1_LOOM"
+      ]
+    },
+    {
+      "id": "LEAD_C_1",
+      "label": "Cable C_1 (EPS 4+4-pin)",
+      "sources": [
+        "wiring"
+      ],
+      "locator": "Exact wiring drawing, EPS 4+4-pin/EPS 4+4-pin row. Tap distances in order: 600 mm, 150 mm.",
+      "lengthMm": 750,
+      "ends": [
+        {
+          "interfaceId": "LEAD_C_1_DEVICE_1",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_C_1_DEVICE_2",
+          "side": "device"
+        }
+      ],
+      "bodies": [
+        "LEAD_C_1_LOOM"
+      ]
+    },
+    {
+      "id": "LEAD_P_1",
+      "label": "Cable P_1 (PCIe 6+2-pin)",
+      "sources": [
+        "wiring"
+      ],
+      "locator": "Exact wiring drawing, PCIe 6+2-pin/PCIe 6+2-pin row. Tap distances in order: 500 mm, 150 mm.",
+      "lengthMm": 650,
+      "ends": [
+        {
+          "interfaceId": "LEAD_P_1_DEVICE_1",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_P_1_DEVICE_2",
+          "side": "device"
+        }
+      ],
+      "bodies": [
+        "LEAD_P_1_LOOM"
+      ]
+    },
+    {
+      "id": "LEAD_S_1",
+      "label": "Cable S_1 (SATA power)",
+      "sources": [
+        "wiring"
+      ],
+      "locator": "Exact wiring drawing, SATA power/SATA power/SATA power/LP4 peripheral power row. Tap distances in order: 450 mm, 150 mm, 150 mm, unpublished.",
+      "lengthMm": null,
+      "ends": [
+        {
+          "interfaceId": "LEAD_S_1_DEVICE_1",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_1_DEVICE_2",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_1_DEVICE_3",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_1_DEVICE_4",
+          "side": "device"
+        }
+      ],
+      "bodies": [
+        "LEAD_S_1_LOOM"
+      ]
+    },
+    {
+      "id": "LEAD_S_2",
+      "label": "Cable S_2 (SATA power)",
+      "sources": [
+        "wiring"
+      ],
+      "locator": "Exact wiring drawing, SATA power/SATA power/SATA power/LP4 peripheral power row. Tap distances in order: 450 mm, 150 mm, 150 mm, unpublished.",
+      "lengthMm": null,
+      "ends": [
+        {
+          "interfaceId": "LEAD_S_2_DEVICE_1",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_2_DEVICE_2",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_2_DEVICE_3",
+          "side": "device"
+        },
+        {
+          "interfaceId": "LEAD_S_2_DEVICE_4",
+          "side": "device"
+        }
+      ],
+      "bodies": [
+        "LEAD_S_2_LOOM"
+      ]
+    }
+  ]
+}

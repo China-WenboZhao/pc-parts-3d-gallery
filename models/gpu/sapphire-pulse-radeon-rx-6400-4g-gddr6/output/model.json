@@ -1,0 +1,34 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "body",
+      "rear-shield",
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "gpu",
+    "version": "0.1.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -12.9,
+      -4,
+      0
+    ],
+    "max": [
+      170,
+      14.35,
+      78.25
+    ]
+  },
+  "cableNotes": {
+    "FAN_CABLE_PLUG": "Four-wire lead attached to the installed axial rotor. Downward-facing plug seated on the component side."
+  }
+}

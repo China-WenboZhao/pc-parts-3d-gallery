@@ -1,0 +1,27 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "psu",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      150,
+      86,
+      140
+    ]
+  }
+}
