@@ -31,5 +31,6 @@
   "cableNotes": {
     "SYNC_TO_CARD": "One separately supplied ARGB synchronization cable, laid alongside the card.",
     "SYNC_TO_MOTHERBOARD": "One separately supplied ARGB synchronization cable, laid alongside the card."
-  }
+  },
+  "encoding": "gzip"
 }

@@ -1,0 +1,40 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "cooler",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -55,
+      -7,
+      -66
+    ],
+    "max": [
+      373.9697,
+      70,
+      223.0116
+    ]
+  },
+  "cableNotes": {
+    "FAN_1_PWM_LEAD": "Captive PWM lead from FAN_1_FRAME. Its unconnected mating face is free. The bend, length, strain relief and internal conductors are estimated. This fan plugs into the supplied hub L. Both radiator fans share one motherboard CPU_FAN header (manual panel 12).",
+    "FAN_2_PWM_LEAD": "Captive PWM lead from FAN_2_FRAME. Its unconnected mating face is free. The bend, length, strain relief and internal conductors are estimated. This fan plugs into the supplied hub L. Both radiator fans share one motherboard CPU_FAN header (manual panel 12).",
+    "PUMP_PWM_LEAD": "Captive PWM lead from CPU_BLOCK. Its unconnected mating face is free. The bend, length, strain relief and internal conductors are estimated. The pump connects independently to WATER PUMP or CPU OPT (manual panel 12).",
+    "BLOCK_ARGB_WIRE": "Manual p.1 English Waterblock/Fan Guide, panel 12 right: the short exposed-pin branch shares the waterblock lighting harness at the rear of its board-facing female end. Three pins at sites 1, 2 and 4. Exact SKU specifies 3-pin 5 V ARGB. Molding, detachability, free pose, length and conductor assignments are unknown.",
+    "BLOCK_ARGB_LEAD": "Manual p.1 English Waterblock/Fan Guide, panel 12 right: the short exposed-pin branch shares the waterblock lighting harness at the rear of its board-facing female end. Three pins at sites 1, 2 and 4. Exact SKU specifies 3-pin 5 V ARGB. Molding, detachability, free pose, length and conductor assignments are unknown.",
+    "SPLITTER_BOARD_INPUT": "Captive PWM lead from FAN_HUB. Its unconnected mating face is free. The bend, length, strain relief and internal conductors are estimated. The single motherboard plug on hub L goes to CPU_FAN for both radiator fans (manual panel 12).",
+    "SPLITTER_OUTPUT_1": "Output of as-supplied fan distribution accessory. A radiator fan's PWM plug connects here during installation (manual panel 12).",
+    "SPLITTER_OUTPUT_2": "Output of as-supplied fan distribution accessory. A radiator fan's PWM plug connects here during installation (manual panel 12).",
+    "SPLITTER_OUTPUT_3": "Output of as-supplied fan distribution accessory. A radiator fan's PWM plug connects here during installation (manual panel 12).",
+    "BLOCK_ARGB_PASS_THROUGH": "Manual p.1 English Waterblock/Fan Guide, panel 12 right: the short exposed-pin branch shares the waterblock lighting harness at the rear of its board-facing female end. Three pins at sites 1, 2 and 4. Exact SKU specifies 3-pin 5 V ARGB. Molding, detachability, free pose, length and conductor assignments are unknown."
+  },
+  "encoding": "gzip"
+}

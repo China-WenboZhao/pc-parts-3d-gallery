@@ -29,5 +29,6 @@
   "cableNotes": {
     "PWM_IN": "Flexible attached harness, illustrative pose and free length.",
     "PWM_OUT": "Flexible attached harness, illustrative pose and free length."
-  }
+  },
+  "encoding": "gzip"
 }

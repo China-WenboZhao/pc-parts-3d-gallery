@@ -16373,7 +16373,7 @@
         "AMD_STANDOFF_4"
       ],
       "glb": "output/accessories/amd-mounting-kit.glb",
-      "sha256": "c7a3997745b63636df7e79a7f7c039df2c67aa31515b25d545408aecd133141b"
+      "sha256": "dc446665e19eef26c4d2a0cbb251301af8e39b9fe2b0fe1a0d06033e603f4ca8"
     },
     {
       "id": "thick-fan-clips",
@@ -16383,7 +16383,7 @@
         "THICK_FAN_CLIP_2"
       ],
       "glb": "output/accessories/thick-fan-clips.glb",
-      "sha256": "f76280aa61d200a4f496df77a86a05972400073b1bce078c671a0fd9dce743a2"
+      "sha256": "1a6886729ed76ae6f8a9cf00c0403967c2d9520acffab6e32b14b60cdec7786a"
     },
     {
       "id": "intel-mounting-kit",
@@ -16418,7 +16418,7 @@
         "MOUNTING_WASHER_4"
       ],
       "glb": "output/accessories/intel-mounting-kit.glb",
-      "sha256": "faf453995b027ae8a5167c7e018f1a8fb2cfb163f534834446f298823f70e87d"
+      "sha256": "4f27588982c5f8e81659571229dc98f9a17ed42771435d3ea428905772b1f9ba"
     },
     {
       "id": "thermal-compound",

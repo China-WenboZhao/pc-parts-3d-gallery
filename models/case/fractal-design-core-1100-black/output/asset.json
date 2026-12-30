@@ -12589,7 +12589,7 @@
         "MOTHERBOARD_SCREWS_09"
       ],
       "glb": "output/accessories/motherboard-screws.glb",
-      "sha256": "6ed71486e9181988f8502e55737d43a9b4c80cbc576d8cefd0faa8e748e2efdd"
+      "sha256": "c5a6ecc36cb65979993981b37795decdd46d1e489172ac5f615e9ed85410b85f"
     },
     {
       "id": "psu-screws",
@@ -12601,7 +12601,7 @@
         "PSU_SCREWS_04"
       ],
       "glb": "output/accessories/psu-screws.glb",
-      "sha256": "825da9c5619ba190bb00c6fdabc8184d8573f56e0572c69a0e7f555767d7d5c4"
+      "sha256": "46b7b45dd69dab696208cdc8e5a9f417767b4b351d59644e398ef226213ba690"
     },
     {
       "id": "drive-35-screws",
@@ -12617,7 +12617,7 @@
         "DRIVE_35_SCREWS_08"
       ],
       "glb": "output/accessories/drive-35-screws.glb",
-      "sha256": "aa096d83217cbc0832251d562a7e821280b52a6f53e859ed0d64546c92e0b63c"
+      "sha256": "8706a0e63e0ede82874b62ee4ea83308e89e3b613a384b3c2534d2514d888233"
     },
     {
       "id": "drive-25-screws",
@@ -12637,7 +12637,7 @@
         "DRIVE_25_SCREWS_12"
       ],
       "glb": "output/accessories/drive-25-screws.glb",
-      "sha256": "ae46fb1a6e268820f373e5b8f357607d25877a6e7e0ed0d539e4f4a2ad3cc5fc"
+      "sha256": "b44f476126856998667fdb1a2c0a3fdc44136dc88422680fc6f920b0099b1171"
     },
     {
       "id": "optical-thumbscrews",
@@ -12653,7 +12653,7 @@
         "OPTICAL_THUMBSCREWS_08"
       ],
       "glb": "output/accessories/optical-thumbscrews.glb",
-      "sha256": "c56f5e5b25b1fa35ffe4811b8793480da31675f5c212daecb2a6c22f3c65da3a"
+      "sha256": "ea39d10aa2c38c25608561799fd1f3b18c958f15f659d22924354ecd4f56208c"
     },
     {
       "id": "motherboard-standoffs",
@@ -12670,7 +12670,7 @@
         "MOTHERBOARD_STANDOFFS_09"
       ],
       "glb": "output/accessories/motherboard-standoffs.glb",
-      "sha256": "e14a6c30a7d64bb6f39378cdc30214a01ffb6b0dbeb0df1c6d5dad021853e3c4"
+      "sha256": "5e800faed48e477e0811b7be78bccd42e5db4cf45d5509a6b8750ffe7ec243dd"
     },
     {
       "id": "padlock-bracket",
@@ -12692,7 +12692,7 @@
         "CABLE_TIES_05"
       ],
       "glb": "output/accessories/cable-ties.glb",
-      "sha256": "3055a9944d19022358ffc098e8de9d1965e44aa75295bb528b7a9f76afcf988f"
+      "sha256": "fc1c55ef704747478b218db269300929977d3e7ea75999cb85c38fb2ff970f9f"
     }
   ]
 }

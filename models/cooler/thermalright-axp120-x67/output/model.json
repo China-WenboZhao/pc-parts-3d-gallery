@@ -27,5 +27,6 @@
   "cableNotes": {
     "FAN_1_PWM_WIRE": "Captive to the TL-C12015 stationary frame. The hidden passage and free bend outside the pad are estimated.",
     "FAN_1_PWM_LEAD": "Free end of the captive TL-C12015 lead. The rear accepts the four jacket ends opposite the CPU FAN insertion face."
-  }
+  },
+  "encoding": "gzip"
 }

@@ -333,7 +333,26 @@ async function start() {
   selector.onchange = () => location.assign(modelUrl(selector.value));
   $('#model-choice').hidden = !entries.length;
   const file = accessory?.glb ?? descriptor.glb;
-  model = (await new GLTFLoader().loadAsync(assetUrl(bundle + '/' + file))).scene;
+  const url = assetUrl(bundle + '/' + file);
+  const download = $('#download');
+  const loader = new GLTFLoader();
+  if (descriptor.encoding === 'gzip') {
+    const response = await fetch(url + '.gz');
+    if (!response.ok) throw Error('Cannot read ' + file + '.gz (HTTP ' + response.status + ')');
+    let blob = await response.blob();
+    // Static hosts may serve the gzip file verbatim or decode it through Content-Encoding.
+    const [first, second] = new Uint8Array(await blob.slice(0, 2).arrayBuffer());
+    if (first === 0x1f && second === 0x8b) {
+      blob = await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).blob();
+    }
+    model = (await loader.parseAsync(await blob.arrayBuffer(), new URL('.', url).href)).scene;
+    download.href = URL.createObjectURL(blob);
+  } else {
+    model = (await loader.loadAsync(url)).scene;
+    download.href = url;
+  }
+  download.download = job.split('/').at(-1) + (accessory ? '-' + accessory.id : '') + '.glb';
+  download.hidden = false;
   scene.add(model);
   interfaces = indexInterfaces(model);
   const {manufacturer, model: product} = asset.identity ?? {};

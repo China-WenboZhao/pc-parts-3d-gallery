@@ -1,0 +1,808 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "western-digital-wd-black-sn850x-1tb-wds100t2x0e-00bca0",
+  "identity": {
+    "manufacturer": "Western Digital",
+    "model": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+    "revision": "WDS100T2X0E-00BCA0"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) product specifications",
+      "file": "resources/product.html",
+      "locator": "Selected model, gallery, host interface, capacity and dimensions.",
+      "url": "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd?sku=WDS100T2X0E-00BCA0",
+      "license": "restricted"
+    },
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_manual",
+      "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) documentation",
+      "file": "resources/datasheet.pdf",
+      "locator": "Model lineup, technical specifications or physical installation. WDS100T2X0E-00BCA0 is identified by the SKU product page.",
+      "url": "https://www.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/wd-black-ssd/data-sheet-wd-black-sn850x-nvme-ssd.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "label-face",
+      "kind": "manufacturer_photo",
+      "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) gallery 0",
+      "file": "resources/label-face.png",
+      "locator": "Manufacturer gallery showing labeled face, M-key notch, exposed gold fingers and mounting cutout.",
+      "url": "https://www.sandisk.com/content/dam/sandisk/en-us/assets/products/internal-storage/wd-black-sn850x-nvme-ssd/gallery/wd-black-sn850x-nvme-ssd-front.png.wdthumb.1280.1280.png",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "perspective",
+      "kind": "manufacturer_photo",
+      "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) gallery 1",
+      "file": "resources/perspective.png",
+      "locator": "Alternate product presentation from the same SKU. The outline and end details are visible.",
+      "url": "https://www.sandisk.com/content/dam/sandisk/en-us/assets/products/internal-storage/wd-black-sn850x-nvme-ssd/gallery/wd-black-sn850x-nvme-ssd-angled.png.wdthumb.1280.1280.png",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "pcisig-m2",
+      "kind": "standard",
+      "title": "PCI Express M.2 Specification Revision 1.0",
+      "file": "resources/pcisig-m2.pdf",
+      "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "sample-review",
+      "kind": "independent_review",
+      "title": "ServeTheHome SN850X 1TB physical sample",
+      "file": "resources/sample-review.html",
+      "locator": "Reviewed bare 1TB sample, single-sided construction.",
+      "url": "https://www.servethehome.com/wd-black-sn850x-1tb-pcie-gen4-m-2-nvme-ssd-review/",
+      "license": "restricted"
+    },
+    {
+      "id": "sample-front",
+      "kind": "independent_photo",
+      "title": "Physical 1TB WD_BLACK SN850X front",
+      "file": "resources/sample-front.jpeg",
+      "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, component face. The two banks beside the M key show 29 + 5 gold contacts. The latest gallery supplies the label design.",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Front.jpg",
+      "license": "restricted"
+    },
+    {
+      "id": "sample-back",
+      "kind": "independent_photo",
+      "title": "Physical 1TB WD_BLACK SN850X back",
+      "file": "resources/sample-back.jpeg",
+      "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, reverse face. The two banks beside the M key show 29 + 4 gold contacts. The latest gallery supplies the label design.",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
+      "license": "restricted"
+    },
+    {
+      "id": "sample-back-png",
+      "kind": "editorial_photo",
+      "title": "Physical 1TB WD_BLACK SN850X back (PNG copy)",
+      "file": "resources/sample-back-png.png",
+      "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, reverse face. The two banks beside the M key show 29 + 4 gold contacts. The latest gallery supplies the label design. Same JPEG pixels decoded to PNG for photo registration and rendering.",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
+      "license": "restricted"
+    },
+    {
+      "id": "sample-back-texture",
+      "kind": "editorial_photo",
+      "title": "Rectified reverse solder-mask texture from the 2022 exact-SKU sample",
+      "file": "resources/sample-back-texture.png",
+      "locator": "Reverse photograph rectified to the sample-back-png bottom registration at 18 px/mm with 8 px padding. The inset edges feather into the dark mask and exclude the PCB edges, finger banks and screw land. The photograph supplies the trace, via and marking pixels. This asset is a texture derivative.",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 80,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "product",
+        "label-face"
+      ]
+    },
+    "depth": {
+      "value": 22,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "product",
+        "label-face"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 80,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "envelopeY": {
+      "value": 2.38,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "envelopeZ": {
+      "value": 22,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "M2-EDGE",
+      "nodeName": "interface:M2-EDGE",
+      "label": "Keyed M.2 module edge",
+      "family": "m2",
+      "component": "module-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "product",
+        "pcisig-m2",
+        "sample-front",
+        "sample-back"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "sample-front",
+            "sample-back",
+            "pcisig-m2",
+            "product"
+          ],
+          "locator": "Earlier sample of WDS100T2X0E-00BCA0: 29+5 gold fingers on the component side and 29+4 on the underside. Current exact-SKU gallery verifies the M-key; the reverse of its later label revision is unpictured."
+        },
+        "positions": {
+          "value": 75,
+          "status": "nominal",
+          "sourceIds": [
+            "sample-front",
+            "sample-back",
+            "pcisig-m2",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 37,
+              "numbering": "column_major"
+            },
+            {
+              "firstPosition": 75,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "sample-front",
+            "sample-back",
+            "pcisig-m2",
+            "product"
+          ]
+        },
+        "modeledCount": 67,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "sample-front",
+            "sample-back",
+            "pcisig-m2",
+            "product"
+          ],
+          "locator": "Earlier sample of WDS100T2X0E-00BCA0: 29+5 gold fingers on the component side and 29+4 on the underside. Current exact-SKU gallery verifies the M-key; the reverse of its later label revision is unpictured."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "m2-key-m",
+        "status": "verified",
+        "sourceIds": [
+          "label-face",
+          "perspective",
+          "product",
+          "pcisig-m2",
+          "sample-front",
+          "sample-back",
+          "label-face",
+          "perspective",
+          "pcisig-m2"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "rowSpan",
+            "value": 18.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyGap",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "faceThickness",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "upperReach",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerReach",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 19.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyOffset",
+            "value": 6.125,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "setback",
+            "value": 0.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "film",
+            "value": 0.01,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bevelRun",
+            "value": 0.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.25,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "bevelDrop",
+            "value": 0.10919,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.03,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "noseCorner",
+            "value": 0.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          78.75,
+          -0.39,
+          11
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RETENTION",
+      "nodeName": "interface:RETENTION",
+      "label": "Motherboard retention seat",
+      "family": "m2-module-retention",
+      "component": "retention-seat",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "pcisig-m2"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "cutRadius",
+            "value": 1.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padRadius",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "edgeFilm",
+            "value": 0.015,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "topRadius",
+            "value": 2.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerExtension",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "pcbThickness",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          -0.78,
+          11
+        ],
+        "quaternion": [
+          0.7071067811865476,
+          0,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "model",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "model",
+      "value": "WDS100T2X0E-00BCA0",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Product title, model identifier and supported module form factor."
+    },
+    {
+      "id": "capacity",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "capacity",
+      "value": "1TB",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "label-face"
+      ],
+      "locator": "Specific model selected. Current artwork prescribes series branding; the SKU page supplies the capacity."
+    },
+    {
+      "id": "form-factor",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "form-factor",
+      "value": "M.2 2280",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Module form factor and length."
+    },
+    {
+      "id": "host-interface",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "host-interface",
+      "value": "PCIe Gen4 x4 NVMe",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Device specification and host interface."
+    },
+    {
+      "id": "modeled-envelope-mm",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "modeled-envelope-mm",
+      "value": [
+        80,
+        22,
+        2.38
+      ],
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Sandisk WD_BLACK SN850X NVMe SSD datasheet p.2, Dimensions, 1 & 2 TB models without heatsink. Length 80 ± 0.15 mm, width 22 ± 0.15 mm, height 2.38 mm. The split above and below the PCB is estimated."
+    },
+    {
+      "id": "hidden-package-layout",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "hidden-package-layout",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "sample-review",
+        "sample-front",
+        "label-face",
+        "perspective",
+        "datasheet"
+      ],
+      "locator": "The same-SKU front photographed by ServeTheHome in 2022 shows separate package edges, Y1, the body beside CS, four pairs and three singles next to the long finger bank, and six larger passives on each long margin. Fitted meshes represent those dated observations. The current Sandisk gallery conceals much of this footprint. Persistence of the 2022 layout, package divisions under the label, and individual heights are unverified."
+    },
+    {
+      "id": "bare-pcb-thickness-mm",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "bare-pcb-thickness-mm",
+      "value": 0.78,
+      "status": "estimated",
+      "sourceIds": [
+        "pcisig-m2"
+      ],
+      "locator": "PCI-SIG M.2 Rev. 1.0 p.38 Fig.15 specifies 0.80 ± 0.08 mm across both gold finger faces. The model subtracts two estimated 0.01 mm films; exact bare laminate thickness is unpublished. The generated dimensions.thickness field cannot carry a sourced estimate and is left unknown."
+    },
+    {
+      "id": "reverse-appearance",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "reverse-appearance",
+      "value": "2022 exact-SKU sample",
+      "status": "estimated",
+      "sourceIds": [
+        "sample-back",
+        "sample-review",
+        "label-face",
+        "perspective",
+        "sample-back-png",
+        "sample-back-texture"
+      ],
+      "locator": "ServeTheHome sample-back pixels [120,65]–[1350,384] show traces and vias and [1197,149]–[1240,188] show a square marking. The cosmetic reverse projection represents the early sample. The current Sandisk gallery shows no reverse face, so later trace and marking placement and underside finger population remain unverified."
+    },
+    {
+      "id": "retention-bearing-land",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "retention-bearing-land",
+      "value": "Upper PCB ground land and lower standoff land",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "sample-front",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "PCI-SIG p.42 Fig.19 shows the Ø3.50 mm screw opening and Ø5.50 mm upper land, and p.86 Figs.74–75 show the screw head bearing on the PCB. The cover cut follows the outside of the gallery crescent, with estimated clearance. Keep the screw axis at board [x,z]=[0,11] mm. The one-sided land has a 2 mm bounding-box centre offset from that real screw axis, which the current conformance check reports."
+    },
+    {
+      "id": "leading-edge-bevel",
+      "subject": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0)",
+      "predicate": "leading-edge-bevel",
+      "value": 0.3,
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "PCI-SIG p.38 Fig.15 gives a 0.30 ± 0.25 mm bevel run per face. The job places the modeled bevel from x=79.70 to 80.00 mm, beyond the square-ended extruded PCB core. The outline check compares the bevel vertices to the core polygon and reports an overrun. The full drive and tongue extend to the 80.00 mm end datum."
+    }
+  ]
+}

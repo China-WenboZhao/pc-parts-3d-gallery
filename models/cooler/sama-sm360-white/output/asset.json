@@ -10797,7 +10797,7 @@
         "INTEL_STUD_4"
       ],
       "glb": "output/accessories/intel-mounting-kit.glb",
-      "sha256": "d08ff70d3499fc6c1ed792287e32417d62772cd30d363548bdb3d12d5809cfcf"
+      "sha256": "18060c8ce3f10ab93b7006f4265b6cf1bc34ff20017a439187c57a017755d9db"
     },
     {
       "id": "amd-mounting-kit",
@@ -10808,7 +10808,7 @@
         "AMD_HOOK_2"
       ],
       "glb": "output/accessories/amd-mounting-kit.glb",
-      "sha256": "207a52259f43fa7a90de440a2b48588c888dc6a9ed50ec2e78d7aee72469d902"
+      "sha256": "c86d800438c0e38f6b09f7a0fda44f85b2454e66c6eeff22ec4d70fa17388f8e"
     },
     {
       "id": "hedt-studs",
@@ -10820,7 +10820,7 @@
         "HEDT_STUD_4"
       ],
       "glb": "output/accessories/hedt-studs.glb",
-      "sha256": "f336abb0827b846e6d95965a5be2516e3192fb5478dc42ecc7a3ed47bae55a41"
+      "sha256": "5bee4b0dbc019294478a3205e91d5de2cdf0d161b2e6be925dbb51d48ce66fbf"
     },
     {
       "id": "mounting-cap-nuts",
@@ -10832,7 +10832,7 @@
         "CAP_NUT_4"
       ],
       "glb": "output/accessories/mounting-cap-nuts.glb",
-      "sha256": "54cc70d5f92ae55fcca8b91c1237cd872d5342de930565ae1cd5540948520e58"
+      "sha256": "ba08622336dec244d24665678a6f27d8ee1cc23b64eece864e5b33f4177924a3"
     },
     {
       "id": "case-screws",
@@ -10852,7 +10852,7 @@
         "CASE_SCREW_12"
       ],
       "glb": "output/accessories/case-screws.glb",
-      "sha256": "7b46c9a8da00fb5ea002b073530c752fe97a0c24127c610dd7e4dc8276ad4fd1"
+      "sha256": "aa5e166c53eb931b996e2790b08a76f3e5056dec6d1fa66d8c8b2bb05045852e"
     },
     {
       "id": "thermal-paste",

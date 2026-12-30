@@ -37,5 +37,6 @@
     "ARGB_PASS_WIRE": "Illustrative flexible wire routing",
     "LCD_USB_2": "Board-side plug of a flexible lead. The displayed pose is estimated. Usable reach is unknown.",
     "LCD_WIRE": "Fitted electrical lead in an estimated display pose. Exact length and assembly reach unknown."
-  }
+  },
+  "encoding": "gzip"
 }

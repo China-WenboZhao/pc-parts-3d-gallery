@@ -1,0 +1,854 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "sabrent-rocket-2230-1tb-sb-2130-1tb",
+  "identity": {
+    "manufacturer": "Sabrent",
+    "model": "Rocket 2230 1TB (SB-2130-1TB)",
+    "revision": "SB-2130-1TB"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "title": "Rocket 2230 1TB (SB-2130-1TB) product specifications",
+      "file": "resources/product.html",
+      "locator": "Selected model, gallery, host interface, capacity and dimensions.",
+      "url": "https://sabrent.com/products/sb-2130-1tb",
+      "license": "restricted"
+    },
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_manual",
+      "title": "Rocket 2230 1TB (SB-2130-1TB) documentation",
+      "file": "resources/datasheet.pdf",
+      "locator": "Model lineup, technical specifications or physical installation. SB-2130-1TB is identified by the SKU product page.",
+      "url": "https://sabrent.com/cdn/shop/files/ROCKET-2230_20-_20English_20Manual_451.pdf?v=7112580012416676861",
+      "license": "restricted"
+    },
+    {
+      "id": "label-face",
+      "kind": "manufacturer_photo",
+      "title": "Rocket 2230 1TB (SB-2130-1TB) gallery 6",
+      "file": "resources/label-face.png",
+      "locator": "Whole labeled module in the exact product gallery; labels, test pads and unoccupied fingers.",
+      "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square10_92123b94-81d6-45c6-a65d-b097c88867d7.jpg?v=1686702911",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "perspective",
+      "kind": "manufacturer_photo",
+      "title": "Rocket 2230 1TB (SB-2130-1TB) gallery 3",
+      "file": "resources/perspective.png",
+      "locator": "Alternate product presentation from the same SKU. The outline and end details are visible.",
+      "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square5_89518d5d-f8c5-4ea7-b866-49872920b998.jpg?v=1686702911",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "pcisig-m2",
+      "kind": "standard",
+      "title": "PCI Express M.2 Specification Revision 1.0",
+      "file": "resources/pcisig-m2.pdf",
+      "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "color-managed-front",
+      "kind": "manufacturer_photo",
+      "title": "Product face for glTF texture",
+      "file": "resources/color-managed-front.png",
+      "locator": "The archived gallery view converted to RGB PNG without ICC metadata. Identical pixel values under the same registration.",
+      "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square10_92123b94-81d6-45c6-a65d-b097c88867d7.jpg?v=1686702911",
+      "view": "front",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 30,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "product",
+        "label-face"
+      ]
+    },
+    "depth": {
+      "value": 22,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "product",
+        "label-face"
+      ]
+    },
+    "thickness": {
+      "value": 0.78,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face"
+      ]
+    },
+    "envelopeX": {
+      "value": 30,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "envelopeY": {
+      "value": 2.032,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "envelopeZ": {
+      "value": 22,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "label-face"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "M2-EDGE",
+      "nodeName": "interface:M2-EDGE",
+      "label": "Keyed M.2 module edge",
+      "family": "m2",
+      "component": "module-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "product",
+        "pcisig-m2"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "pcisig-m2",
+            "label-face",
+            "product"
+          ],
+          "locator": "label-face and perspective show 29 + 5 fitted upper lands around one M notch. PCI-SIG M.2 rev 1.0 p.42 Figure 19 gives the nominal 67-land layout for the M-key edge. The reverse face, its populated land count and exact SKU wiring are unassessable from the recorded sources."
+        },
+        "positions": {
+          "value": 75,
+          "status": "nominal",
+          "sourceIds": [
+            "pcisig-m2",
+            "label-face",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 37,
+              "numbering": "column_major"
+            },
+            {
+              "firstPosition": 75,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "pcisig-m2",
+            "label-face",
+            "product"
+          ]
+        },
+        "modeledCount": 67,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "pcisig-m2",
+            "label-face",
+            "product"
+          ],
+          "locator": "label-face and perspective show 29 + 5 fitted upper lands around one M notch. PCI-SIG M.2 rev 1.0 p.42 Figure 19 gives the nominal 67-land layout for the M-key edge. The reverse face, its populated land count and exact SKU wiring are unassessable from the recorded sources."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "m2-key-m",
+        "status": "verified",
+        "sourceIds": [
+          "label-face",
+          "perspective",
+          "product",
+          "pcisig-m2",
+          "label-face",
+          "perspective",
+          "pcisig-m2"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "rowSpan",
+            "value": 18.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyGap",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "faceThickness",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "upperReach",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerReach",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 19.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyOffset",
+            "value": 6.125,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "setback",
+            "value": 0.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "film",
+            "value": 0.01,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bevelRun",
+            "value": 0.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.25,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "bevelDrop",
+            "value": 0.10919,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.03,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "noseCorner",
+            "value": 0.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          28.75,
+          -0.39,
+          11
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RETENTION",
+      "nodeName": "interface:RETENTION",
+      "label": "Motherboard retention seat",
+      "family": "m2-module-retention",
+      "component": "retention-seat",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "pcisig-m2"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "perspective",
+            "pcisig-m2",
+            "label-face",
+            "perspective",
+            "pcisig-m2"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "cutRadius",
+            "value": 1.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "padRadius",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "edgeFilm",
+            "value": 0.015,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "topRadius",
+            "value": 2.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "lowerExtension",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          },
+          {
+            "name": "pcbThickness",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pcisig-m2"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          -0.78,
+          11
+        ],
+        "quaternion": [
+          0.7071067811865476,
+          0,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "model",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "model",
+      "value": "SB-2130-1TB",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Product title, model identifier and supported module form factor."
+    },
+    {
+      "id": "capacity",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "capacity",
+      "value": "1TB",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "label-face"
+      ],
+      "locator": "Specific model selected. Capacity is legible on the module label."
+    },
+    {
+      "id": "form-factor",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "form-factor",
+      "value": "M.2 2230",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Module form factor and length."
+    },
+    {
+      "id": "host-interface",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "host-interface",
+      "value": "PCIe 4.0 x4 NVMe",
+      "status": "verified",
+      "sourceIds": [
+        "product",
+        "datasheet"
+      ],
+      "locator": "Device specification and host interface."
+    },
+    {
+      "id": "modeled-envelope-mm",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "modeled-envelope-mm",
+      "value": [
+        30,
+        22,
+        2.032
+      ],
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "datasheet",
+        "pcisig-m2"
+      ],
+      "locator": "Nominal M.2 module plan and manufacturer thickness. Sabrent dimensions listed in rounded inches."
+    },
+    {
+      "id": "hidden-package-layout",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "hidden-package-layout",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "perspective"
+      ],
+      "locator": "label-face and perspective show the perimeter and shoulders under the opaque covering. The count and individual outlines beneath the cover, including the partial bodies beside the connector-side strip (label-face x970–986, y793–836 px), cannot be recovered in full. The supports are estimated masses. Exact exposed and hidden package heights are unpublished."
+    },
+    {
+      "id": "exposed-package-relief",
+      "subject": "Exposed fitted PCB packages",
+      "predicate": "modeled-package-count-by-region",
+      "value": {
+        "aboveRetentionCutout": 19,
+        "belowRetentionCutout": 8,
+        "lowerEdge": 35,
+        "connectorSide": 8
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "perspective"
+      ],
+      "locator": "Bounds follow individual bodies and terminals in label-face. The raised shoulders in perspective guide the height estimates. The orthographic structural renderer marks depth steps from 0.50 mm, so shallower bodies are easier to see in the oblique geometry view."
+    },
+    {
+      "id": "m2-pin-1-cue",
+      "subject": "M2-EDGE",
+      "predicate": "physical-pin-1-datum",
+      "value": "First upper finger at the long-bank end opposite the M notch",
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "pcisig-m2"
+      ],
+      "locator": "Component face: the white triangle at x1039–1051, y528–542 px in label-face and the same mark in perspective index the first upper finger at the long-bank end opposite the M notch. PCI-SIG M.2 rev 1.0 p.42 Figure 19 identifies that upper finger as pin 1. The exporter omits contacts.pin1 when the same interface has inferred contacts on its hidden reverse face."
+    },
+    {
+      "id": "m2-pin-1-board-mm",
+      "subject": "M2-EDGE",
+      "predicate": "pin-1-centre-board-mm",
+      "value": [
+        28.775,
+        0.005,
+        1.75
+      ],
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "pcisig-m2"
+      ],
+      "locator": "Modeled [X,Y,Z] of the indexed upper land with the board top at Y=0. The nominal layout in PCI-SIG M.2 rev 1.0 p.42 Figure 19 supplies the offset and the unchecked label-face registration supplies the frame."
+    },
+    {
+      "id": "m2-upper-lands",
+      "subject": "M2-EDGE",
+      "predicate": "visible-upper-land-count",
+      "value": {
+        "longBank": 29,
+        "shortBank": 5
+      },
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "perspective"
+      ],
+      "locator": "The exact SKU photos show both upper banks. The count covers the component face."
+    },
+    {
+      "id": "m2-reverse-population-and-wiring",
+      "subject": "M2-EDGE",
+      "predicate": "reverse-population-and-sku-pinout",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "datasheet",
+        "pcisig-m2"
+      ],
+      "locator": "The exact SKU views hide the underside. The Sabrent installation guide does not publish SKU wiring or a fitted land count. PCI-SIG M.2 rev 1.0 p.42 Figure 19 supplies the nominal lower pattern used for the model."
+    },
+    {
+      "id": "pad-interior-purpose",
+      "subject": "Two circular pads below the retention cutout",
+      "predicate": "electrical-purpose-and-cross-section",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "datasheet"
+      ],
+      "locator": "label-face shows dark centres around [422,931] and [422,992] px. The same centres are gold in perspective. The model uses near-flush gold surfaces to represent the oblique view. Under the studio lighting the centres can also appear gold head-on. The photos and installation guide do not give their electrical purpose or a section."
+    },
+    {
+      "id": "nose-bevel-finish",
+      "subject": "M2-EDGE",
+      "predicate": "lead-in-finish",
+      "value": "Gold-toned finish on both visible insertion noses",
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "perspective",
+        "pcisig-m2"
+      ],
+      "locator": "label-face x1096–1105 px and the two noses in perspective show the gold-toned response. PCI-SIG M.2 rev 1.0 p.38 Figure 15 gives the nominal bevel. The images do not identify bevel plating or composition."
+    },
+    {
+      "id": "m2-bevel-outline-check",
+      "subject": "M2-EDGE",
+      "predicate": "outline-check-limitation",
+      "value": "Modelled length 30.00 mm includes the two 0.30 mm lead-ins",
+      "status": "nominal",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "product"
+      ],
+      "locator": "PCI-SIG M.2 rev 1.0 pp.38 and 42 Figures 15 and 19 show the tapered lead-in. The extruded PCB polygon ends at the start of the taper, X29.70 mm. The connector builds the taper to X30.00 mm, which the outline check tests against the shorter polygon and reports as a protrusion."
+    },
+    {
+      "id": "retention-datum-check",
+      "subject": "RETENTION",
+      "predicate": "centred-housing-check-limitation",
+      "value": "Open screw axis at board X0, Z11 mm",
+      "status": "estimated",
+      "sourceIds": [
+        "pcisig-m2",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "PCI-SIG M.2 rev 1.0 p.42 Figure 19 and both exact-part photos show the open arc centered on the card end. The plated land extends inboard from this screw axis, so its bounding-box centre lies 2 mm inboard of the mating datum."
+    },
+    {
+      "id": "face-registration-residual",
+      "subject": "Rocket 2230 1TB (SB-2130-1TB)",
+      "predicate": "held-out-face-registration-residual-px",
+      "value": 6.3685,
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "color-managed-front",
+        "pcisig-m2"
+      ],
+      "locator": "Both face images have the same pixels and show the same nominal registration residual at the held-out key trough against PCI-SIG M.2 rev 1.0 p.42 Figure 19. Package positions and the placed interface frame remain estimated. The perspective gallery image is oblique across multiple planes and is used for visual comparison."
+    }
+  ]
+}

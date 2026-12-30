@@ -30,5 +30,6 @@
   },
   "cableNotes": {
     "FAN_CABLE_PLUG": "Four-wire lead attached to the installed axial rotor. Downward-facing plug seated on the component side."
-  }
+  },
+  "encoding": "gzip"
 }

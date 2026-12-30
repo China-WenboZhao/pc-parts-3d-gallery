@@ -13954,7 +13954,7 @@
         "AMD_SPACER_4"
       ],
       "glb": "output/accessories/amd-mounting-kit.glb",
-      "sha256": "ef11390486a30761a82abbad932c5d77c7658ef3f0e34245e22eaf36972d90af"
+      "sha256": "7c96fe974e286b88e5abe85c4e3315dbfd799e4c4b32410c3fa9ea711539ef99"
     },
     {
       "id": "pwm-splitter",
@@ -13969,7 +13969,7 @@
         "SPLITTER_OUTPUT_2"
       ],
       "glb": "output/accessories/pwm-splitter.glb",
-      "sha256": "4d007d0843f9e19b0fb229aeef6517d96ba940d7b9fc9b5576ac9f574c569c5f"
+      "sha256": "47d257b4184be84c8e8d7906a308dc4cdd248b36922a345f333895e9b556d6ba"
     },
     {
       "id": "intel-mounting-kit",
@@ -13993,7 +13993,7 @@
         "INTEL_SCREW_4"
       ],
       "glb": "output/accessories/intel-mounting-kit.glb",
-      "sha256": "dff13ef31a721b96b651c364b3fa575fe65cebe9105865d73cee355b23764e54"
+      "sha256": "acb722222b6357ad754d2b9f953ae619054f46d22b25a0474876f6b7e70eff4b"
     },
     {
       "id": "thermal-grease",

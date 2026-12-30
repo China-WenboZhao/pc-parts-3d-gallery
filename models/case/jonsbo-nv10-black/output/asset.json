@@ -8200,7 +8200,7 @@
         "BOARD_RISER_SCREW_6"
       ],
       "glb": "output/accessories/board-riser-screw-kit.glb",
-      "sha256": "b525882439ca9f41d20aef429c203f61f0e5a40e571acb4631412246eec204ef"
+      "sha256": "11aac01dd3dd8879cf2624ebf980c9b6804d770333c20ac67bb692b29a3d79a5"
     },
     {
       "id": "washer-kit",
@@ -8216,7 +8216,7 @@
         "WASHER_8"
       ],
       "glb": "output/accessories/washer-kit.glb",
-      "sha256": "9dc77c06ced92294c1c43d32bfda02c2203d621e8d16fdd4e17b935ab714c901"
+      "sha256": "29a1dc678032f9ce544e7c5a449ca1eaab9eecdf1179b4dd1d3abd8a6578a9cb"
     },
     {
       "id": "flex-psu-screw-kit",
@@ -8228,7 +8228,7 @@
         "FLEX_PSU_SCREW_4"
       ],
       "glb": "output/accessories/flex-psu-screw-kit.glb",
-      "sha256": "f8e3cc27c77e081663c6a6c8df4def5b7855264a02a6805c7e7c82b6d6d7c435"
+      "sha256": "ff3daa8fca6e99c9aa4a14e2f170a36e160199193f02917c1c1f5b0b59a75833"
     },
     {
       "id": "hex-wrench-kit",
@@ -8249,7 +8249,7 @@
         "SPARE_FOOT_4"
       ],
       "glb": "output/accessories/spare-foot-kit.glb",
-      "sha256": "1fac2886b011e86899935a7ae5090141e49ada69d779f255e027698a3d21aff1"
+      "sha256": "f49b70f64151f294b20d6d990e26eeb75d4de40eaab95fbec58b81900d360b83"
     }
   ]
 }

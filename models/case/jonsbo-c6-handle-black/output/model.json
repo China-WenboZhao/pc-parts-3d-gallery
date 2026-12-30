@@ -1,0 +1,36 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "case",
+    "version": "1.0.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      202,
+      295.2,
+      266
+    ]
+  },
+  "cableNotes": {
+    "USB3_HEADER_LEAD": "Flexible cable attached to case I/O. Free end displayed in an estimated disconnected pose.",
+    "TYPE_E_LEAD": "Flexible cable attached to case I/O. Free end displayed in an estimated disconnected pose.",
+    "HD_AUDIO_LEAD": "Flexible cable attached to case I/O. Free end displayed in an estimated disconnected pose.",
+    "PANEL_HEADER_LEAD": "Flexible cable attached to case I/O. Free end displayed in an estimated disconnected pose."
+  },
+  "encoding": "gzip"
+}

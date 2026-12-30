@@ -4194,7 +4194,7 @@
         "SYNC_TO_MOTHERBOARD"
       ],
       "glb": "output/accessories/lighting-sync-lead.glb",
-      "sha256": "d3ca22be63e85c56f83d5617591e2e15d9f2a03dea66b57f9207c458fe6e2649"
+      "sha256": "4892244b1e57d80011863ba39144473dba02d039b7f337ba7d3f5672d6b703ac"
     },
     {
       "id": "bundled-card-support",

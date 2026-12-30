@@ -31,5 +31,6 @@
     "PWM_OUT": "Flexible attached harness, illustrative pose and free length.",
     "ARGB_IN": "Flexible attached harness, illustrative pose and free length.",
     "ARGB_THRU": "Flexible attached harness, illustrative pose and free length."
-  }
+  },
+  "encoding": "gzip"
 }

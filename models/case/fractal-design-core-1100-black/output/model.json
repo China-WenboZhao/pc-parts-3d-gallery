@@ -35,5 +35,6 @@
     "POWER_LED_POS": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
     "POWER_LED_NEG": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
     "FAN_POWER_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown."
-  }
+  },
+  "encoding": "gzip"
 }

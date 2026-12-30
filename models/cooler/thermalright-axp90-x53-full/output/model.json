@@ -1,0 +1,31 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "cooler",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -8,
+      -8,
+      -10
+    ],
+    "max": [
+      123,
+      55,
+      111.5
+    ]
+  },
+  "cableNotes": {
+    "FAN_1_PWM_LEAD": "Motherboard end of the single captive TL-9015R lead. Its four rear entries face the fan cable and its open face points along assembly +X in this estimated pose."
+  },
+  "encoding": "gzip"
+}

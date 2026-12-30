@@ -1,0 +1,59 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "psu",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      150,
+      86,
+      140
+    ]
+  },
+  "cableNotes": {
+    "LEAD_M_1_PSU_1": "Cable M_1 (ATX 20+4-pin)",
+    "LEAD_M_1_PSU_2": "Cable M_1 (ATX 20+4-pin)",
+    "LEAD_M_1_DEVICE_1": "Cable M_1 (ATX 20+4-pin)",
+    "LEAD_M_1_LOOM": "Cable M_1 (ATX 20+4-pin)",
+    "LEAD_C_1_PSU_1": "Cable C_1 (EPS 4+4-pin)",
+    "LEAD_C_1_DEVICE_1": "Cable C_1 (EPS 4+4-pin)",
+    "LEAD_C_1_DEVICE_2": "Cable C_1 (EPS 4+4-pin)",
+    "LEAD_C_1_LOOM": "Cable C_1 (EPS 4+4-pin)",
+    "LEAD_P_1_PSU_1": "Cable P_1 (PCIe 6+2-pin)",
+    "LEAD_P_1_DEVICE_1": "Cable P_1 (PCIe 6+2-pin)",
+    "LEAD_P_1_DEVICE_2": "Cable P_1 (PCIe 6+2-pin)",
+    "LEAD_P_1_LOOM": "Cable P_1 (PCIe 6+2-pin)",
+    "LEAD_S_1_PSU_1": "Cable S_1 (SATA power)",
+    "LEAD_S_1_DEVICE_1": "Cable S_1 (SATA power)",
+    "LEAD_S_1_DEVICE_2": "Cable S_1 (SATA power)",
+    "LEAD_S_1_DEVICE_3": "Cable S_1 (SATA power)",
+    "LEAD_S_1_LOOM": "Cable S_1 (SATA power)",
+    "LEAD_S_2_PSU_1": "Cable S_2 (SATA power)",
+    "LEAD_S_2_DEVICE_1": "Cable S_2 (SATA power)",
+    "LEAD_S_2_DEVICE_2": "Cable S_2 (SATA power)",
+    "LEAD_S_2_DEVICE_3": "Cable S_2 (SATA power)",
+    "LEAD_S_2_LOOM": "Cable S_2 (SATA power)",
+    "LEAD_A_1_PSU_1": "Cable A_1 (LP4 peripheral power)",
+    "LEAD_A_1_DEVICE_1": "Cable A_1 (LP4 peripheral power)",
+    "LEAD_A_1_DEVICE_2": "Cable A_1 (LP4 peripheral power)",
+    "LEAD_A_1_DEVICE_3": "Cable A_1 (LP4 peripheral power)",
+    "LEAD_A_1_LOOM": "Cable A_1 (LP4 peripheral power)"
+  },
+  "encoding": "gzip"
+}

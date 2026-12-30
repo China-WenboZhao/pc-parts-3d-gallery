@@ -1,0 +1,761 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "adata-adata-xpg-spectrix-d60g-rgb-ddr4-3200-cl16-16gb-2-8gb-ax4u32008g16a-dt60",
+  "identity": {
+    "manufacturer": "ADATA",
+    "model": "ADATA XPG SPECTRIX D60G RGB DDR4-3200 CL16 16GB (2 × 8GB), AX4U32008G16A-DT60",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_drawing",
+      "file": "resources/datasheet.pdf",
+      "locator": "Manufacturer technical sheet for AX4U32008G16A-DT60: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
+      "url": "https://objects.icecat.biz/objects/mmo_89285156_1626181982_8331_25381.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "catalog",
+      "kind": "product_catalogue",
+      "file": "resources/catalog.json",
+      "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN AX4U32008G16A-DT60. Refer to the published color and the single versus dual-module retail configuration.",
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=ADATA&ProductCode=AX4U32008G16A-DT60",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer product-gallery panel 1. g0.png, first crop (0, 0, 1000, 1000), then tight bounds plus background (28, 319, 976, 659), retained at 948 × 340 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/b2e482b4e2ae58cda5c2d5f01364c00a333cc5c1.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "oblique",
+      "kind": "manufacturer_photo",
+      "file": "resources/oblique.png",
+      "locator": "Manufacturer gallery panel 3, oblique view for height, outer shape and color. Supplied configuration identified by AX4U32008G16A-DT60.",
+      "url": "https://images.icecat.biz/img/gallery/fbc4dc68ebc1eeda8580c90c6b2857f4a18d557c.jpg",
+      "view": "angled",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "depth": {
+      "value": 31.25,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    },
+    "envelopeY": {
+      "value": 8.4,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    },
+    "envelopeZ": {
+      "value": 45.93,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "DIMM-EDGE",
+      "nodeName": "interface:DIMM-EDGE",
+      "label": "ddr4-dimm",
+      "family": "ddr4-dimm",
+      "component": "card-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "catalog",
+        "datasheet",
+        "front"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "front",
+            "catalog"
+          ],
+          "locator": "Front gallery panel 1, y=312–324 px, verifies 67 left and 77 right on the branded face. The catalog lists 288-pin DIMM, implying 144 on the hidden face. The layout reuses the front bank geometry on that face as an estimate in the same module X frame. Rear site distribution and electrical numbering are undocumented. The contract has one evidence status for both rows. The source-documented total is in the product facts and inventory specification."
+        },
+        "positions": {
+          "value": 288,
+          "status": "nominal",
+          "sourceIds": [
+            "front",
+            "catalog"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 24,
+              "rows": 1,
+              "columns": 12,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 36,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 68,
+              "rows": 1,
+              "columns": 41,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 109,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 122,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 145,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 168,
+              "rows": 1,
+              "columns": 12,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 180,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 212,
+              "rows": 1,
+              "columns": 41,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 253,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 266,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "front",
+            "catalog"
+          ]
+        },
+        "modeledCount": 288,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "front",
+            "catalog"
+          ],
+          "locator": "Front gallery panel 1, y=312–324 px, verifies 67 left and 77 right on the branded face. The catalog lists 288-pin DIMM, implying 144 on the hidden face. The layout reuses the front bank geometry on that face as an estimate in the same module X frame. Rear site distribution and electrical numbering are undocumented. The contract has one evidence status for both rows. The source-documented total is in the product facts and inventory specification."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "ddr4-dimm-key",
+        "status": "verified",
+        "sourceIds": [
+          "catalog",
+          "datasheet",
+          "front",
+          "datasheet",
+          "front",
+          "catalog"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "front"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "firstPad",
+            "value": 3.2297,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 56.19645,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 64.45009,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyStep",
+            "value": 5.66989,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.5865,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padFilm",
+            "value": 0.018,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "laminateFilm",
+            "value": 0.008,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "tipSetback",
+            "value": 0.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardThickness",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardWidth",
+            "value": 133.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "edgeDepth",
+            "value": 2.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyFromBrandLeft",
+            "value": 61.1487,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cornerRadius",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "leftRampEnd",
+            "value": 33,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rightRampStart",
+            "value": 99.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rampLength",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "endSetback",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          66.675,
+          -0.635,
+          29.95
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "kit-module-quantity",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "DIMMs supplied per retail SKU",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "module-capacity-gb",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Capacity of each supplied DIMM, GB",
+      "value": 8,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-capacity-gb",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Total retail memory capacity, GB",
+      "value": 16,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "modeled-quantity",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "DIMMs represented by this GLB",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "memory-technology",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "DRAM module generation and desktop form factor",
+      "value": "DDR4 UDIMM",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "transfer-rate",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Advertised data rate, MT/s",
+      "value": 3200,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "cas-latency",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "CAS latency at advertised data rate, cycles",
+      "value": 16,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "contact-count",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Total contact fingers across both faces",
+      "value": 288,
+      "status": "documented",
+      "sourceIds": [
+        "catalog"
+      ],
+      "locator": "Exact AX4U32008G16A-DT60 catalog, Features, Memory form factor: 288-pin DIMM.",
+      "conditions": "Documented total per module. The branded-face split is observed separately; rear geometry is estimated."
+    },
+    {
+      "id": "kit-placement",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Installable units per retail kit",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kit composition in the exact part-number table.",
+      "conditions": "Reuse this one-DIMM asset once per physical module. Use the motherboard population guide for slot selection."
+    },
+    {
+      "id": "envelope-length",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Module length mm",
+      "value": 133.35,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Datasheet p. 1, Specifications, Dimensions (L × W × H) 133.35 × 45.93 × 8.4 mm (±1 mm).",
+      "conditions": "Per fitted module. The generated report uses a shared ±1.5 mm exterior model-check threshold. The source tolerance is ±1 mm."
+    },
+    {
+      "id": "envelope-height",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Module height mm",
+      "value": 45.93,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Datasheet p. 1, Specifications, Dimensions (L × W × H) 133.35 × 45.93 × 8.4 mm (±1 mm).",
+      "conditions": "Per fitted module. The generated report uses a shared ±1.5 mm exterior model-check threshold. The source tolerance is ±1 mm."
+    },
+    {
+      "id": "envelope-thickness",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Overall fitted thickness mm",
+      "value": 8.4,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Datasheet p. 1, Specifications, Dimensions (L × W × H) 133.35 × 45.93 × 8.4 mm (±1 mm).",
+      "conditions": "Per fitted module. The generated report uses a shared ±1.5 mm exterior model-check threshold. The source tolerance is ±1 mm."
+    },
+    {
+      "id": "rear-appearance",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Rear face printing and exact embossing",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "oblique"
+      ],
+      "locator": "Gallery panels 1 and 3 show the branded face, and panel 3 also shows the crown and right end. Neither shows the reverse broad face.",
+      "conditions": "Rear relief follows the visible shell perimeter and the front color family as an illustration. A rear elevation is needed for its printing, color and detailing."
+    },
+    {
+      "id": "front-contact-bank-split",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Visible contact banks on the branded face, left and right of key",
+      "value": [
+        67,
+        77
+      ],
+      "status": "observed",
+      "sourceIds": [
+        "front"
+      ],
+      "locator": "Gallery panel 1 (front.png), y=312–324 px, left contact centres x=31.5–423.0 px and right centres x=462.5–911.5 px.",
+      "conditions": "Left and right refer to the branded face. The unchecked registration gives estimated metric centres. Site labels in the mesh enumerate geometry."
+    },
+    {
+      "id": "rear-contact-layout",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Rear contact bank layout and the scope of the combined contract",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "oblique",
+        "catalog"
+      ],
+      "locator": "Gallery panels 1 and 3 do not resolve the rear land row. The exact catalog documents 288 for the module; panel 1 resolves 144 on the branded face.",
+      "conditions": "The 144 rear positions use the same X coordinates as the front as an estimate. The generated contract has one layout status for both faces. It leaves the populated field and fitted-population inventory check unassessed for inferred layouts. The source-documented total is in the product facts and inventory specification, and the manual check compares it to the modeled count. The contact sheet highlights geometric site 1. Electrical pin 1 and wiring require independent evidence."
+    },
+    {
+      "id": "finger-surface",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Contact finish composition",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front"
+      ],
+      "locator": "Gallery panel 1 shows gold-toned fingers against the dark mask, with dark gaps between lands and near the key around [452,318] px.",
+      "conditions": "Gold-toned PBR finish approximates the picture; alloy, plating stack and thickness require a material specification."
+    },
+    {
+      "id": "bare-pcb-depth",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Bare PCB depth used for the hidden outline, mm",
+      "value": 31.25,
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "oblique",
+        "datasheet"
+      ],
+      "locator": "Gallery panels 1 and 3 conceal the top of the bare board behind the fitted diffuser; datasheet p. 1 dimensions the assembled module.",
+      "conditions": "The reported outline width and depth share one status field. The outline is labelled estimated to avoid classifying the bare-board depth as nominal. The published assembled length is recorded in envelopeX and the envelope-length fact."
+    },
+    {
+      "id": "pcb-visible-packages",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Resolvable exposed PCB footprint groups",
+      "value": {
+        "isolated": 3,
+        "leftWingGroups": 8,
+        "rightWingGroups": 8,
+        "nearKeyGroups": 1
+      },
+      "status": "observed",
+      "sourceIds": [
+        "front"
+      ],
+      "locator": "Gallery panel 1, exposed PCB y=283–303 px. Isolated boxes [36,287]–[50,293], [340,283]–[346,298] and [449,293]–[464,300]. Wings x=75–321 and x=649–901; extra group x=475–484.",
+      "conditions": "Visible separated bodies have fitted meshes. Small pairs use a group envelope where body boundaries cannot be resolved. Package types, heights, contacts, internal group counts, and the short left end row at x=30–38, y=158–206 px remain unassessable."
+    },
+    {
+      "id": "pcb-outline-limits",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Latch fit and round mark on the upper-right PCB shoulder",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "oblique"
+      ],
+      "locator": "Gallery panel 1, y=210–229 and y=255–274 px at x=15, y=208–226 and y=254–273 px at x=933. The round mark is near [929,197] px.",
+      "conditions": "Both latch pairs follow the photo shoulders through the unchanged, unchecked registration. No dimensioned cutouts, paired socket fit trial, or evidence distinguishing a pad from a through hole at the round mark is available."
+    },
+    {
+      "id": "diffuser-return",
+      "subject": "AX4U32008G16A-DT60",
+      "predicate": "Faceted diffuser and powered crown appearance",
+      "value": "Front diamonds and a continuous crown and end return with XPG crown marking",
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "oblique",
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Gallery panel 1 shows the X and four light inserts. Panel 3 shows the right return at x=785–866, y=395–835 px and the crown print around x=660–780, y=348–390 px. Datasheet p. 1 and the catalog identify the dual RGB strips; the catalog describes a metal heatsink.",
+      "conditions": "The sectional depths, closure of the concealed skirt, PCB seating and diffuser radiance are estimated. The GLB uses different metal and emissive diffuser materials on unprojected surfaces. Current front photo projection replaces the PBR finish on visible projected triangles with the common photo material. The software comparison also omits glTF emission. The lighting is a static approximation."
+    }
+  ]
+}

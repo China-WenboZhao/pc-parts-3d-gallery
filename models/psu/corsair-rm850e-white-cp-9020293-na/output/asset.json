@@ -22116,7 +22116,7 @@
         "KIT_ATX24_LOOM"
       ],
       "glb": "output/accessories/atx24.glb",
-      "sha256": "3e95e5721b8fa14c7a745449a4e4957f3b80f2648a189a0ba6745697bea8c4e6"
+      "sha256": "b15bc4c6a6dad50f43f1e4577f6fb47520ee71f1c5891e601fa11aa2aeb29c2a"
     },
     {
       "id": "eps-a",
@@ -22128,7 +22128,7 @@
         "KIT_EPS_A_LOOM"
       ],
       "glb": "output/accessories/eps-a.glb",
-      "sha256": "69ae00dd751dabd0cf7dba1420f495697b3e33af0c7ad2b1c7ac19be3a694256"
+      "sha256": "3177b8177beb7ebd618f95adb7a7bf763f23de51013d04f03446507d7fe495e6"
     },
     {
       "id": "eps-b",
@@ -22140,7 +22140,7 @@
         "KIT_EPS_B_LOOM"
       ],
       "glb": "output/accessories/eps-b.glb",
-      "sha256": "5b4313e09292585d37180309478df64b40ce8b23d20a08c98b9da63c8fa4d3a8"
+      "sha256": "ae176035a7ebcf976f08f9989608945fa08aafb6a41a2df5de7d427c81d518ad"
     },
     {
       "id": "gpu-native",
@@ -22152,7 +22152,7 @@
         "KIT_GPU_NATIVE_COMB"
       ],
       "glb": "output/accessories/gpu-native.glb",
-      "sha256": "a5689802f78f57169bbbba7cb8e4eb90f67ba0c5f1f61ec4bdec3dccd0a7cdf2"
+      "sha256": "9e8d2d49f53b6eba1ea47899050ee67548510ae96ee019ae7c7caf0d59a8c248"
     },
     {
       "id": "gpu-dual",
@@ -22166,7 +22166,7 @@
         "KIT_GPU_DUAL_LOOM"
       ],
       "glb": "output/accessories/gpu-dual.glb",
-      "sha256": "283452a7aada2adcf364fc294f999268f85a22824257706e97fe62badc159700"
+      "sha256": "0b49682af0404f811cd9a1cb6351322ae4a797274fbe8c5473e5e52ac403dda1"
     },
     {
       "id": "gpu-pcie",
@@ -22192,7 +22192,7 @@
         "KIT_SATA4_LOOM"
       ],
       "glb": "output/accessories/sata4.glb",
-      "sha256": "3d581585522751bac922df4a88aaec4e5d69927873b9420d2a9d41836d04e3cb"
+      "sha256": "271e2f5a23e39420fde02434b330b5d7f0d8f08e960ac6b95c7c0b173d533e3d"
     },
     {
       "id": "sata-pata",
@@ -22206,7 +22206,7 @@
         "KIT_SATA_PATA_LOOM"
       ],
       "glb": "output/accessories/sata-pata.glb",
-      "sha256": "aae79843e1c6f3815b84fcd7a402e77966a20e00a8d5d19ee0a0c5a12d9e9a6b"
+      "sha256": "dc8a314c91653d733f6db75ad31f8c1d19fcff86c04451a46d14067ff6f484da"
     },
     {
       "id": "ac",

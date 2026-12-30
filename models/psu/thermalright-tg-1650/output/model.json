@@ -103,5 +103,6 @@
     "LEAD_A_3_DEVICE_3": "Cable A_3 (LP4 peripheral power)",
     "LEAD_A_3_DEVICE_4": "Cable A_3 (LP4 peripheral power)",
     "LEAD_A_3_LOOM": "Cable A_3 (LP4 peripheral power)"
-  }
+  },
+  "encoding": "gzip"
 }
