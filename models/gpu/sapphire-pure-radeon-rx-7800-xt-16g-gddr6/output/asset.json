@@ -18,48 +18,42 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Exact card specification: output display ports, external power, total dimensions, slots, fans and clocks.",
-      "url": "https://www.sapphiretech.com/en/consumer/pure-radeon-rx-7800-xt-16g-gddr6",
-      "license": "restricted"
+      "url": "https://www.sapphiretech.com/en/consumer/pure-radeon-rx-7800-xt-16g-gddr6"
     },
     {
       "id": "media-pack",
       "kind": "manufacturer_gallery_archive",
       "file": "resources/media-pack.bin",
       "locator": "Product-specific manufacturer download. The labeled members supply views of the exact graphics card.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90"
     },
     {
       "id": "pcie-reference",
       "kind": "technical_reference",
       "file": "resources/pcie-reference.bin",
       "locator": "PCI Express physical card edge dimensions and link widths.",
-      "url": "https://en.wikipedia.org/wiki/PCI_Express",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/PCI_Express"
     },
     {
       "id": "dp-reference",
       "kind": "technical_reference",
       "file": "resources/dp-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/DisplayPort",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/DisplayPort"
     },
     {
       "id": "hdmi-reference",
       "kind": "technical_reference",
       "file": "resources/hdmi-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/HDMI",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/HDMI"
     },
     {
       "id": "pcie-six",
       "kind": "technical_reference",
       "file": "resources/pcie-six.jpg",
       "locator": "6+2 PCIe mating cable plug. Connector-side GPU pins inferred where not directly visible.",
-      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg"
     },
     {
       "id": "fan-face",
@@ -67,8 +61,7 @@
       "file": "resources/fan-face.png",
       "locator": "Full maker gallery member 11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c01.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "upper-edge",
@@ -76,8 +69,7 @@
       "file": "resources/upper-edge.png",
       "locator": "Full maker gallery member 11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c04.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "bracket-perspective",
@@ -85,8 +77,7 @@
       "file": "resources/bracket-perspective.png",
       "locator": "Full maker gallery member 11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c03.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "output-face",
@@ -94,8 +85,7 @@
       "file": "resources/output-face.png",
       "locator": "Product archive member 11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c03.jpg, showing the output plate and connector row.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "full-c01",
@@ -103,8 +93,7 @@
       "file": "resources/full-c01.png",
       "locator": "Uncropped native 6000 x 3750 decode of archive member 11330_03_rx7800xt_pure_16gbgddr6_c01.jpg, PNG without resizing or annotation.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "full-c05",
@@ -112,16 +101,14 @@
       "file": "resources/full-c05.png",
       "locator": "Uncropped native 6000 x 3750 decode of archive member 11330_03_rx7800xt_pure_16gbgddr6_c05.jpg, PNG without resizing or annotation.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "surface-c05",
       "kind": "manufacturer_photo",
       "file": "resources/surface-c05.png",
       "locator": "Native 6000x3750 C05 decode; material-only alpha mask and tight crop (654, 973, 5512, 2729). Identical unmasked source pixels at full scale. Master photo full-c05.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90"
     },
     {
       "id": "full-c02",
@@ -129,8 +116,7 @@
       "file": "resources/full-c02.jpg",
       "locator": "11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c02.jpg; original native JPEG from the recorded manufacturer archive, including the finger-side harness, fin break, rear mouths and bored rotor support.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "native-power-c04",
@@ -138,24 +124,21 @@
       "file": "resources/native-power-c04.jpg",
       "locator": "Unmodified original JPEG 11330_03_RX7800XT_PURE_photos/11330_03_rx7800xt_pure_16gbgddr6_c04.jpg from the recorded native manufacturer gallery, 6000 × 3750.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "socket-surround-texture",
       "kind": "manufacturer_photo",
       "file": "resources/socket-surround-texture.png",
       "locator": "Material-only crop (750,1470) to (2040,3590) from native C03. Only six physically occupied screw footprints are filled from adjacent unprinted shield metal by local interpolation to remove duplicate photographed heads. Other pixels, including lettering, retain the native crop values. Reconstructed pixels are estimated material, not observational evidence; native-bracket-c03 is the reference.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90"
     },
     {
       "id": "cover-and-pcb-print",
       "kind": "manufacturer_photo",
       "file": "resources/cover-and-pcb-print.png",
       "locator": "Material-only C01 atlas. The original (451,520)–(5711,2650) shell/hub crop stays at native scale. The three exposed PCB ink patches are taken from unedited C01 under the separate board-plane registration. Only the resampled ink pixels differ in this atlas. The full original photographs are available for comparison. C01 sees the gold tabs and the PCB behind the raised cover at a different parallax. The outline of those same routed PCB tabs in C05 locates the real board plane. The registration compares the exposed master C01 edge to the C05 PCB outline (median 0.040 mm, 90th percentile 0.190 mm). Only the three unobscured C01 ink regions are mapped to the matching solid solder-mask polygons; artwork behind the cover remains undocumented.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11330_03_rx7800xt_pure_16ggddr6/11330_03_rx7800xt_pure_photos.ashx?v=09b74c5f843b4d01980db301a319fd90"
     }
   ],
   "dimensions": {

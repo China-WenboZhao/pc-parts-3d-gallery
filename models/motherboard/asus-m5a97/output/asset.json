@@ -19,8 +19,7 @@
       "title": "M5A97 User’s Manual, E6441",
       "file": "resources/manual.pdf",
       "locator": "ASUS M5A97 user guide E6441, extracted PDF from the English ZIP. §§2.2–2.3 identify the layout, headers and rear I/O.",
-      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM3+/M5A97/E6441_M5A97.zip",
-      "license": "restricted"
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM3+/M5A97/E6441_M5A97.zip"
     },
     {
       "id": "top",
@@ -28,8 +27,7 @@
       "file": "resources/top.png",
       "locator": "Newegg exact M5A97, item 13-131-767, gallery image 04. Original 1280×960 JPEG decoded to PNG at native dimensions.",
       "url": "https://c1.neweggimages.com/ProductImageCompressAll1280/13-131-767-04.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "oblique-rear",
@@ -37,8 +35,7 @@
       "file": "resources/oblique-rear.png",
       "locator": "Newegg exact M5A97, item 13-131-767, gallery image 03. Original 1280×960 JPEG decoded to PNG at native dimensions.",
       "url": "https://c1.neweggimages.com/ProductImageCompressAll1280/13-131-767-03.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "underside",
@@ -46,8 +43,7 @@
       "file": "resources/underside.png",
       "locator": "Newegg exact M5A97, item 13-131-767, gallery image 05. Original 1280×960 JPEG decoded to PNG at native dimensions.",
       "url": "https://c1.neweggimages.com/ProductImageCompressAll1280/13-131-767-05.jpg",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "three-quarter",
@@ -55,8 +51,7 @@
       "file": "resources/three-quarter.png",
       "locator": "Newegg exact M5A97, item 13-131-767, gallery image 02. Original 1280×960 JPEG decoded to PNG at native dimensions.",
       "url": "https://c1.neweggimages.com/ProductImageCompressAll1280/13-131-767-02.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "asus-top",
@@ -65,8 +60,7 @@
       "file": "resources/asus-top.png",
       "locator": "ASUS original product gallery wlwpxOCHGKQvVRLb, StxBCuqDMFu9n4Yi_1000.jpg. Native-size JPEG decoded to PNG. Rotated 90° counterclockwise to orient rear I/O at left and processor power at top.",
       "url": "https://www.asus.com/media/global/products/wlwpxOCHGKQvVRLb/StxBCuqDMFu9n4Yi_1000.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "asus-oblique",
@@ -75,8 +69,7 @@
       "file": "resources/asus-oblique.png",
       "locator": "ASUS original product gallery wlwpxOCHGKQvVRLb, EXNuFGRDNdMOrMKG_1000.jpg. Native-size JPEG decoded to PNG.",
       "url": "https://www.asus.com/media/global/products/wlwpxOCHGKQvVRLb/EXNuFGRDNdMOrMKG_1000.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "asus-rear",
@@ -85,16 +78,14 @@
       "file": "resources/asus-rear.png",
       "locator": "ASUS original product gallery wlwpxOCHGKQvVRLb, 4tw3H0bQI5n2ZUVJ_1000.jpg. Native-size JPEG decoded to PNG.",
       "url": "https://www.asus.com/media/global/products/wlwpxOCHGKQvVRLb/4tw3H0bQI5n2ZUVJ_1000.jpg",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "layout",
       "kind": "manufacturer_drawing",
       "file": "resources/layout.png",
       "locator": "Manual p. 2-2, section 2.2.1, rendered at 144 dpi.",
-      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM3+/M5A97/E6441_M5A97.zip",
-      "license": "restricted"
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM3+/M5A97/E6441_M5A97.zip"
     },
     {
       "id": "atx-layout",
@@ -102,8 +93,7 @@
       "title": "ATX Specification version 2.2",
       "file": "resources/atx-layout.pdf",
       "locator": "Section 3.2, figure 3, mounting holes, and rear panel aperture drawing.",
-      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf",
-      "license": "redistributable"
+      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf"
     },
     {
       "id": "lib:asus-m5a97-asus-manual-e6441",
@@ -112,8 +102,7 @@
       "locator": "E6441_M5A97.pdf extracted from the zip listed as 'M5A97 User's Manual (English)', version E6441, 2011/06/30, on the ASUS support manual list (GetPDManual, model M5A97; www.asus.com/supportonly/M5A97/HelpDesk_Manual/); the cover prints M5A97, E6441, First Edition (V1) May 2011; 112 PDF pages; manual page 2-n is PDF page 16+n, page x is PDF page 10; pages cited per fact",
       "url": "lib:asus-m5a97-asus-manual-e6441",
       "scope": "generic_candidate",
-      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c",
-      "license": "restricted"
+      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c"
     },
     {
       "id": "lib:atx-specification-2-2",
@@ -122,8 +111,7 @@
       "locator": "Version 2.2, 26 pages: 3.1 Board Size p. 9; 3.2 Mounting Hole Placement, Table 2 p. 9 and Figure 2 p. 10; Figure 3 Sample ATX Layout Diagram p. 12, dimensions in inches from datum hole A",
       "url": "lib:atx-specification-2-2",
       "scope": "generic_candidate",
-      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e",
-      "license": "redistributable"
+      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e"
     },
     {
       "id": "lib:cfr-47-68-500-2000",
@@ -132,8 +120,7 @@
       "locator": "47 CFR Ch. I (10-1-00 Edition), Volume 3, section 68.500, pp. 389-432 of the volume; the miniature 8-position series jack is paragraph (d), Figures 68.500(d)(2)(i) and (d)(3)(i), pp. 409-410",
       "url": "lib:cfr-47-68-500-2000",
       "scope": "generic_candidate",
-      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d",
-      "license": "restricted"
+      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d"
     },
     {
       "id": "lib:foxconn-303-0000-2659",
@@ -142,8 +129,7 @@
       "locator": "PDF page 1: customer drawing 303-0000-2659 revision A, sheet 1 of 1, A4 landscape, units mm, tolerances .X +/-0.25, .XX +/-0.20, .XXX +/-0.15; front, top and side views, SECTION A-A, SECTION C-C and the RECOMMENDED P.C.B. LAYOUT. Page 2: material sheet 303-0500-2659; page 3: specification 303-0300-2659. Fetched from the LCSC datasheet link https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_FOXCONN-LE18071-Z50D-4F_C426236.pdf",
       "url": "lib:foxconn-303-0000-2659",
       "scope": "generic_candidate",
-      "sha256": "f439fa6cfd1a0e4b06e8d45e6d559088b2fc0bf57b09b2899396203d779fafa7",
-      "license": "restricted"
+      "sha256": "f439fa6cfd1a0e4b06e8d45e6d559088b2fc0bf57b09b2899396203d779fafa7"
     },
     {
       "id": "lib:kingston-kvr1333d3n9-4g",
@@ -152,8 +138,7 @@
       "locator": "Document No. VALUERAM0843-001.E00, page 2: MODULE DIMENSIONS drawing (units millimetres)",
       "url": "lib:kingston-kvr1333d3n9-4g",
       "scope": "generic_candidate",
-      "sha256": "2eb65c9f168fbcd52fc4859a0daadb1c214f90aa09e15f1ed80e303ad55201d6",
-      "license": "restricted"
+      "sha256": "2eb65c9f168fbcd52fc4859a0daadb1c214f90aa09e15f1ed80e303ad55201d6"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -162,8 +147,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     },
     {
       "id": "lib:ssi-eeb-2011-1-0-1",
@@ -172,8 +156,7 @@
       "locator": "the whole document",
       "url": "lib:ssi-eeb-2011-1-0-1",
       "scope": "generic_candidate",
-      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de",
-      "license": "restricted"
+      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -182,8 +165,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     }
   ],
   "dimensions": {

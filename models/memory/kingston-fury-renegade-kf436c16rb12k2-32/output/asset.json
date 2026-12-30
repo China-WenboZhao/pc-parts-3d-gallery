@@ -18,16 +18,14 @@
       "kind": "manufacturer_drawing",
       "file": "resources/datasheet.pdf",
       "locator": "Manufacturer technical sheet for KF436C16RB12K2/32: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
-      "url": "https://www.kingston.com/datasheets/KF436C16RB12K2_32.pdf",
-      "license": "restricted"
+      "url": "https://www.kingston.com/datasheets/KF436C16RB12K2_32.pdf"
     },
     {
       "id": "catalog",
       "kind": "product_catalogue",
       "file": "resources/catalog.json",
       "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN KF436C16RB12K2/32. Refer to the published color and the single versus dual-module retail configuration.",
-      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KF436C16RB12K2%2F32",
-      "license": "restricted"
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KF436C16RB12K2%2F32"
     },
     {
       "id": "front",
@@ -35,8 +33,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer product-gallery panel 3. g2.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (100, 272, 1501, 727), retained at 1150 × 373 pixels.",
       "url": "https://images.icecat.biz/img/gallery/d7a8a824fd4e0847b72acf3cccce36675bea83e5.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "reverse",
@@ -44,8 +41,7 @@
       "file": "resources/reverse.png",
       "locator": "Manufacturer product-gallery panel 4. g3.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (100, 273, 1501, 727), retained at 1150 × 373 pixels.",
       "url": "https://images.icecat.biz/img/gallery/f6e78c763d4bb68422bfa82ce135fa30fb2e9904.jpg",
-      "view": "reverse",
-      "license": "restricted"
+      "view": "reverse"
     },
     {
       "id": "oblique",
@@ -53,8 +49,7 @@
       "file": "resources/oblique.png",
       "locator": "Manufacturer gallery panel 2, oblique view for height, outer shape and color. Supplied configuration identified by KF436C16RB12K2/32.",
       "url": "https://images.icecat.biz/img/gallery/420151b6ee476b30c03ebce03ba74029c483c9a5.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     }
   ],
   "dimensions": {

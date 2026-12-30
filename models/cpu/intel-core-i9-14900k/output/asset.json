@@ -18,40 +18,35 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Processor SKU, package, official ordering and specifications.",
-      "url": "https://www.intel.cn/content/www/cn/zh/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/specifications.html",
-      "license": "restricted"
+      "url": "https://www.intel.cn/content/www/cn/zh/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/specifications.html"
     },
     {
       "id": "manual",
       "kind": "manufacturer_manual",
       "file": "resources/manual.html",
       "locator": "Manufacturer installation or package mechanical guide covering this processor family.",
-      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/raptor-lake-s/13th-generation-core-processors-datasheet-volume-1-of-2/package-mechanical-attributes/",
-      "license": "restricted"
+      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/raptor-lake-s/13th-generation-core-processors-datasheet-volume-1-of-2/package-mechanical-attributes/"
     },
     {
       "id": "package-size",
       "kind": "technical_reference",
       "file": "resources/package-size.html",
       "locator": "Package seating dimensions for the socket specified by the manufacturer.",
-      "url": "https://en.wikipedia.org/wiki/LGA_1700",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/LGA_1700"
     },
     {
       "id": "front",
       "kind": "editorial_photo",
       "file": "resources/front.png",
       "locator": "Full-field PNG conversion of the exact review image for geometry registration.",
-      "url": "https://tpucdn.com/review/intel-core-i9-14900k/images/cpu-front.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/intel-core-i9-14900k/images/cpu-front.jpg"
     },
     {
       "id": "back",
       "kind": "editorial_photo",
       "file": "resources/back.png",
       "locator": "Full-field PNG conversion of the exact review image for geometry registration.",
-      "url": "https://tpucdn.com/review/intel-core-i9-14900k/images/cpu-back.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/intel-core-i9-14900k/images/cpu-back.jpg"
     }
   ],
   "dimensions": {

@@ -19,8 +19,7 @@
       "title": "ASUS published specifications for ROG-ASTRAL-RTX5090-O32G-WHITE",
       "file": "resources/specifications.html",
       "locator": "Tech Specs table, model, dimensions, outputs, bus, slots, power and memory",
-      "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-white/spec/",
-      "license": "restricted"
+      "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-white/spec/"
     },
     {
       "id": "product",
@@ -28,8 +27,7 @@
       "title": "ASUS ROG Astral White product overview",
       "file": "resources/product.html",
       "locator": "Quad-Fan Force, FanConnect II, Power Detector+ and Dual BIOS sections",
-      "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-white/",
-      "license": "restricted"
+      "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-white/"
     },
     {
       "id": "fan-face",
@@ -38,8 +36,7 @@
       "file": "resources/fan-face.png",
       "locator": "Exact white OC edition product gallery, photograph 2",
       "url": "https://dlcdnwebimgs.asus.com/gain/8730AFCA-B74F-49D9-B1B5-3C25AA0012FB",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "backplate-face",
@@ -48,8 +45,7 @@
       "file": "resources/backplate-face.png",
       "locator": "Exact white OC edition product gallery, photograph 4",
       "url": "https://dlcdnwebimgs.asus.com/gain/BAA2E677-E877-4E32-9D10-91EF89593943",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "power-edge",
@@ -58,8 +54,7 @@
       "file": "resources/power-edge.png",
       "locator": "Exact white OC edition product gallery, photograph 6",
       "url": "https://dlcdnwebimgs.asus.com/gain/3C63FF8D-8D85-4C9D-866E-194C7F19EA0A",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "slot-bracket",
@@ -68,8 +63,7 @@
       "file": "resources/slot-bracket.png",
       "locator": "Exact white OC edition product gallery, photograph 7",
       "url": "https://dlcdnwebimgs.asus.com/gain/AE1961CB-7F6D-42E8-8115-B47D5DE6C3E9",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "oblique-bracket",
@@ -78,8 +72,7 @@
       "file": "resources/oblique-bracket.png",
       "locator": "Exact white OC edition product gallery, photograph 3",
       "url": "https://dlcdnwebimgs.asus.com/gain/6C19080F-FD09-4D52-8942-7C5FC0CC97BF",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "fanconnect-detail",
@@ -87,8 +80,7 @@
       "title": "fanconnect-ii close-up",
       "file": "resources/fanconnect-detail.jpg",
       "locator": "ASUS feature close-up on this product page",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/img/game/fanconnect-ii.jpg",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/img/game/fanconnect-ii.jpg"
     },
     {
       "id": "bios-detail",
@@ -96,8 +88,7 @@
       "title": "dual-bios close-up",
       "file": "resources/bios-detail.jpg",
       "locator": "ASUS feature close-up on this product page",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/img/game/dual-bios.jpg",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/img/game/dual-bios.jpg"
     },
     {
       "id": "installation-guide",
@@ -105,8 +96,7 @@
       "title": "ASUS Graphics Card Quick Start Guide",
       "file": "resources/installation-guide.pdf",
       "locator": "Graphics card installation, slot seating, power connection",
-      "url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/Q28702_ASUS_Graphics_Card_QSG_V5_WEB.pdf",
-      "license": "restricted"
+      "url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/Q28702_ASUS_Graphics_Card_QSG_V5_WEB.pdf"
     },
     {
       "id": "power-guide",
@@ -114,8 +104,7 @@
       "title": "ASUS 16-pin graphics-card power-cable guide",
       "file": "resources/power-guide.pdf",
       "locator": "Illustrations of the plug fully seated in the 16-pin socket",
-      "url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/How_to_plug_in_the_6-pin_power_cable_properly.pdf",
-      "license": "restricted"
+      "url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/How_to_plug_in_the_6-pin_power_cable_properly.pdf"
     },
     {
       "id": "intel-dc",
@@ -123,8 +112,7 @@
       "title": "Intel ATX12VO 2.11 desktop power supply design guide, DC Connectors",
       "file": "resources/intel-dc.html",
       "locator": "Intel ATX Version 3 multi-rail desktop platform power supply design guide, PCIe add-in card DC connectors: nominal six/eight pin and 12+4 terminal mating interfaces. The ASUS accessory entry and installation guides establish which ends are present.",
-      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/",
-      "license": "restricted"
+      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/"
     },
     {
       "id": "maker-fin-spacing-film",
@@ -132,8 +120,7 @@
       "title": "ROG Astral fin construction film on the exact White product page",
       "file": "resources/maker-fin-spacing-film.mp4",
       "locator": "Engineered Fin Spacing animation. Plate hems, stepped banks and lanced interlocks are visible in the shared construction detail. The exact White gallery supplies the exterior finish.",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/video/fin-spacing.mp4",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/video/fin-spacing.mp4"
     },
     {
       "id": "chamber-construction",
@@ -141,8 +128,7 @@
       "title": "ROG Astral vapor chamber and longitudinal heatpipes",
       "file": "resources/chamber-construction.jpg",
       "locator": "Manufacturer construction image accompanying the milled vapor chamber section. The exact route behind the fin bank is occluded in installed White product views.",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/video/vapor-chamber.jpg",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/85e82f0d-813e-4195-b3b5-cab442241219/v1/video/vapor-chamber.jpg"
     },
     {
       "id": "pcie-6plus2-mate",
@@ -150,8 +136,7 @@
       "title": "PCI Express 6+2 cable plug, mating towers",
       "file": "resources/pcie-6plus2-mate.jpg",
       "locator": "Generic mating cable viewed from the nose, latch uppermost. Used only to infer PCIe tower profiles on the adapter input identified by ASUS power-guide p. 1.",
-      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -160,8 +145,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     }
   ],
   "dimensions": {

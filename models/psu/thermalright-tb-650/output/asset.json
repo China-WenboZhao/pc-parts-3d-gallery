@@ -19,8 +19,7 @@
       "title": "TB-650 product",
       "file": "resources/product.html",
       "locator": "Technical Spec section, model name and official image gallery.",
-      "url": "https://www.thermalright.com/product/tb-650/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/tb-650/"
     },
     {
       "id": "wiring",
@@ -28,8 +27,7 @@
       "title": "TB-650 wiring",
       "file": "resources/wiring.png",
       "locator": "Gallery image 6. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Cable lengths and connector distribution drawing.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2024/08/TB-650-R3-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2024/08/TB-650-R3-1.jpg"
     },
     {
       "id": "side",
@@ -38,8 +36,7 @@
       "file": "resources/side.png",
       "locator": "Gallery image 3. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2024/08/3-3.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "ac",
@@ -48,8 +45,7 @@
       "file": "resources/ac.png",
       "locator": "Gallery image 4. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2024/08/4-3.jpg",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "fan",
@@ -58,8 +54,7 @@
       "file": "resources/fan.png",
       "locator": "Gallery image 5. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2024/08/5-3.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "modular",
@@ -68,8 +63,7 @@
       "file": "resources/modular.png",
       "locator": "Gallery image 2. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2024/08/2-3.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "atx-mount",
@@ -77,8 +71,7 @@
       "title": "Intel ATX12V Power Supply Design Guide v2.2",
       "file": "resources/atx-mount.pdf",
       "locator": "Industry reference for the device-side connector or ATX case mount; exact Thermalright drawing and photographs determine fitted interfaces.",
-      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
-      "license": "restricted"
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf"
     }
   ],
   "dimensions": {

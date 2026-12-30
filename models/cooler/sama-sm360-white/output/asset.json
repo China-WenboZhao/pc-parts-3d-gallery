@@ -19,8 +19,7 @@
       "title": "SAMA SM360 BK/WH manufacturer specification",
       "file": "resources/product.html",
       "locator": "SM360, specifications table including cooling hardware, dimensions and sockets",
-      "url": "https://www.samagears.com/sm360/",
-      "license": "restricted"
+      "url": "https://www.samagears.com/sm360/"
     },
     {
       "id": "selected-white",
@@ -28,8 +27,7 @@
       "title": "Aojie SAMA SM360 LCD selected White-360",
       "file": "resources/selected-white.html",
       "locator": "SM360 white 360 mm product, option ID 41376078200893 and manufacturer gallery",
-      "url": "https://www.sama.ltd/products/sama-sm360-cpu-liquid-cooler?variant=41376078200893",
-      "license": "restricted"
+      "url": "https://www.sama.ltd/products/sama-sm360-cpu-liquid-cooler?variant=41376078200893"
     },
     {
       "id": "sheet",
@@ -37,8 +35,7 @@
       "title": "SAMA SM360 product and illustrated hardware sheet",
       "file": "resources/sheet.jpg",
       "locator": "White product, cold plate and fan detail, LCD callouts, radiator and mounting hardware diagram positions 1–10",
-      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778834631-SM360-%E5%AE%98%E7%BD%91-3840-31.jpg",
-      "license": "restricted"
+      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778834631-SM360-%E5%AE%98%E7%BD%91-3840-31.jpg"
     },
     {
       "id": "face-original",
@@ -46,8 +43,7 @@
       "title": "White SM360 source view 1",
       "file": "resources/face-original.jpg",
       "locator": "White 360 gallery; original 2000 × 2000 JPEG",
-      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_8.jpg?v=1716001098",
-      "license": "restricted"
+      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_8.jpg?v=1716001098"
     },
     {
       "id": "side-original",
@@ -55,8 +51,7 @@
       "title": "White SM360 source view 2",
       "file": "resources/side-original.jpg",
       "locator": "White 360 gallery; original 2000 × 2000 JPEG",
-      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_11.jpg?v=1716001098",
-      "license": "restricted"
+      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_11.jpg?v=1716001098"
     },
     {
       "id": "open-loop-original",
@@ -64,8 +59,7 @@
       "title": "White SM360 source view 3",
       "file": "resources/open-loop-original.jpg",
       "locator": "White 360 gallery; original 2000 × 2000 JPEG",
-      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_9.jpg?v=1716001097",
-      "license": "restricted"
+      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_9.jpg?v=1716001097"
     },
     {
       "id": "vertical-original",
@@ -73,8 +67,7 @@
       "title": "White SM360 source view 4",
       "file": "resources/vertical-original.jpg",
       "locator": "White 360 gallery; original 2000 × 2000 JPEG",
-      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_10.jpg?v=1716001097",
-      "license": "restricted"
+      "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_10.jpg?v=1716001097"
     },
     {
       "id": "installed",
@@ -82,8 +75,7 @@
       "title": "SAMA CN installed SM360 white",
       "file": "resources/installed.jpg",
       "locator": "Manufacturer video IGW_I1RuaTY, roof-mounted white SM360 installed with ring LCD and the two white sleeves to radiator.",
-      "url": "https://i.ytimg.com/vi/IGW_I1RuaTY/maxresdefault.jpg",
-      "license": "restricted"
+      "url": "https://i.ytimg.com/vi/IGW_I1RuaTY/maxresdefault.jpg"
     },
     {
       "id": "sm360led-install",
@@ -91,8 +83,7 @@
       "title": "SAMA CN SM360LED liquid cooler installation instruction",
       "file": "resources/sm360led-install.html",
       "locator": "Manufacturer installation sequence --Wzrf8R3W0. The title is SM360LED, the round-LCD model with the matching mount kit. Extrapolation to the white SM360 specimen is stated in the knowledge and terminal evidence.",
-      "url": "https://www.youtube.com/watch?v=--Wzrf8R3W0",
-      "license": "restricted"
+      "url": "https://www.youtube.com/watch?v=--Wzrf8R3W0"
     },
     {
       "id": "lcd-usb-step",
@@ -100,8 +91,7 @@
       "title": "SAMA CN SM360LED LCD cable step",
       "file": "resources/lcd-usb-step.jpg",
       "locator": "Video still with the actual instruction “Connect the LCD 9-Pin connector to an internal USB 2.0 header on the motherboard.” Does not resolve the contact face or individual wiring.",
-      "url": "https://i.ytimg.com/vi/--Wzrf8R3W0/hq3.jpg",
-      "license": "restricted"
+      "url": "https://i.ytimg.com/vi/--Wzrf8R3W0/hq3.jpg"
     },
     {
       "id": "side",
@@ -110,8 +100,7 @@
       "file": "resources/side.png",
       "locator": "Exact manufacturer image converted losslessly from decoded JPEG pixels to PNG for registration.",
       "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_11.jpg?v=1716001098",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "open-loop",
@@ -120,8 +109,7 @@
       "file": "resources/open-loop.png",
       "locator": "Exact manufacturer image converted losslessly from decoded JPEG pixels to PNG for registration.",
       "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_9.jpg?v=1716001097",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "sheet-photo",
@@ -129,8 +117,7 @@
       "title": "White SM360 cold plate, fan, pump and mounting illustrations",
       "file": "resources/sheet-photo.png",
       "locator": "Complete manufacturer datasheet plate at native resolution, used for component finishes and geometry in the detail panels.",
-      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778834631-SM360-%E5%AE%98%E7%BD%91-3840-31.jpg",
-      "license": "restricted"
+      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778834631-SM360-%E5%AE%98%E7%BD%91-3840-31.jpg"
     },
     {
       "id": "fan-bank",
@@ -139,8 +126,7 @@
       "file": "resources/fan-bank.png",
       "locator": "Full pixel array from white gallery #3. PNG omits the extraneous ICC profile metadata for glTF 2.0. Flexible block and tube pose differs from other views.",
       "url": "https://cdn.shopify.com/s/files/1/0598/7437/7789/files/360_9.jpg?v=1716001097",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "white-front-alt",
@@ -148,8 +134,7 @@
       "title": "SAMA SM360 White alternate front photograph",
       "file": "resources/white-front-alt.png",
       "locator": "SAMA SM360 gallery, white radiator, three white fans and round LCD block. The loose electrical plugs are outside the view.",
-      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778836823-%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_17788357075569-1024x1024.png",
-      "license": "restricted"
+      "url": "https://www.samagears.com/wp-content/uploads/2026/05/1778836823-%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_17788357075569-1024x1024.png"
     },
     {
       "id": "white-installed-side",
@@ -157,8 +142,7 @@
       "title": "SAMA CN, liquid cooler SM360 white, installed side view",
       "file": "resources/white-installed-side.jpg",
       "locator": "White edition installed in a case in the SAMA CN video IGW_I1RuaTY, third preview image. The radiator, fan bank and round LCD are visible. The free fan and USB cable ends are concealed.",
-      "url": "https://i.ytimg.com/vi/IGW_I1RuaTY/hq3.jpg",
-      "license": "restricted"
+      "url": "https://i.ytimg.com/vi/IGW_I1RuaTY/hq3.jpg"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -167,8 +151,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     }
   ],
   "dimensions": {

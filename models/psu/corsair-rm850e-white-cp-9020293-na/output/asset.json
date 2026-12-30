@@ -19,8 +19,7 @@
       "title": "2025 RMe Series Quick Start Guide",
       "file": "resources/manual.html",
       "locator": "INCLUDED CABLES, RM850e Specifications and Step 2.",
-      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en"
     },
     {
       "id": "product",
@@ -28,8 +27,7 @@
       "title": "CP-9020293-NA exact white product and cable table",
       "file": "resources/product.html",
       "locator": "CP-9020293-NA SKU, Cable Listing, Tech Specs and package-specific gallery.",
-      "url": "https://www-corsair-com.translate.goog/us/en/p/psu/cp-9020293-na/rme-series-rm850e-fully-modular-low-noise-atx-power-supply-white-na-cp-9020293-na?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/p/psu/cp-9020293-na/rme-series-rm850e-fully-modular-low-noise-atx-power-supply-white-na-cp-9020293-na?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en"
     },
     {
       "id": "angled",
@@ -38,8 +36,7 @@
       "file": "resources/angled.png",
       "locator": "Three quarter fan and modular face; asymmetric top edge and metalwork.",
       "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_01.png",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "fan",
@@ -47,8 +44,7 @@
       "title": "RM850e White gallery 04",
       "file": "resources/fan.png",
       "locator": "Factory fan grille and hub seen head-on; 120 mm fan stated.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_04.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_04.png"
     },
     {
       "id": "cable-chart",
@@ -56,8 +52,7 @@
       "title": "RM850e White gallery 05",
       "file": "resources/cable-chart.png",
       "locator": "Exact white SKU cable count and source ends; eight modular DC cables.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_05.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_05.png"
     },
     {
       "id": "box",
@@ -66,8 +61,7 @@
       "file": "resources/box.png",
       "locator": "Exact retail packaging and metal chassis.",
       "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_07.png",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "ac",
@@ -76,8 +70,7 @@
       "file": "resources/ac.png",
       "locator": "Straight rear exhaust elevation, IEC inlet, mains switch and four threaded holes.",
       "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_10.png",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "modular",
@@ -86,8 +79,7 @@
       "file": "resources/modular.png",
       "locator": "Straight DC panel elevation of all eight receptacles, latch side and labeling.",
       "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_11.png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "side",
@@ -96,8 +88,7 @@
       "file": "resources/side.png",
       "locator": "White nameplate side elevation.",
       "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_12.png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "atx-mount",
@@ -105,8 +96,7 @@
       "title": "Intel ATX12V Power Supply Design Guide v2.2",
       "file": "resources/atx-mount.pdf",
       "locator": "Fig 10 mechanical outline; match asymmetric axes to exact gallery photograph of AC face.",
-      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
-      "license": "restricted"
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf"
     },
     {
       "id": "native-plug",
@@ -114,8 +104,7 @@
       "title": "Corsair RM850e white native plug, gallery 03",
       "file": "resources/native-plug.png",
       "locator": "Close view of the 12 dark projecting power towers, white four-position carrier and latch.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_03.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_03.png"
     },
     {
       "id": "eps-four-plus-four",
@@ -123,8 +112,7 @@
       "title": "Nominal 4+4-pin EPS cable plug geometry",
       "file": "resources/eps-four-plus-four.jpg",
       "locator": "Pin-side photo of separated nominal four-pin shell halves; clip faces and asymmetrical key profiles. Reference for the device connector family; exact OEM shell mould not identified.",
-      "url": "https://www.playtool.com/pages/psuconnectors/eps4plus4.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/eps4plus4.jpg"
     },
     {
       "id": "pcie-six-plus-two",
@@ -132,8 +120,7 @@
       "title": "Nominal PCIe 6+2-pin cable plug geometry",
       "file": "resources/pcie-six-plus-two.jpg",
       "locator": "Pin-side photo of separated six- and two-pin housing and protruding latch, reference for family.",
-      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg"
     },
     {
       "id": "intel-dc",
@@ -141,8 +128,7 @@
       "title": "Intel ATX12VO 2.11 desktop power supply design guide, DC Connectors",
       "file": "resources/intel-dc.html",
       "locator": "PCI Express 12V-2x6 Auxiliary Power Connector, included drawings image21, image23 and image25; cable and header mating face outlines, sideband pitch and tolerance.",
-      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/",
-      "license": "restricted"
+      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/"
     },
     {
       "id": "side-rgb",
@@ -150,8 +136,7 @@
       "title": "RGB projection of RM850e White gallery 12",
       "file": "resources/side-rgb.png",
       "locator": "Original gallery image converted to RGB on white for conforming PNG/glTF appearance. Same canvas and geometry.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_12.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_12.png"
     },
     {
       "id": "fan-rgb",
@@ -159,8 +144,7 @@
       "title": "RGB projection of RM850e White gallery 04",
       "file": "resources/fan-rgb.png",
       "locator": "Original gallery image converted to RGB on white for conforming PNG/glTF appearance. Same canvas and geometry.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_04.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_04.png"
     },
     {
       "id": "modular-liner",
@@ -168,8 +152,7 @@
       "title": "RM850e White modular gallery, recessed plastic appearance map",
       "file": "resources/modular-liner.png",
       "locator": "Same-canvas appearance derivative of the exact gallery image, for projection on rigid painted or moulded surfaces. 2 × 5, 2 × 9, 2 × 6 main and lower Type 4 fields. Only the front terminal glints are replaced by scanline interpolation between nearby dark well pixels. The small native sense pocket retains a uniform estimated interior material. Hidden albedo is estimated. The original gallery is the comparison and dimensional source.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_11.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_11.png"
     },
     {
       "id": "ac-liner",
@@ -177,8 +160,7 @@
       "title": "RM850e White ac gallery, recessed plastic appearance map",
       "file": "resources/ac-liner.png",
       "locator": "Same-canvas appearance derivative of the exact gallery image, for projection on rigid painted or moulded surfaces. C14 well at x85–287 y535–677. The three photographed blade silhouettes are interpolated between adjacent liner pixels in x121–161 y538–641, x233–271 y538–641 and x174–216 y582–671. Hidden albedo is estimated. The original gallery is the comparison and dimensional source.",
-      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_10.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,w_1200,h_1200,q_95,f_png/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_10.png"
     }
   ],
   "dimensions": {

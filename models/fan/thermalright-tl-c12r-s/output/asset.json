@@ -18,32 +18,28 @@
       "kind": "manufacturer_product_page",
       "file": "resources/product.html",
       "locator": "Exact product listing with dimensions, power and connectivity.",
-      "url": "https://www.thermalright.com/product/tl-c12r-s/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/tl-c12r-s/"
     },
     {
       "id": "front-original",
       "kind": "manufacturer_gallery_asset",
       "file": "resources/front-original.jpeg",
       "locator": "Original front gallery image, unmodified.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-4-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-4-1.jpg"
     },
     {
       "id": "drawing",
       "kind": "manufacturer_drawing",
       "file": "resources/drawing.jpg",
       "locator": "Manufacturer gallery, dimensioned drawing for the frame.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2019/08/C123-Model.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2019/08/C123-Model.jpg"
     },
     {
       "id": "oblique-original",
       "kind": "manufacturer_gallery_asset",
       "file": "resources/oblique-original.jpeg",
       "locator": "Original oblique gallery image, unmodified.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-5-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-5-1.jpg"
     },
     {
       "id": "front",
@@ -51,8 +47,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-4-1.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "oblique",
@@ -60,8 +55,7 @@
       "file": "resources/oblique.png",
       "locator": "Manufacturer oblique view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://www.thermalright.com/wp-content/uploads/2020/06/1-5-1.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     }
   ],
   "dimensions": {
@@ -3784,7 +3778,7 @@
         "FAN2_LEADS"
       ],
       "glb": "output/accessories/additional-fan-2.glb",
-      "sha256": "82a0c2f0dbbccbefeec433cbfbb691149c26723830d868af4a064e731be8d0a5"
+      "sha256": "16c31ade367d89cc999ce9b1a2d73e92bf701dc068f9ed0e6911309d9472d115"
     },
     {
       "id": "additional-fan-3",
@@ -3801,7 +3795,7 @@
         "FAN3_LEADS"
       ],
       "glb": "output/accessories/additional-fan-3.glb",
-      "sha256": "1267acee9b3988dd85cf1b28d774eb23e8eb1baaaa4f5fb949c9b7a8df2fd7f0"
+      "sha256": "c2a6cc303047926dc1cb26213b77fbbfffe151454b93278a188d03635bd16a4e"
     }
   ]
 }

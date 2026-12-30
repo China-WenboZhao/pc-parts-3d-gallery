@@ -18,16 +18,14 @@
       "kind": "manufacturer_manual",
       "file": "resources/manual.pdf",
       "locator": "ASRock B450M Pro4 R2.0 user or installation manual, English motherboard layout, rear I/O, internal headers and installation.",
-      "url": "https://download.asrock.com/Manual/B450M Pro4 R2.0.pdf",
-      "license": "restricted"
+      "url": "https://download.asrock.com/Manual/B450M Pro4 R2.0.pdf"
     },
     {
       "id": "product",
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "ASRock B450M Pro4 R2.0, exact model product page and specification.",
-      "url": "https://www.asrockchina.com.cn/mb/AMD/B450M%20Pro4%20R2.0/index.asp",
-      "license": "restricted"
+      "url": "https://www.asrockchina.com.cn/mb/AMD/B450M%20Pro4%20R2.0/index.asp"
     },
     {
       "id": "top",
@@ -35,8 +33,7 @@
       "file": "resources/top.png",
       "locator": "ASRock B450M Pro4 R2.0 exact gallery photo 2, front. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B450M Pro4 R2.0(L2).png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "oblique",
@@ -44,8 +41,7 @@
       "file": "resources/oblique.png",
       "locator": "ASRock B450M Pro4 R2.0 exact gallery photo 3, side. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B450M Pro4 R2.0(L3).png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "rear",
@@ -53,16 +49,14 @@
       "file": "resources/rear.png",
       "locator": "ASRock B450M Pro4 R2.0 exact gallery photo 5, rear_io. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B450M Pro4 R2.0(L5).png",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "ddr4-mate",
       "kind": "manufacturer_drawing",
       "file": "resources/ddr4-mate.pdf",
       "locator": "Kingston KVR26N19S8/8, 288-pin DDR4 unbuffered DIMM, module dimensions and gold finger artwork on page 2. Mating technology only.",
-      "url": "https://www.kingston.com/datasheets/KVR26N19S8_8.pdf",
-      "license": "restricted"
+      "url": "https://www.kingston.com/datasheets/KVR26N19S8_8.pdf"
     },
     {
       "id": "atx-io-opening",
@@ -70,16 +64,14 @@
       "title": "ATX Specification Version 2.2",
       "file": "resources/atx-io-opening.pdf",
       "locator": "Page 13, section 3.1.4: 6.25 × 1.75 inch stacked I/O area, for the common opening only.",
-      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf",
-      "license": "restricted"
+      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf"
     },
     {
       "id": "layout",
       "kind": "manufacturer_drawing",
       "file": "resources/layout.png",
       "locator": "Board layout, PDF page 13 of the manufacturer guide. Read designators against the exact model photograph.",
-      "url": "https://download.asrock.com/Manual/B450M Pro4 R2.0.pdf",
-      "license": "restricted"
+      "url": "https://download.asrock.com/Manual/B450M Pro4 R2.0.pdf"
     },
     {
       "id": "lib:atx-specification-2-2",
@@ -88,8 +80,7 @@
       "locator": "Version 2.2, 26 pages: 3.1 Board Size p. 9; 3.2 Mounting Hole Placement, Table 2 p. 9 and Figure 2 p. 10; Figure 3 Sample ATX Layout Diagram p. 12, dimensions in inches from datum hole A",
       "url": "lib:atx-specification-2-2",
       "scope": "generic_candidate",
-      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e",
-      "license": "redistributable"
+      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e"
     },
     {
       "id": "lib:cfr-47-68-500-2000",
@@ -98,8 +89,7 @@
       "locator": "47 CFR Ch. I (10-1-00 Edition), Volume 3, section 68.500, pp. 389-432 of the volume; the miniature 8-position series jack is paragraph (d), Figures 68.500(d)(2)(i) and (d)(3)(i), pp. 409-410",
       "url": "lib:cfr-47-68-500-2000",
       "scope": "generic_candidate",
-      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d",
-      "license": "restricted"
+      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d"
     },
     {
       "id": "lib:gct-usb4085",
@@ -108,8 +98,7 @@
       "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
       "url": "lib:gct-usb4085",
       "scope": "generic_candidate",
-      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
-      "license": "restricted"
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
     },
     {
       "id": "lib:intel-usb3-internal-connector-1-0",
@@ -118,8 +107,7 @@
       "locator": "Revision 1.0, 22 pages",
       "url": "lib:intel-usb3-internal-connector-1-0",
       "scope": "generic_candidate",
-      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4",
-      "license": "restricted"
+      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4"
     },
     {
       "id": "lib:microatx-specification-1-2",
@@ -128,8 +116,7 @@
       "locator": "the whole document",
       "url": "lib:microatx-specification-1-2",
       "scope": "generic_candidate",
-      "sha256": "4ebbc59cb97e586e7d87e893fafbcb1fd73aa068ad70d932d0c87201e480545a",
-      "license": "redistributable"
+      "sha256": "4ebbc59cb97e586e7d87e893fafbcb1fd73aa068ad70d932d0c87201e480545a"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -138,8 +125,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     },
     {
       "id": "lib:samtec-tmm-mkt1",
@@ -148,8 +134,7 @@
       "locator": "Drawing TMM-1XX-XX-XX-X-XX-XXX, revision AZ, sheet 1 of 2: FIG. 1 top and side views, the -S, -D and -Q end views, TABLE 1 (terminal specs -01 to -06) and notes 1-10",
       "url": "lib:samtec-tmm-mkt1",
       "scope": "generic_candidate",
-      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd",
-      "license": "restricted"
+      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd"
     },
     {
       "id": "lib:ssi-eeb-2011-1-0-1",
@@ -158,8 +143,7 @@
       "locator": "the whole document",
       "url": "lib:ssi-eeb-2011-1-0-1",
       "scope": "generic_candidate",
-      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de",
-      "license": "restricted"
+      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -168,8 +152,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-type-c-spec-r2-0",
@@ -178,8 +161,7 @@
       "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
       "url": "lib:usb-type-c-spec-r2-0",
       "scope": "generic_candidate",
-      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
-      "license": "restricted"
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981"
     }
   ],
   "dimensions": {

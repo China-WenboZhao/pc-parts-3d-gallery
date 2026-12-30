@@ -18,32 +18,28 @@
       "kind": "manufacturer_spec",
       "file": "resources/intel-ark.html",
       "locator": "Product 245694. CPU Specifications and Package Specifications: 250K Plus, 18 cores, 6P + 12E, 5.30 GHz, FCLGA1851, 45 mm × 37.5 mm.",
-      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
-      "license": "restricted"
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
     },
     {
       "id": "intel-package",
       "kind": "manufacturer_manual",
       "file": "resources/intel-package.html",
       "locator": "Intel Core Ultra 200S / 200S Plus processors datasheet, Volume 1 of 2, ID 832586, Package Mechanical Attributes, S/S-Plus LGA table. Land and tile side capacitors, grid pattern, 1851 contacts, 45 × 37.5 mm, 4.464 ± 0.133 mm maximum package Z-height, 0.8 mm minimum pitch.",
-      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/arrow-lake-s/core-ultra-200s-series-processors-datasheet-volume-1-of-2/package-mechanical-attributes/",
-      "license": "restricted"
+      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/arrow-lake-s/core-ultra-200s-series-processors-datasheet-volume-1-of-2/package-mechanical-attributes/"
     },
     {
       "id": "independent-top",
       "kind": "field_photo",
       "file": "resources/independent-top.jpg",
       "locator": "4Gamer, 23 March 2026 review, photo 003 captioned Core Ultra 5 250K Plus. Separate SA4UZ sample on gridded paper with the same keys, lid terrace, side tabs, triangle and three fixed identification lines.",
-      "url": "https://www.4gamer.net/games/804/G080491/20260323024/SS/003.jpg",
-      "license": "restricted"
+      "url": "https://www.4gamer.net/games/804/G080491/20260323024/SS/003.jpg"
     },
     {
       "id": "intel-install",
       "kind": "manufacturer_manual",
       "file": "resources/intel-install.html",
       "locator": "Intel Support Article 000101302, Processor Installation for Boxed Intel Core Ultra Desktop Processors (Series 2), LGA1851.",
-      "url": "https://www.intel.com/content/www/us/en/support/articles/000101302/processors.html",
-      "license": "restricted"
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000101302/processors.html"
     },
     {
       "id": "front",
@@ -51,8 +47,7 @@
       "title": "Registered front package photograph",
       "file": "resources/front.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. TechPowerUp CPU Database, SKU record c4352, bare heat-spreader face. Engraving INTEL CORE ULTRA 5, 250K PLUS, SA4UZ. TPU photograph of the actual processor; upright in the board frame. Original 967 × 800 JPEG.",
-      "url": "https://tpucdn.com/cpu-specs/images/chips/4352-front.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/cpu-specs/images/chips/4352-front.jpg"
     },
     {
       "id": "back",
@@ -60,8 +55,7 @@
       "title": "Registered back package photograph",
       "file": "resources/back.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. TechPowerUp CPU Database, same SKU record c4352, opposite face, 967 × 800. Coloured substrate, 2 short-edge keys, rectangular island of capacitors, diagonally elongated land faces and distinct round peripheral marks. Bottom photo is mirrored horizontally relative to the top photo, keys at left.",
-      "url": "https://tpucdn.com/cpu-specs/images/chips/4352-back.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/cpu-specs/images/chips/4352-back.jpg"
     }
   ],
   "dimensions": {

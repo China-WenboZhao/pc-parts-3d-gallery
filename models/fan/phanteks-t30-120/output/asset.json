@@ -18,16 +18,14 @@
       "kind": "manufacturer_product_page",
       "file": "resources/product.html",
       "locator": "Exact product listing with dimensions, power and connectivity.",
-      "url": "https://phanteks.com/product/t30-120/",
-      "license": "restricted"
+      "url": "https://phanteks.com/product/t30-120/"
     },
     {
       "id": "manual",
       "kind": "manufacturer_manual",
       "file": "resources/manual.pdf",
       "locator": "Product specification sheet or installation guide.",
-      "url": "https://phanteks.com/manuals/T30_Manual_v1.0.pdf",
-      "license": "restricted"
+      "url": "https://phanteks.com/manuals/T30_Manual_v1.0.pdf"
     },
     {
       "id": "front",
@@ -35,8 +33,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-1.webp",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "back",
@@ -44,8 +41,7 @@
       "file": "resources/back.png",
       "locator": "Manufacturer back view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-3.webp",
-      "view": "back",
-      "license": "restricted"
+      "view": "back"
     },
     {
       "id": "side",
@@ -53,16 +49,14 @@
       "file": "resources/side.png",
       "locator": "Manufacturer side view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-5.webp",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "oblique",
       "kind": "manufacturer_photo",
       "file": "resources/oblique.png",
       "locator": "Manufacturer oblique view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
-      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-2.webp",
-      "license": "restricted"
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-2.webp"
     },
     {
       "id": "harness-detail",
@@ -70,16 +64,14 @@
       "file": "resources/harness-detail.png",
       "locator": "Unscaled 360,630 to 1230,882 detail in the 2000 × 2000 harness-gallery. The joined shells, stepped backs, cable split and free end appear above the first two fan frames.",
       "url": "https://phanteks.com/wp-content/uploads/2024/02/06_PH-F120T30_BG_120MM.webp",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     },
     {
       "id": "pwm-mate-drawing",
       "kind": "manufacturer_drawing",
       "file": "resources/pwm-mate-drawing.pdf",
       "locator": "Molex SD-47053-001 rev C4 sheet 1, mates with 47054 series. The T30 manual documents a 4-pin PWM motherboard or cable interface. Pitch, post section and three-position offset guide are nominal mating geometry. Phanteks does not name its installed cable-end supplier.",
-      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/470/47053/470531000_sd.pdf",
-      "license": "restricted"
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/470/47053/470531000_sd.pdf"
     }
   ],
   "dimensions": {

@@ -18,32 +18,28 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Exact card specification: output display ports, external power, total dimensions, slots, fans and clocks.",
-      "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6400-4g-gddr6",
-      "license": "restricted"
+      "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6400-4g-gddr6"
     },
     {
       "id": "pcie-reference",
       "kind": "technical_reference",
       "file": "resources/pcie-reference.bin",
       "locator": "PCI Express physical card edge dimensions and link widths.",
-      "url": "https://en.wikipedia.org/wiki/PCI_Express",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/PCI_Express"
     },
     {
       "id": "dp-reference",
       "kind": "technical_reference",
       "file": "resources/dp-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/DisplayPort",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/DisplayPort"
     },
     {
       "id": "hdmi-reference",
       "kind": "technical_reference",
       "file": "resources/hdmi-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/HDMI",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/HDMI"
     },
     {
       "id": "fan-face",
@@ -51,8 +47,7 @@
       "file": "resources/fan-face.png",
       "locator": "Full maker gallery member 11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C01.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "upper-edge",
@@ -60,8 +55,7 @@
       "file": "resources/upper-edge.png",
       "locator": "Full maker gallery member 11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C04.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "bracket-perspective",
@@ -69,8 +63,7 @@
       "file": "resources/bracket-perspective.png",
       "locator": "Full maker gallery member 11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C03.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "output-face",
@@ -78,8 +71,7 @@
       "file": "resources/output-face.png",
       "locator": "Product archive member 11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C05.jpg, showing the output plate and connector row.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "alternate-bracket",
@@ -87,8 +79,7 @@
       "file": "resources/alternate-bracket.png",
       "locator": "11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C02.jpg. Separate full-height ATX plate alongside the assembled low-profile card.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "native-cooler-and-board",
@@ -96,8 +87,7 @@
       "file": "resources/native-cooler-and-board.png",
       "locator": "11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C01.jpg native pixels, lossless PNG of box [964, 668, 3700, 1900]. C01 exact 11315-01 cooler-face photograph, four virtual shroud corners across the complete card. The 170 × 56.2 × 17.2 mm published exterior scales the shroud. Interior offsets and face-to-PCB depths are photo estimates.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     },
     {
       "id": "native-radeon-panel",
@@ -105,8 +95,7 @@
       "file": "resources/native-radeon-panel.png",
       "locator": "11315_01_RX6400_PULSE_high_resolution/11315_01_RX6400_PULSE_4GBGDDR6_HDMI_DP_C04.jpg native pixels, lossless PNG of box [1016, 1436, 2788, 1612]. Native C04, 11315-01, facing the long RADEON panel. The red word, both screws and the diagonal opening at the bracket-side end remain on the same installed sheet. The upper fold and lower edge are visible in C02/C04; panel height is estimated.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11315_01_rx6400_pulse_4ggddr6/11315_01_rx6400_pulse_high_resolution.ashx?v=ebf99bb7e83c4e1393d97099d4b4982e",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     }
   ],
   "dimensions": {

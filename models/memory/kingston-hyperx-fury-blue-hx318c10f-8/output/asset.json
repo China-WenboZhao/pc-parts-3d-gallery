@@ -18,16 +18,14 @@
       "kind": "manufacturer_drawing",
       "file": "resources/datasheet.pdf",
       "locator": "Manufacturer technical sheet for HX318C10F/8: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
-      "url": "https://www.kingston.com/datasheets/HX318C10F_8.pdf",
-      "license": "restricted"
+      "url": "https://www.kingston.com/datasheets/HX318C10F_8.pdf"
     },
     {
       "id": "catalog",
       "kind": "product_catalogue",
       "file": "resources/catalog.json",
       "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN HX318C10F/8. Refer to the published color and the single versus dual-module retail configuration.",
-      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=HX318C10F%2F8",
-      "license": "restricted"
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=HX318C10F%2F8"
     },
     {
       "id": "front",
@@ -35,8 +33,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer product-gallery panel 2. g1.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (38, 300, 1563, 691), retained at 1150 × 295 pixels.",
       "url": "https://images.icecat.biz/img/gallery/447dac2445e1994d01b6d86d102367e47441dc07.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "oblique",
@@ -44,8 +41,7 @@
       "file": "resources/oblique.png",
       "locator": "Manufacturer gallery panel 1, oblique view for height, outer shape and color. Supplied configuration identified by HX318C10F/8.",
       "url": "https://images.icecat.biz/img/gallery/5cd8bab5fe17911b8a2e29e14679739327166e6c.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "crown",
@@ -53,8 +49,7 @@
       "file": "resources/crown.png",
       "locator": "Manufacturer gallery 3, photograph of the narrow HyperX-marked top ridge.",
       "url": "https://images.icecat.biz/img/gallery/d673d503bbc3b75c0b55be93e9c5713c7b3b1fa6.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     }
   ],
   "dimensions": {

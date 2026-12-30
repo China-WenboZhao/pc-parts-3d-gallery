@@ -18,16 +18,14 @@
       "kind": "manufacturer_spec",
       "file": "resources/product.html",
       "locator": "Exact Corsair product page, CO-9050180-WW. Black, single pack. Specifications, dimensions, technical specifications, package contents and connector descriptions.",
-      "url": "https://www-corsair-com.translate.goog/us/en/p/case-fans/co-9050180-ww/rs120-argb-120mm-pwm-fan-co-9050180-ww?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/p/case-fans/co-9050180-ww/rs120-argb-120mm-pwm-fan-co-9050180-ww?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en"
     },
     {
       "id": "guide",
       "kind": "manufacturer_manual",
       "file": "resources/guide.html",
       "locator": "Corsair quick start guide for RS ARGB Series, including the RS120 model. Installation, wiring, airflow FAQ and power ratings.",
-      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs-argb-series/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs-argb-series/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en"
     },
     {
       "id": "intake",
@@ -35,8 +33,7 @@
       "file": "resources/intake.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-4.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "exhaust",
@@ -44,8 +41,7 @@
       "file": "resources/exhaust.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-8.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
-      "view": "back",
-      "license": "restricted"
+      "view": "back"
     },
     {
       "id": "edge-left",
@@ -53,8 +49,7 @@
       "file": "resources/edge-left.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-2.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "edge-right",
@@ -62,8 +57,7 @@
       "file": "resources/edge-right.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-6.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "contents",
@@ -71,56 +65,49 @@
       "file": "resources/contents.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 ARGB Single Fan/0840006684121-10.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs-argb.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "dimension-drawing",
       "kind": "manufacturer_drawing",
       "file": "resources/dimension-drawing.png",
       "locator": "Corsair 120 mm × 120 mm × 25 mm fan-envelope diagram from the exact product page.",
-      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/v1719009901/products/Fans/base-rs-argb-series-config/content/120/Image_Dimensions_RS120_ARGB_Black.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/v1719009901/products/Fans/base-rs-argb-series-config/content/120/Image_Dimensions_RS120_ARGB_Black.png"
     },
     {
       "id": "pwm-input",
       "kind": "manufacturer_illustration",
       "file": "resources/pwm-input.png",
       "locator": "Exact series quick-start guide, figure for the four-position PWM connection to the motherboard and daisy-chained fans.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_RGB_Fans_Connecting_PWM_10.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_RGB_Fans_Connecting_PWM_10.width-2160.png"
     },
     {
       "id": "pwm-chain",
       "kind": "manufacturer_illustration",
       "file": "resources/pwm-chain.png",
       "locator": "RS ARGB quick-start guide, PWM wires for adjacent fans.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_PWM.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_PWM.width-2160.png"
     },
     {
       "id": "argb-ends",
       "kind": "manufacturer_photo",
       "file": "resources/argb-ends.png",
       "locator": "CO-9050180-WW Corsair gallery photograph 13, black 5 V ARGB input and exposed male pass-through.",
-      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_13.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_13.png"
     },
     {
       "id": "chain-diagram",
       "kind": "manufacturer_illustration",
       "file": "resources/chain-diagram.png",
       "locator": "RS ARGB quick-start guide, separate lighting daisy-chain with male and female plugs on each fan.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_ARGB.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/3500X_Chain_ARGB.width-2160.png"
     },
     {
       "id": "pwm-coupling",
       "kind": "manufacturer_photo",
       "file": "resources/pwm-coupling.png",
       "locator": "Exact CO-9050180-WW press gallery image 04. At [500,590,985,810] px, the black PWM output carries four wires and its loop returns to the input backshell. Terminal metal is occluded in the shown coupled pose.",
-      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_04.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-argb-series-config/gallery/120/single/black/RS120_ARGB_BLK_SNGL_04.png"
     }
   ],
   "dimensions": {

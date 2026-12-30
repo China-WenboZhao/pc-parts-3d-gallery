@@ -9,7 +9,11 @@ import {LAYOUT, exportsProductFacts, accessoryFile} from '../skills/pc-part-reco
 import {studioEquirect, inspectionViews} from '../skills/pc-part-reconstruction/scripts/render.mjs';
 
 const siteRoot = new URL('../', import.meta.url);
-const assetUrl = relative => new URL(href(relative).slice(1), siteRoot).href;
+const assetUrl = (relative, version) => {
+  const url = new URL(href(relative).slice(1), siteRoot);
+  if (version) url.searchParams.set('v', version);
+  return url.href;
+};
 const $ = selector => document.querySelector(selector);
 const stage = $('#stage'), canvas = $('canvas'), status = $('#status');
 
@@ -296,12 +300,12 @@ async function start() {
   const query = new URLSearchParams(location.search), job = jobPath(query.get('job'));
   if (!job) throw Error('Open /viewer/?job=<repository-relative job path>, for example jobs/motherboard/<part slug>');
   $('#title').textContent = job;
-  let bundle = job;
+  let bundle = job, entry;
   const catalog = document.documentElement.dataset.catalog;
   if (catalog) {
-    const source = await fetch(assetUrl(catalog));
+    const source = await fetch(assetUrl(catalog), {cache: 'no-cache'});
     if (!source.ok) throw Error('Cannot read the model catalog (HTTP ' + source.status + ')');
-    const entry = (await source.json())[job];
+    entry = (await source.json())[job];
     bundle = jobPath(entry?.prefix);
     if (!bundle) throw Error('This job is outside the published catalog.');
     const review = document.createElement('p');
@@ -315,7 +319,7 @@ async function start() {
   // The layout is fixed: the GLB is always the job's LAYOUT.glb, which model.json names too.
   if (descriptor.glb !== LAYOUT.glb) throw Error(LAYOUT.model + ' must name ' + LAYOUT.glb + ' as its glb');
   const kind = descriptor.generator?.id;
-  const responseAsset = await fetch(assetUrl(bundle + '/' + LAYOUT.asset));
+  const responseAsset = await fetch(assetUrl(bundle + '/' + LAYOUT.asset, entry?.asset));
   if (!responseAsset.ok && (responseAsset.status !== 404 || kind === 'case' || exportsProductFacts(kind)))
     throw Error('Cannot read the asset contract (HTTP ' + responseAsset.status + ')');
   const asset = responseAsset.ok ? await responseAsset.json() : {};
@@ -337,7 +341,8 @@ async function start() {
   const download = $('#download');
   const loader = new GLTFLoader();
   if (descriptor.encoding === 'gzip') {
-    const response = await fetch(url + '.gz');
+    const version = accessory ? accessory.sha256 : entry?.model;
+    const response = await fetch(assetUrl(bundle + '/' + file + '.gz', version));
     if (!response.ok) throw Error('Cannot read ' + file + '.gz (HTTP ' + response.status + ')');
     let blob = await response.blob();
     // Static hosts may serve the gzip file verbatim or decode it through Content-Encoding.

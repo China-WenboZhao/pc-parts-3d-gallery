@@ -19,8 +19,7 @@
       "title": "TG-500S product",
       "file": "resources/product.html",
       "locator": "Technical Spec section, model name and official image gallery.",
-      "url": "https://www.thermalright.com/product/tg-500s/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/tg-500s/"
     },
     {
       "id": "wiring",
@@ -28,8 +27,7 @@
       "title": "TG-500S wiring",
       "file": "resources/wiring.png",
       "locator": "Gallery image 6. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Cable lengths and connector distribution drawing.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/TG500S.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2025/02/TG500S.jpg"
     },
     {
       "id": "side",
@@ -38,8 +36,7 @@
       "file": "resources/side.png",
       "locator": "Gallery image 4. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2025/02/4-9.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "ac",
@@ -48,8 +45,7 @@
       "file": "resources/ac.png",
       "locator": "Gallery image 3. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2025/02/3-9.jpg",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "fan",
@@ -58,8 +54,7 @@
       "file": "resources/fan.png",
       "locator": "Gallery image 5. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2025/02/5-9.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "fixed",
@@ -68,8 +63,7 @@
       "file": "resources/fixed.png",
       "locator": "Gallery image 1. PNG conversion of exact SKU gallery original on white at preserved aspect ratio. Chassis geometry and finish.",
       "url": "https://www.thermalright.com/wp-content/uploads/2025/02/1-9.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "atx-mount",
@@ -77,8 +71,7 @@
       "title": "Intel ATX12V Power Supply Design Guide v2.2",
       "file": "resources/atx-mount.pdf",
       "locator": "Industry reference for the device-side connector or ATX case mount; exact Thermalright drawing and photographs determine fitted interfaces.",
-      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
-      "license": "restricted"
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf"
     },
     {
       "id": "intel-dc",
@@ -86,8 +79,7 @@
       "title": "Intel ATX12VO 2.11 desktop power supply design guide, DC Connectors",
       "file": "resources/intel-dc.html",
       "locator": "Industry reference for the device-side connector or ATX case mount; exact Thermalright drawing and photographs determine fitted interfaces.",
-      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/",
-      "license": "restricted"
+      "url": "https://edc.intel.com/content/www/us/en/design/products-and-solutions/processors-and-chipsets/alder-lake-s/atx12vo-12v-only-desktop-power-supply-design-guide/dc-connectors/"
     }
   ],
   "dimensions": {

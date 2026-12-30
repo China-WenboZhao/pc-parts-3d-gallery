@@ -19,8 +19,7 @@
       "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) product specifications",
       "file": "resources/product.html",
       "locator": "Selected model, gallery, host interface, capacity and dimensions.",
-      "url": "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd?sku=WDS100T2X0E-00BCA0",
-      "license": "restricted"
+      "url": "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd?sku=WDS100T2X0E-00BCA0"
     },
     {
       "id": "datasheet",
@@ -28,8 +27,7 @@
       "title": "WD_BLACK SN850X 1TB (WDS100T2X0E-00BCA0) documentation",
       "file": "resources/datasheet.pdf",
       "locator": "Model lineup, technical specifications or physical installation. WDS100T2X0E-00BCA0 is identified by the SKU product page.",
-      "url": "https://www.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/wd-black-ssd/data-sheet-wd-black-sn850x-nvme-ssd.pdf",
-      "license": "restricted"
+      "url": "https://www.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/wd-black-ssd/data-sheet-wd-black-sn850x-nvme-ssd.pdf"
     },
     {
       "id": "label-face",
@@ -38,8 +36,7 @@
       "file": "resources/label-face.png",
       "locator": "Manufacturer gallery showing labeled face, M-key notch, exposed gold fingers and mounting cutout.",
       "url": "https://www.sandisk.com/content/dam/sandisk/en-us/assets/products/internal-storage/wd-black-sn850x-nvme-ssd/gallery/wd-black-sn850x-nvme-ssd-front.png.wdthumb.1280.1280.png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "perspective",
@@ -48,8 +45,7 @@
       "file": "resources/perspective.png",
       "locator": "Alternate product presentation from the same SKU. The outline and end details are visible.",
       "url": "https://www.sandisk.com/content/dam/sandisk/en-us/assets/products/internal-storage/wd-black-sn850x-nvme-ssd/gallery/wd-black-sn850x-nvme-ssd-angled.png.wdthumb.1280.1280.png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "pcisig-m2",
@@ -57,8 +53,7 @@
       "title": "PCI Express M.2 Specification Revision 1.0",
       "file": "resources/pcisig-m2.pdf",
       "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
-      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
-      "license": "restricted"
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf"
     },
     {
       "id": "sample-review",
@@ -66,8 +61,7 @@
       "title": "ServeTheHome SN850X 1TB physical sample",
       "file": "resources/sample-review.html",
       "locator": "Reviewed bare 1TB sample, single-sided construction.",
-      "url": "https://www.servethehome.com/wd-black-sn850x-1tb-pcie-gen4-m-2-nvme-ssd-review/",
-      "license": "restricted"
+      "url": "https://www.servethehome.com/wd-black-sn850x-1tb-pcie-gen4-m-2-nvme-ssd-review/"
     },
     {
       "id": "sample-front",
@@ -75,8 +69,7 @@
       "title": "Physical 1TB WD_BLACK SN850X front",
       "file": "resources/sample-front.jpeg",
       "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, component face. The two banks beside the M key show 29 + 5 gold contacts. The latest gallery supplies the label design.",
-      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Front.jpg",
-      "license": "restricted"
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Front.jpg"
     },
     {
       "id": "sample-back",
@@ -84,8 +77,7 @@
       "title": "Physical 1TB WD_BLACK SN850X back",
       "file": "resources/sample-back.jpeg",
       "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, reverse face. The two banks beside the M key show 29 + 4 gold contacts. The latest gallery supplies the label design.",
-      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
-      "license": "restricted"
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg"
     },
     {
       "id": "sample-back-png",
@@ -93,8 +85,7 @@
       "title": "Physical 1TB WD_BLACK SN850X back (PNG copy)",
       "file": "resources/sample-back-png.png",
       "locator": "2022 sample of WDS100T2X0E-00BCA0 with early label artwork, reverse face. The two banks beside the M key show 29 + 4 gold contacts. The latest gallery supplies the label design. Same JPEG pixels decoded to PNG for photo registration and rendering.",
-      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
-      "license": "restricted"
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg"
     },
     {
       "id": "sample-back-texture",
@@ -102,8 +93,7 @@
       "title": "Rectified reverse solder-mask texture from the 2022 exact-SKU sample",
       "file": "resources/sample-back-texture.png",
       "locator": "Reverse photograph rectified to the sample-back-png bottom registration at 18 px/mm with 8 px padding. The inset edges feather into the dark mask and exclude the PCB edges, finger banks and screw land. The photograph supplies the trace, via and marking pixels. This asset is a texture derivative.",
-      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg",
-      "license": "restricted"
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/10/WD-Black-SN850X-1TB-Back.jpg"
     }
   ],
   "dimensions": {

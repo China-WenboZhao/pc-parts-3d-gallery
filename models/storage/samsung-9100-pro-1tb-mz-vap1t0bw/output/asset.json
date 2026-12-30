@@ -19,8 +19,7 @@
       "title": "9100 PRO 1TB (MZ-VAP1T0BW) product specifications",
       "file": "resources/product.html",
       "locator": "Selected model, gallery, host interface, capacity and dimensions.",
-      "url": "https://www.samsung.com/uk/memory-storage/nvme-ssd/9100-pro-1tb-nvme-pcie-gen-5-mz-vap1t0bw/",
-      "license": "restricted"
+      "url": "https://www.samsung.com/uk/memory-storage/nvme-ssd/9100-pro-1tb-nvme-pcie-gen-5-mz-vap1t0bw/"
     },
     {
       "id": "datasheet",
@@ -28,8 +27,7 @@
       "title": "9100 PRO 1TB (MZ-VAP1T0BW) documentation",
       "file": "resources/datasheet.pdf",
       "locator": "Model lineup, technical specifications or physical installation. MZ-VAP1T0BW is identified by the SKU product page.",
-      "url": "https://downloadcenter.samsung.com/content/UM/202512/20251203103717377/Samsung_NVMe_SSD_9100_PRO_Datasheet_Rev.2.0.pdf",
-      "license": "restricted"
+      "url": "https://downloadcenter.samsung.com/content/UM/202512/20251203103717377/Samsung_NVMe_SSD_9100_PRO_Datasheet_Rev.2.0.pdf"
     },
     {
       "id": "label-face",
@@ -38,8 +36,7 @@
       "file": "resources/label-face.png",
       "locator": "Full label face, capacity and M-key visible.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-549094578?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "reverse-face",
@@ -48,8 +45,7 @@
       "file": "resources/reverse-face.png",
       "locator": "Flat reverse elevation. This gallery is registered on the underside.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-545203217?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "perspective",
@@ -58,8 +54,7 @@
       "file": "resources/perspective.png",
       "locator": "Perspective of the populated face showing package relief and contact tongue.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-vap1t0bw/gallery/uk-9100-pro-nvme-m2-ssd-mz-vap1t0bw-549094579?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "pcisig-m2",
@@ -67,8 +62,7 @@
       "title": "PCI Express M.2 Specification Revision 1.0",
       "file": "resources/pcisig-m2.pdf",
       "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
-      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
-      "license": "restricted"
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf"
     }
   ],
   "dimensions": {

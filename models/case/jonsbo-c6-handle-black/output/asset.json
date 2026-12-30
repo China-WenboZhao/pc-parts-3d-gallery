@@ -19,8 +19,7 @@
       "title": "C6 Handle Black specifications",
       "file": "resources/spec.html",
       "locator": "Product-specific model, dimensions, materials, supported components and configuration limits.",
-      "url": "https://www.jonsbo.com/en/products/C6HandleBlack.html",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/en/products/C6HandleBlack.html"
     },
     {
       "id": "manual",
@@ -28,8 +27,7 @@
       "title": "C6 Handle Black installation guide",
       "file": "resources/manual.pdf",
       "locator": "Installation diagrams for enclosure stripping, board mounting, PSU orientation, cooling and drives. The gallery identifies the factory configuration of this exact variant.",
-      "url": "https://www.jonsbo.com/en/../Upfiles/down/C6说明书.pdf",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/en/../Upfiles/down/C6说明书.pdf"
     },
     {
       "id": "atx-psu-outline",
@@ -37,8 +35,7 @@
       "title": "ATX12V Power Supply Design Guide v2.2",
       "file": "resources/atx-psu-outline.pdf",
       "locator": "March 2005, Figure 9 on page 32. ATX 150 × 86 mm rear mounting face, four asymmetric 6-32 positions with 138, 114, 74 and 64 mm offsets. Core 1100 mounting orientation comes from the exact rear image.",
-      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
-      "license": "restricted"
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf"
     },
     {
       "id": "drive-mounting-reference",
@@ -46,8 +43,7 @@
       "title": "Seagate BarraCuda 2.5-inch product manual, Rev. J",
       "file": "resources/drive-mounting-reference.pdf",
       "locator": "Printed p.17 fig.2 bottom mount: x datum offsets 90.60 minus 14.00 = 76.60 mm, transverse spacing 61.72 mm; M3 × 0.5 screw threads. Generic form-factor reference for the three 2.5-inch carrier positions.",
-      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100804767j.pdf",
-      "license": "restricted"
+      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100804767j.pdf"
     },
     {
       "id": "sff-8301",
@@ -55,8 +51,7 @@
       "title": "SFF-8301 Rev. 1.9, 3.5-inch Form Factor Drive Dimensions",
       "file": "resources/sff-8301.pdf",
       "locator": "Page 7 table 3-1, legacy four bottom screw coordinates 95.25 × 44.45 mm for the two grommeted HDD positions.",
-      "url": "https://members.snia.org/document/dl/25862",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25862"
     },
     {
       "id": "single-usb-a-drawing",
@@ -64,8 +59,7 @@
       "title": "GCT USB1075 single SuperSpeed Standard-A receptacle",
       "file": "resources/single-usb-a-drawing.pdf",
       "locator": "Sheet 1 component/board layout. Nominal nine contacts, 8 mm span at 2 mm pitch, 16.50 mm depth, single Type-A mating envelope. Reference part, not a claim about the OEM.",
-      "url": "https://gct.co/files/drawings/usb1075.pdf",
-      "license": "restricted"
+      "url": "https://gct.co/files/drawings/usb1075.pdf"
     },
     {
       "id": "front",
@@ -74,8 +68,7 @@
       "file": "resources/front.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. front view in the gallery.",
       "url": "https://www.jonsbo.com/Upfiles/Prod_X/202332765196.webp",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "rear",
@@ -84,8 +77,7 @@
       "file": "resources/rear.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. rear view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/202332896521.webp",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "side",
@@ -94,8 +86,7 @@
       "file": "resources/side.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. side view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/202332850355.webp",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "service",
@@ -104,8 +95,7 @@
       "file": "resources/service.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. service view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/202332870179.webp",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "roof",
@@ -114,8 +104,7 @@
       "file": "resources/roof.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. roof view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/202332870879.webp",
-      "view": "top",
-      "license": "restricted"
+      "view": "top"
     },
     {
       "id": "angled",
@@ -123,8 +112,7 @@
       "title": "C6 Handle Black angled",
       "file": "resources/angled.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. angled view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/202332849295.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/202332849295.webp"
     },
     {
       "id": "exploded",
@@ -132,8 +120,7 @@
       "title": "C6 Handle Black exploded",
       "file": "resources/exploded.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. exploded view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/202332829450.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/202332829450.webp"
     },
     {
       "id": "psu",
@@ -141,8 +128,7 @@
       "title": "C6 Handle Black psu",
       "file": "resources/psu.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. psu view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/202332869608.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/202332869608.webp"
     },
     {
       "id": "drives",
@@ -150,8 +136,7 @@
       "title": "C6 Handle Black drives",
       "file": "resources/drives.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. drives view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/202332822254.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/202332822254.webp"
     },
     {
       "id": "frame",
@@ -159,8 +144,7 @@
       "title": "C6 Handle Black frame",
       "file": "resources/frame.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. frame view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/202332815256.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/202332815256.webp"
     },
     {
       "id": "headset-mating-reference",
@@ -168,8 +152,7 @@
       "title": "Same Sky SJ-352X-SMT series 3.5 mm audio jack drawing",
       "file": "resources/headset-mating-reference.pdf",
       "locator": "Page 2, mechanical drawing: 3.60 mm opening and 3.5 mm × 14 mm mating plug. A size reference for the jack family.",
-      "url": "https://www.sameskydevices.com/product/resource/sj-352x-smt.pdf",
-      "license": "restricted"
+      "url": "https://www.sameskydevices.com/product/resource/sj-352x-smt.pdf"
     },
     {
       "id": "lib:gct-usb4085",
@@ -178,8 +161,7 @@
       "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
       "url": "lib:gct-usb4085",
       "scope": "generic_candidate",
-      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
-      "license": "restricted"
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
     },
     {
       "id": "lib:intel-usb3-internal-connector-1-0",
@@ -188,8 +170,7 @@
       "locator": "Revision 1.0, 22 pages",
       "url": "lib:intel-usb3-internal-connector-1-0",
       "scope": "generic_candidate",
-      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4",
-      "license": "restricted"
+      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -198,8 +179,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-front-panel-cabcon-1-1",
@@ -208,8 +188,7 @@
       "locator": "the whole document",
       "url": "lib:usb-front-panel-cabcon-1-1",
       "scope": "generic_candidate",
-      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
-      "license": "restricted"
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e"
     },
     {
       "id": "lib:usb-type-c-spec-r2-0",
@@ -218,8 +197,7 @@
       "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
       "url": "lib:usb-type-c-spec-r2-0",
       "scope": "generic_candidate",
-      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
-      "license": "restricted"
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981"
     }
   ],
   "dimensions": {

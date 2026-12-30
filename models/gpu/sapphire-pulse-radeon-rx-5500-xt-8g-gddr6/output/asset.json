@@ -18,48 +18,42 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Exact card specification: output display ports, external power, total dimensions, slots, fans and clocks.",
-      "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-5500-xt-8g-gddr6",
-      "license": "restricted"
+      "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-5500-xt-8g-gddr6"
     },
     {
       "id": "media-pack",
       "kind": "manufacturer_gallery_archive",
       "file": "resources/media-pack.bin",
       "locator": "Product-specific manufacturer download. The labeled members supply views of the exact graphics card.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "pcie-reference",
       "kind": "technical_reference",
       "file": "resources/pcie-reference.bin",
       "locator": "PCI Express physical card edge dimensions and link widths.",
-      "url": "https://en.wikipedia.org/wiki/PCI_Express",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/PCI_Express"
     },
     {
       "id": "dp-reference",
       "kind": "technical_reference",
       "file": "resources/dp-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/DisplayPort",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/DisplayPort"
     },
     {
       "id": "hdmi-reference",
       "kind": "technical_reference",
       "file": "resources/hdmi-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/HDMI",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/HDMI"
     },
     {
       "id": "pcie-six",
       "kind": "technical_reference",
       "file": "resources/pcie-six.jpg",
       "locator": "6+2 PCIe mating cable plug. Connector-side GPU pins inferred where not directly visible.",
-      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg"
     },
     {
       "id": "fan-face",
@@ -67,8 +61,7 @@
       "file": "resources/fan-face.png",
       "locator": "Full maker gallery member 11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C01.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "backplate",
@@ -76,8 +69,7 @@
       "file": "resources/backplate.png",
       "locator": "Full maker gallery member 11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C05.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "upper-edge",
@@ -85,8 +77,7 @@
       "file": "resources/upper-edge.png",
       "locator": "Full maker gallery member 11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C04.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "bracket-perspective",
@@ -94,8 +85,7 @@
       "file": "resources/bracket-perspective.png",
       "locator": "Full maker gallery member 11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C03.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "output-face",
@@ -103,8 +93,7 @@
       "file": "resources/output-face.png",
       "locator": "Product archive member 11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C03.jpg, showing the output plate and connector row.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "independent-c02-rgb",
@@ -112,72 +101,63 @@
       "title": "Complete original-resolution alternate Sapphire gallery angle",
       "file": "resources/independent-c02-rgb.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C02.jpg, native pixel grid decoded from the exact manufacturer archive. Entire frame retained, no photo-projected surfaces use this exposure.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "full-fan-face",
       "kind": "manufacturer_photo",
       "file": "resources/full-fan-face.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C01.jpg, complete native 6000 × 4000 decoded frame.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "full-output-face",
       "kind": "manufacturer_photo",
       "file": "resources/full-output-face.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C03.jpg, complete native 6000 × 4000 decoded frame.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "full-backplate",
       "kind": "manufacturer_photo",
       "file": "resources/full-backplate.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C05.jpg, complete native 6000 × 4000 decoded frame.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "full-upper-edge",
       "kind": "manufacturer_photo",
       "file": "resources/full-upper-edge.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C04.jpg, complete native 6000 × 4000 decoded frame.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "surface-fan-face",
       "kind": "manufacturer_photo",
       "file": "resources/surface-fan-face.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C01.jpg, native decoded sRGB crop [left, top, right, bottom) [1090, 678, 5168, 2620]. Unresampled RGB with container colour-profile metadata omitted.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "surface-output-face",
       "kind": "manufacturer_photo",
       "file": "resources/surface-output-face.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C03.jpg, native decoded sRGB crop [left, top, right, bottom) [1224, 1250, 2138, 3456]. Unresampled RGB with container colour-profile metadata omitted.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "surface-backplate",
       "kind": "manufacturer_photo",
       "file": "resources/surface-backplate.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C05.jpg, native decoded sRGB crop [left, top, right, bottom) [880, 804, 4918, 2830]. Unresampled RGB with container colour-profile metadata omitted.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     },
     {
       "id": "surface-upper-edge",
       "kind": "manufacturer_photo",
       "file": "resources/surface-upper-edge.png",
       "locator": "11295_01_RX5500XT_Pulse_8GBGDDR6_3DP_HDMI_C04.jpg, native decoded sRGB crop [left, top, right, bottom) [1030, 1700, 4920, 2216]. Unresampled RGB with container colour-profile metadata omitted.",
-      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2",
-      "license": "restricted"
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11295_01_03_pulse_rx5500xt/11295_01_rx5500xt_pulse_8gbgddr6_high_resolution.ashx?v=869931223def4df180cfe669a89b5ad2"
     }
   ],
   "dimensions": {

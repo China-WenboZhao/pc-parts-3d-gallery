@@ -18,24 +18,21 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Processor SKU, package, official ordering and specifications.",
-      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html",
-      "license": "restricted"
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html"
     },
     {
       "id": "manual",
       "kind": "manufacturer_manual",
       "file": "resources/manual.html",
       "locator": "Manufacturer installation or package mechanical guide covering this processor family.",
-      "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html",
-      "license": "restricted"
+      "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html"
     },
     {
       "id": "package-size",
       "kind": "technical_reference",
       "file": "resources/package-size.html",
       "locator": "Package seating dimensions for the socket specified by the manufacturer.",
-      "url": "https://en.wikipedia.org/wiki/Socket_AM4",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/Socket_AM4"
     },
     {
       "id": "maker-image",
@@ -43,40 +40,35 @@
       "file": "resources/maker-image.jpg",
       "locator": "AMD SKU listing, primary product and/or retail-package image; used for product identification.",
       "url": "https://www.amd.com/content/dam/amd/en/images/products/processors/ryzen/2505503-ryzen-5-5600x.jpg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "front-original",
       "kind": "editorial_photo",
       "file": "resources/front-original.jpg",
       "locator": "TechPowerUp review, processor front photograph. Bare review specimen; surface markings can vary by manufacturing lot.",
-      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-front.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-front.jpg"
     },
     {
       "id": "back-original",
       "kind": "editorial_photo",
       "file": "resources/back-original.jpg",
       "locator": "TechPowerUp review, processor back photograph. Bare review specimen; surface markings can vary by manufacturing lot.",
-      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-back.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-back.jpg"
     },
     {
       "id": "front",
       "kind": "editorial_photo",
       "file": "resources/front.png",
       "locator": "Full-field PNG conversion of the exact review image for geometry registration.",
-      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-front.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-front.jpg"
     },
     {
       "id": "back",
       "kind": "editorial_photo",
       "file": "resources/back.png",
       "locator": "Full-field PNG conversion of the exact review image for geometry registration.",
-      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-back.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/amd-ryzen-5-5600x/images/cpu-back.jpg"
     }
   ],
   "dimensions": {

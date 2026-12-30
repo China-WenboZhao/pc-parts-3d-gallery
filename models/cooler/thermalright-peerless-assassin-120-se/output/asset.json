@@ -19,8 +19,7 @@
       "title": "Peerless Assassin 120 SE specifications",
       "file": "resources/spec.html",
       "locator": "Exact SKU, supported sockets, mechanical envelope, fan models, plugs and power or lighting data.",
-      "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
     },
     {
       "id": "manual",
@@ -28,8 +27,7 @@
       "title": "Peerless Assassin 120 SE installation manual",
       "file": "resources/manual.pdf",
       "locator": "Exact installation/assembly diagrams and parts list, alternate motherboard hardware layouts, thermal contact and fan connections.",
-      "url": "https://download.thermalright.com/manuals/PEERLESSASSASSIN120SE.pdf",
-      "license": "restricted"
+      "url": "https://download.thermalright.com/manuals/PEERLESSASSASSIN120SE.pdf"
     },
     {
       "id": "front",
@@ -38,8 +36,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
       "url": "https://www.thermalright.com/wp-content/uploads/2021/10/PA120-SE-主图-2.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "drawing",
@@ -47,8 +44,7 @@
       "title": "Peerless Assassin 120 SE drawing",
       "file": "resources/drawing.png",
       "locator": "Manufacturer drawing view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2021/10/PA120SE線稿1-Model.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2021/10/PA120SE線稿1-Model.jpg"
     },
     {
       "id": "assembled",
@@ -56,8 +52,7 @@
       "title": "Peerless Assassin 120 SE assembled",
       "file": "resources/assembled.png",
       "locator": "Manufacturer assembled view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/peerless-assassin-120-se.png",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/peerless-assassin-120-se.png"
     },
     {
       "id": "base",
@@ -65,8 +60,7 @@
       "title": "Peerless Assassin 120 SE base",
       "file": "resources/base.png",
       "locator": "Manufacturer base view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2021/10/PA120-SE-主图-3.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2021/10/PA120-SE-主图-3.jpg"
     }
   ],
   "dimensions": {

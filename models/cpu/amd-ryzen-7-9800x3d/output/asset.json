@@ -19,8 +19,7 @@
       "title": "AMD Ryzen 7 9800X3D product specifications",
       "file": "resources/amd-spec.html",
       "locator": "General Specifications, CPU Socket, Connectivity and Product IDs. Exact part: 100-000001084 tray / 100-100001084WOF boxed.",
-      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
-      "license": "restricted"
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html"
     },
     {
       "id": "amd-install",
@@ -28,8 +27,7 @@
       "title": "AMD Ryzen processor installation guide, CPU-Install",
       "file": "resources/amd-install.html",
       "locator": "AMD support instructions covering Ryzen installation and CPU handling. The exact SKU and socket are identified separately by amd-spec.",
-      "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html",
-      "license": "restricted"
+      "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html"
     },
     {
       "id": "package-size",
@@ -37,8 +35,7 @@
       "title": "Socket AM5 processor dimensions",
       "file": "resources/package-size.html",
       "locator": "Infobox: processor dimensions 40 × 40 mm and 1718 contacts, also identifies Ryzen 9000. Nominal platform dimensions from a secondary source, no toleranced AMD drawing.",
-      "url": "https://en.wikipedia.org/wiki/Socket_AM5",
-      "license": "redistributable"
+      "url": "https://en.wikipedia.org/wiki/Socket_AM5"
     },
     {
       "id": "sample-oblique",
@@ -46,8 +43,7 @@
       "title": "4Gamer Ryzen 7 9800X3D review, sample-oblique",
       "file": "resources/sample-oblique.jpg",
       "locator": "Oblique overview of the bare processor for relative relief and edge depth. No dimensioned Z-height.",
-      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/002.jpg",
-      "license": "restricted"
+      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/002.jpg"
     },
     {
       "id": "front",
@@ -55,8 +51,7 @@
       "title": "Registered front package photograph",
       "file": "resources/front.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. Top view of the review sample: model and OPN etching, triangular alignment mark at upper left, asymmetric keys, stepped heat spreader and visible passives.",
-      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/003.jpg",
-      "license": "restricted"
+      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/003.jpg"
     },
     {
       "id": "back",
@@ -64,16 +59,14 @@
       "title": "Registered back package photograph",
       "file": "resources/back.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. Underside of the matching tested sample. Triangle upper right, keys in top and bottom edges, elongated flat lands in 44 staggered rows.",
-      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/004.jpg",
-      "license": "restricted"
+      "url": "https://www.4gamer.net/games/804/G080449/20241106039/SS/004.jpg"
     },
     {
       "id": "lanoc-front",
       "kind": "editorial_photo",
       "file": "resources/lanoc-front.png",
       "locator": "Unretouched PNG decode of the exact 9800X3D retail-review sample. The watermark is outside the CPU package.",
-      "url": "https://lanoc.org/images/reviews/2024/amd_ryzen_7_9800x3d/image_10.jpg",
-      "license": "restricted"
+      "url": "https://lanoc.org/images/reviews/2024/amd_ryzen_7_9800x3d/image_10.jpg"
     }
   ],
   "dimensions": {

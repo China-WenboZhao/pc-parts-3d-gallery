@@ -18,48 +18,42 @@
       "kind": "manufacturer_product_page",
       "file": "resources/product.html",
       "locator": "Exact product listing with dimensions, power and connectivity.",
-      "url": "https://www.arctic.de/us/P14-PWM-PST/ACFAN00125A",
-      "license": "restricted"
+      "url": "https://www.arctic.de/us/P14-PWM-PST/ACFAN00125A"
     },
     {
       "id": "manual",
       "kind": "manufacturer_manual",
       "file": "resources/manual.pdf",
       "locator": "Product specification sheet or installation guide.",
-      "url": "https://www.arctic.de/media/1d/98/04/1693306037/Spec_Sheet_P14_PWM_PST_EN.pdf",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/1d/98/04/1693306037/Spec_Sheet_P14_PWM_PST_EN.pdf"
     },
     {
       "id": "front-original",
       "kind": "manufacturer_gallery_asset",
       "file": "resources/front-original.jpeg",
       "locator": "Original front gallery image, unmodified.",
-      "url": "https://www.arctic.de/media/cd/d4/00/1613474569/P_Series_P14_frontview.jpg",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/cd/d4/00/1613474569/P_Series_P14_frontview.jpg"
     },
     {
       "id": "back-original",
       "kind": "manufacturer_gallery_asset",
       "file": "resources/back-original.jpeg",
       "locator": "Original back gallery image, unmodified.",
-      "url": "https://www.arctic.de/media/72/6f/60/1613474568/P_Series_P14_backview.jpg",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/72/6f/60/1613474568/P_Series_P14_backview.jpg"
     },
     {
       "id": "side-original",
       "kind": "manufacturer_gallery_asset",
       "file": "resources/side-original.jpeg",
       "locator": "Original side gallery image, unmodified.",
-      "url": "https://www.arctic.de/media/5e/8c/39/1613474567/P_Series_P14_sideview.jpg",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/5e/8c/39/1613474567/P_Series_P14_sideview.jpg"
     },
     {
       "id": "pst-cable",
       "kind": "manufacturer_photo",
       "file": "resources/pst-cable.jpg",
       "locator": "ARCTIC cable detail embedded by this exact model page. Four cavities on input, three male terminals on the outlet; position 3 (tachometer) is vacant.",
-      "url": "https://www.arctic.de/media/df/57/14/1671115892/p14-pwm-pst-cable.jpg",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/df/57/14/1671115892/p14-pwm-pst-cable.jpg"
     },
     {
       "id": "front",
@@ -67,8 +61,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://www.arctic.de/media/cd/d4/00/1613474569/P_Series_P14_frontview.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "back",
@@ -76,8 +69,7 @@
       "file": "resources/back.png",
       "locator": "Manufacturer back view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://www.arctic.de/media/72/6f/60/1613474568/P_Series_P14_backview.jpg",
-      "view": "back",
-      "license": "restricted"
+      "view": "back"
     },
     {
       "id": "side",
@@ -85,16 +77,14 @@
       "file": "resources/side.png",
       "locator": "Manufacturer side view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
       "url": "https://www.arctic.de/media/5e/8c/39/1613474567/P_Series_P14_sideview.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "oblique",
       "kind": "manufacturer_photo",
       "file": "resources/oblique.png",
       "locator": "Manufacturer oblique view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
-      "url": "https://www.arctic.de/media/6b/86/dd/1613474566/P_Series_P14_frontsideview.jpg",
-      "license": "restricted"
+      "url": "https://www.arctic.de/media/6b/86/dd/1613474566/P_Series_P14_frontsideview.jpg"
     }
   ],
   "dimensions": {

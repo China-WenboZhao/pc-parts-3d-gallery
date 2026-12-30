@@ -18,40 +18,35 @@
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "Exact card specification: output display ports, external power, total dimensions, slots, fans and clocks.",
-      "url": "https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6",
-      "license": "restricted"
+      "url": "https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6"
     },
     {
       "id": "pcie-reference",
       "kind": "technical_reference",
       "file": "resources/pcie-reference.bin",
       "locator": "PCI Express physical card edge dimensions and link widths.",
-      "url": "https://en.wikipedia.org/wiki/PCI_Express",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/PCI_Express"
     },
     {
       "id": "dp-reference",
       "kind": "technical_reference",
       "file": "resources/dp-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/DisplayPort",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/DisplayPort"
     },
     {
       "id": "hdmi-reference",
       "kind": "technical_reference",
       "file": "resources/hdmi-reference.bin",
       "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
-      "url": "https://en.wikipedia.org/wiki/HDMI",
-      "license": "restricted"
+      "url": "https://en.wikipedia.org/wiki/HDMI"
     },
     {
       "id": "pcie-six",
       "kind": "technical_reference",
       "file": "resources/pcie-six.jpg",
       "locator": "6+2 PCIe mating cable plug. Connector-side GPU pins inferred where not directly visible.",
-      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
-      "license": "restricted"
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg"
     },
     {
       "id": "output-face",
@@ -59,8 +54,7 @@
       "file": "resources/output-face.png",
       "locator": "TechPowerUp photograph of the output bracket on the exact review card.",
       "url": "https://tpucdn.com/review/sapphire-radeon-rx-7900-xtx-nitro/images/outputs.jpg",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "light-detail",
@@ -68,8 +62,7 @@
       "file": "resources/light-detail.png",
       "locator": "Exact manufacturer lighting feature image. The product description identifies the supported external synchronization modes where specified.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/productinteractivebanner/nitro-7900-series/rx7900_argb_491x457.ashx?v=06da0f9649604ab595583ea5caefa7db",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "fan-face",
@@ -77,8 +70,7 @@
       "file": "resources/fan-face.png",
       "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C01.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "backplate",
@@ -86,8 +78,7 @@
       "file": "resources/backplate.png",
       "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C05.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "upper-edge",
@@ -95,8 +86,7 @@
       "file": "resources/upper-edge.png",
       "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C04.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "bracket-perspective",
@@ -104,8 +94,7 @@
       "file": "resources/bracket-perspective.png",
       "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C03.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "support-bundle",
@@ -113,8 +102,7 @@
       "file": "resources/support-bundle.png",
       "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_Full_Box_Card.jpg. Packing photograph includes the separately supplied full-length metal support; the retaining and contact hardware use the reference product perspective.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "c01-native",
@@ -122,8 +110,7 @@
       "file": "resources/c01-native.png",
       "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C01.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "c02-native",
@@ -131,8 +118,7 @@
       "file": "resources/c02-native.png",
       "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C02.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "c04-native",
@@ -140,8 +126,7 @@
       "file": "resources/c04-native.png",
       "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C04.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "c05-native",
@@ -149,8 +134,7 @@
       "file": "resources/c05-native.png",
       "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C05.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "c02-artwork",
@@ -158,8 +142,7 @@
       "file": "resources/c02-artwork.png",
       "locator": "Media pack C02.jpg native samples. Artwork rectangle (370, 255, 2415, 1550), no resizing. Whole-frame geometry and independent check points recorded on c02-native.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     },
     {
       "id": "c04-artwork",
@@ -167,8 +150,7 @@
       "file": "resources/c04-artwork.png",
       "locator": "Media pack C04.jpg native samples. Artwork rectangle (244, 706, 2498, 868), no resizing. Whole-frame geometry and independent check points recorded on c04-native.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     },
     {
       "id": "c05-artwork",
@@ -176,8 +158,7 @@
       "file": "resources/c05-artwork.png",
       "locator": "Media pack C05.jpg native samples. Artwork rectangle (352, 548, 2242, 1105), no resizing. Whole-frame geometry and independent check points recorded on c05-native.",
       "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
-      "view": "detail",
-      "license": "restricted"
+      "view": "detail"
     }
   ],
   "dimensions": {

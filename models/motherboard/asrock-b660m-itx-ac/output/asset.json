@@ -18,16 +18,14 @@
       "kind": "manufacturer_manual",
       "file": "resources/manual.pdf",
       "locator": "ASRock B660M-ITX/ac user or installation manual, English motherboard layout, rear I/O, internal headers and installation.",
-      "url": "https://download.asrock.com/Manual/B660M-ITXac.pdf",
-      "license": "restricted"
+      "url": "https://download.asrock.com/Manual/B660M-ITXac.pdf"
     },
     {
       "id": "product",
       "kind": "manufacturer_specification",
       "file": "resources/product.html",
       "locator": "ASRock B660M-ITX/ac, exact model product page and specification.",
-      "url": "https://www.asrockchina.com.cn/mb/Intel/B660M-ITXac/index.asp",
-      "license": "restricted"
+      "url": "https://www.asrockchina.com.cn/mb/Intel/B660M-ITXac/index.asp"
     },
     {
       "id": "top",
@@ -35,8 +33,7 @@
       "file": "resources/top.png",
       "locator": "ASRock B660M-ITX/ac exact gallery photo 2, front. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B660M-ITXac(L2).png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "oblique",
@@ -44,8 +41,7 @@
       "file": "resources/oblique.png",
       "locator": "ASRock B660M-ITX/ac exact gallery photo 3, side. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B660M-ITXac(L3).png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "rear",
@@ -53,24 +49,21 @@
       "file": "resources/rear.png",
       "locator": "ASRock B660M-ITX/ac exact gallery photo 5, rear_io. Composited on white. Image longest side limited to 1600 pixels with original aspect ratio.",
       "url": "https://www.asrockchina.com.cn/mb/photo/B660M-ITXac(L5).png",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "ddr4-mate",
       "kind": "manufacturer_drawing",
       "file": "resources/ddr4-mate.pdf",
       "locator": "Kingston KVR26N19S8/8, 288-pin DDR4 unbuffered DIMM, module dimensions and gold finger artwork on page 2. Mating technology only.",
-      "url": "https://www.kingston.com/datasheets/KVR26N19S8_8.pdf",
-      "license": "restricted"
+      "url": "https://www.kingston.com/datasheets/KVR26N19S8_8.pdf"
     },
     {
       "id": "matching-lga1700-package",
       "kind": "technical_reference",
       "file": "resources/matching-lga1700-package.png",
       "locator": "TechPowerUp exact Core i5-14600K underside. Used only to infer the mechanical grid of the mating LGA1700 socket. Fitted socket hardware is shown in this board gallery.",
-      "url": "https://tpucdn.com/review/intel-core-i5-14600k/images/cpu-back.jpg",
-      "license": "restricted"
+      "url": "https://tpucdn.com/review/intel-core-i5-14600k/images/cpu-back.jpg"
     },
     {
       "id": "atx-io-opening",
@@ -78,16 +71,14 @@
       "title": "ATX Specification Version 2.2",
       "file": "resources/atx-io-opening.pdf",
       "locator": "Page 13, section 3.1.4: 6.25 × 1.75 inch stacked I/O area, for the common opening only.",
-      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf",
-      "license": "restricted"
+      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf"
     },
     {
       "id": "layout",
       "kind": "manufacturer_drawing",
       "file": "resources/layout.png",
       "locator": "Board layout, PDF page 14 of the manufacturer guide. Read designators against the exact model photograph.",
-      "url": "https://download.asrock.com/Manual/B660M-ITXac.pdf",
-      "license": "restricted"
+      "url": "https://download.asrock.com/Manual/B660M-ITXac.pdf"
     },
     {
       "id": "lib:atx-specification-2-2",
@@ -96,8 +87,7 @@
       "locator": "Version 2.2, 26 pages: 3.1 Board Size p. 9; 3.2 Mounting Hole Placement, Table 2 p. 9 and Figure 2 p. 10; Figure 3 Sample ATX Layout Diagram p. 12, dimensions in inches from datum hole A",
       "url": "lib:atx-specification-2-2",
       "scope": "generic_candidate",
-      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e",
-      "license": "redistributable"
+      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e"
     },
     {
       "id": "lib:cfr-47-68-500-2000",
@@ -106,8 +96,7 @@
       "locator": "47 CFR Ch. I (10-1-00 Edition), Volume 3, section 68.500, pp. 389-432 of the volume; the miniature 8-position series jack is paragraph (d), Figures 68.500(d)(2)(i) and (d)(3)(i), pp. 409-410",
       "url": "lib:cfr-47-68-500-2000",
       "scope": "generic_candidate",
-      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d",
-      "license": "restricted"
+      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d"
     },
     {
       "id": "lib:foxconn-303-0000-2659",
@@ -116,8 +105,7 @@
       "locator": "PDF page 1: customer drawing 303-0000-2659 revision A, sheet 1 of 1, A4 landscape, units mm, tolerances .X +/-0.25, .XX +/-0.20, .XXX +/-0.15; front, top and side views, SECTION A-A, SECTION C-C and the RECOMMENDED P.C.B. LAYOUT. Page 2: material sheet 303-0500-2659; page 3: specification 303-0300-2659. Fetched from the LCSC datasheet link https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_FOXCONN-LE18071-Z50D-4F_C426236.pdf",
       "url": "lib:foxconn-303-0000-2659",
       "scope": "generic_candidate",
-      "sha256": "f439fa6cfd1a0e4b06e8d45e6d559088b2fc0bf57b09b2899396203d779fafa7",
-      "license": "restricted"
+      "sha256": "f439fa6cfd1a0e4b06e8d45e6d559088b2fc0bf57b09b2899396203d779fafa7"
     },
     {
       "id": "lib:intel-usb3-internal-connector-1-0",
@@ -126,8 +114,7 @@
       "locator": "Revision 1.0, 22 pages",
       "url": "lib:intel-usb3-internal-connector-1-0",
       "scope": "generic_candidate",
-      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4",
-      "license": "restricted"
+      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4"
     },
     {
       "id": "lib:mini-itx-addendum-2-0",
@@ -136,8 +123,7 @@
       "locator": "the whole document",
       "url": "lib:mini-itx-addendum-2-0",
       "scope": "generic_candidate",
-      "sha256": "97da5ba81783bb9ce41d40328688f060aa0451f7cfe454d3e29fc05018c3aa7d",
-      "license": "redistributable"
+      "sha256": "97da5ba81783bb9ce41d40328688f060aa0451f7cfe454d3e29fc05018c3aa7d"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -146,8 +132,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     },
     {
       "id": "lib:samtec-sma-j-p-x-ra-th1",
@@ -156,8 +141,7 @@
       "locator": "Revision K, sheet 1 of 2: front view (6.36 REF axis height above the seating plane, 13.80 REF overall with the 3.94 REF legs, 1.02 REF square legs 5.08 REF apart, 1.27 REF centre leg), top view (15.10 +/-0.10 overall, 11.60 REF from the centre leg to the end of the thread, 7.00 REF body, 6.33 REF over the 1/4-36 UNS-2A thread), section A-A (4.63 REF bore, 1.93 REF), detail B (0.84 socket), recommended PCB layout (1.60 holes on a 5.08 square)",
       "url": "lib:samtec-sma-j-p-x-ra-th1",
       "scope": "generic_candidate",
-      "sha256": "30067b6002718ca9f8f4bed1e5478df5b14424c81335c28bcd05e8e021029ef8",
-      "license": "restricted"
+      "sha256": "30067b6002718ca9f8f4bed1e5478df5b14424c81335c28bcd05e8e021029ef8"
     },
     {
       "id": "lib:samtec-tmm-mkt1",
@@ -166,8 +150,7 @@
       "locator": "Drawing TMM-1XX-XX-XX-X-XX-XXX, revision AZ, sheet 1 of 2: FIG. 1 top and side views, the -S, -D and -Q end views, TABLE 1 (terminal specs -01 to -06) and notes 1-10",
       "url": "lib:samtec-tmm-mkt1",
       "scope": "generic_candidate",
-      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd",
-      "license": "restricted"
+      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd"
     },
     {
       "id": "lib:ssi-eeb-2011-1-0-1",
@@ -176,8 +159,7 @@
       "locator": "the whole document",
       "url": "lib:ssi-eeb-2011-1-0-1",
       "scope": "generic_candidate",
-      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de",
-      "license": "restricted"
+      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -186,8 +168,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-front-panel-cabcon-1-1",
@@ -196,8 +177,7 @@
       "locator": "the whole document",
       "url": "lib:usb-front-panel-cabcon-1-1",
       "scope": "generic_candidate",
-      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
-      "license": "restricted"
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e"
     }
   ],
   "dimensions": {

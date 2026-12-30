@@ -20,8 +20,7 @@
       "file": "resources/gallery-front.png",
       "locator": "ASUS exact model gallery, Top-down view of the ROG Strix B850-A Gaming WiFi 7 Neo motherboard",
       "url": "https://dlcdnwebimgs.asus.com/gain/3FB9787F-40F6-4EB2-B534-588D66C2D366",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "gallery-angle",
@@ -30,8 +29,7 @@
       "file": "resources/gallery-angle.png",
       "locator": "ASUS exact model gallery, Angled perspective of the ROG Strix B850-A Gaming WiFi 7 Neo motherboard, highlighting the white VRM heatsinks and RGB lighting zone.",
       "url": "https://dlcdnwebimgs.asus.com/gain/DED174E9-CCDF-45F1-8507-EB6AEF9D7074",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "gallery-side",
@@ -40,8 +38,7 @@
       "file": "resources/gallery-side.png",
       "locator": "ASUS exact model gallery, Low-angle side profile of the ROG Strix B850-A Gaming WiFi 7 Neo motherboard showing the rear I/O panel and heatsink depth.",
       "url": "https://dlcdnwebimgs.asus.com/gain/3424FD61-5EBC-4DD4-B988-809C6C490274",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "gallery-back",
@@ -50,8 +47,7 @@
       "file": "resources/gallery-back.png",
       "locator": "ASUS exact model gallery, Back view of the ROG Strix B850-A Gaming WiFi 7 Neo motherboard",
       "url": "https://dlcdnwebimgs.asus.com/gain/E8BC1CAF-1102-4ED7-8EFF-FE0685B9A3A4",
-      "view": "bottom",
-      "license": "restricted"
+      "view": "bottom"
     },
     {
       "id": "gallery-rear",
@@ -60,39 +56,34 @@
       "file": "resources/gallery-rear.png",
       "locator": "ASUS exact model gallery, Close-up of the ROG Strix B850-A Gaming WiFi 7 Neo motherboard, white Rear I/O panel showing USB ports, HDMI, DisplayPort, and audio jacks.",
       "url": "https://dlcdnwebimgs.asus.com/gain/8EA1287B-E374-4122-BF1B-AD954783D5AB",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "user-manual",
       "kind": "manufacturer_manual",
       "file": "resources/user-manual.pdf",
       "locator": "English, E27312; specifications and chapter 1 board tour",
-      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-A_GAMING_WIFI7_NEO/E27312_ROG_STRIX_B850-A_GAMING_WIFI7_NEO_EM_WEB.pdf",
-      "license": "restricted"
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-A_GAMING_WIFI7_NEO/E27312_ROG_STRIX_B850-A_GAMING_WIFI7_NEO_EM_WEB.pdf"
     },
     {
       "id": "ssd-latch-detail",
       "kind": "manufacturer_photo",
       "file": "resources/ssd-latch-detail.jpg",
       "locator": "ASUS ROG STRIX B850-A GAMING WIFI7 NEO product page. Q-Latch demonstration poster: white latch, silver standoff and dark SSD sockets.",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/202512/59fd0ea3-92f1-41eb-be69-4a0c747d0a40/v1/video/m.2-q-latch.jpg",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/202512/59fd0ea3-92f1-41eb-be69-4a0c747d0a40/v1/video/m.2-q-latch.jpg"
     },
     {
       "id": "ssd-slide-detail",
       "kind": "manufacturer_photo",
       "file": "resources/ssd-slide-detail.jpg",
       "locator": "ASUS ROG STRIX B850-A GAMING WIFI7 NEO product page. Q-Slide demonstration poster: exposed primary M.2 assembly with thermal pad film.",
-      "url": "https://dlcdnwebimgs.asus.com/files/media/202512/59fd0ea3-92f1-41eb-be69-4a0c747d0a40/v1/video/m.2-q-slide.jpg",
-      "license": "restricted"
+      "url": "https://dlcdnwebimgs.asus.com/files/media/202512/59fd0ea3-92f1-41eb-be69-4a0c747d0a40/v1/video/m.2-q-slide.jpg"
     },
     {
       "id": "board-plan",
       "kind": "manufacturer_drawing",
       "file": "resources/board-plan.png",
-      "locator": "Motherboard layout, chapter 1, English manual; page rasterized at 3 pixels per point",
-      "license": "restricted"
+      "locator": "Motherboard layout, chapter 1, English manual; page rasterized at 3 pixels per point"
     },
     {
       "id": "atx-layout",
@@ -100,8 +91,7 @@
       "title": "ATX Specification version 2.2",
       "file": "resources/atx-layout.pdf",
       "locator": "Section 3.2, figure 3, mounting holes, and rear panel aperture drawing.",
-      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf",
-      "license": "redistributable"
+      "url": "https://web.archive.org/web/20130116112640id_/http://www.formfactors.org/developer/specs/atx2_2.pdf"
     },
     {
       "id": "lib:amd-computex-2022-am5",
@@ -110,8 +100,7 @@
       "locator": "AMD press release of 23 May 2022, saved HTML page; Socket AM5 Platform paragraph: 1718-pin LGA design",
       "url": "lib:amd-computex-2022-am5",
       "scope": "generic_candidate",
-      "sha256": "c1dc08ddd6f19868c96358367de1e8fd26b27a46df920f1daf96d49450a3e969",
-      "license": "restricted"
+      "sha256": "c1dc08ddd6f19868c96358367de1e8fd26b27a46df920f1daf96d49450a3e969"
     },
     {
       "id": "lib:asus-m5a97-asus-manual-e6441",
@@ -120,8 +109,7 @@
       "locator": "E6441_M5A97.pdf extracted from the zip listed as 'M5A97 User's Manual (English)', version E6441, 2011/06/30, on the ASUS support manual list (GetPDManual, model M5A97; www.asus.com/supportonly/M5A97/HelpDesk_Manual/); the cover prints M5A97, E6441, First Edition (V1) May 2011; 112 PDF pages; manual page 2-n is PDF page 16+n, page x is PDF page 10; pages cited per fact",
       "url": "lib:asus-m5a97-asus-manual-e6441",
       "scope": "generic_candidate",
-      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c",
-      "license": "restricted"
+      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c"
     },
     {
       "id": "lib:atx-specification-2-2",
@@ -130,8 +118,7 @@
       "locator": "Version 2.2, 26 pages: 3.1 Board Size p. 9; 3.2 Mounting Hole Placement, Table 2 p. 9 and Figure 2 p. 10; Figure 3 Sample ATX Layout Diagram p. 12, dimensions in inches from datum hole A",
       "url": "lib:atx-specification-2-2",
       "scope": "generic_candidate",
-      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e",
-      "license": "redistributable"
+      "sha256": "f6eac560afb88f08c0631e93837d29917c00be5b4a093a9f0140b03ee11a4e9e"
     },
     {
       "id": "lib:cfr-47-68-500-2000",
@@ -140,8 +127,7 @@
       "locator": "47 CFR Ch. I (10-1-00 Edition), Volume 3, section 68.500, pp. 389-432 of the volume; the miniature 8-position series jack is paragraph (d), Figures 68.500(d)(2)(i) and (d)(3)(i), pp. 409-410",
       "url": "lib:cfr-47-68-500-2000",
       "scope": "generic_candidate",
-      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d",
-      "license": "restricted"
+      "sha256": "b1dba041089809aff87b39bbf03fa07b21342b77f1c7548acc37b15cce48bd1d"
     },
     {
       "id": "lib:gct-usb4085",
@@ -150,8 +136,7 @@
       "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
       "url": "lib:gct-usb4085",
       "scope": "generic_candidate",
-      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
-      "license": "restricted"
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
     },
     {
       "id": "lib:intel-usb3-internal-connector-1-0",
@@ -160,8 +145,7 @@
       "locator": "Revision 1.0, 22 pages",
       "url": "lib:intel-usb3-internal-connector-1-0",
       "scope": "generic_candidate",
-      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4",
-      "license": "restricted"
+      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4"
     },
     {
       "id": "lib:kingston-kf552c40bb-16",
@@ -170,8 +154,7 @@
       "locator": "Document No. 4810306B, page 2 of 2: MODULE DIMENSIONS drawing (all measurements in millimetres, tolerances +/-0.12 unless otherwise specified)",
       "url": "lib:kingston-kf552c40bb-16",
       "scope": "generic_candidate",
-      "sha256": "f037b80b82eb6554974ffe1fcd9cf256aa2a810d269b508e03934bd07d2ff368",
-      "license": "restricted"
+      "sha256": "f037b80b82eb6554974ffe1fcd9cf256aa2a810d269b508e03934bd07d2ff368"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -180,8 +163,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     },
     {
       "id": "lib:samtec-sma-j-p-x-ra-th1",
@@ -190,8 +172,7 @@
       "locator": "Revision K, sheet 1 of 2: front view (6.36 REF axis height above the seating plane, 13.80 REF overall with the 3.94 REF legs, 1.02 REF square legs 5.08 REF apart, 1.27 REF centre leg), top view (15.10 +/-0.10 overall, 11.60 REF from the centre leg to the end of the thread, 7.00 REF body, 6.33 REF over the 1/4-36 UNS-2A thread), section A-A (4.63 REF bore, 1.93 REF), detail B (0.84 socket), recommended PCB layout (1.60 holes on a 5.08 square)",
       "url": "lib:samtec-sma-j-p-x-ra-th1",
       "scope": "generic_candidate",
-      "sha256": "30067b6002718ca9f8f4bed1e5478df5b14424c81335c28bcd05e8e021029ef8",
-      "license": "restricted"
+      "sha256": "30067b6002718ca9f8f4bed1e5478df5b14424c81335c28bcd05e8e021029ef8"
     },
     {
       "id": "lib:samtec-tmm-mkt1",
@@ -200,8 +181,7 @@
       "locator": "Drawing TMM-1XX-XX-XX-X-XX-XXX, revision AZ, sheet 1 of 2: FIG. 1 top and side views, the -S, -D and -Q end views, TABLE 1 (terminal specs -01 to -06) and notes 1-10",
       "url": "lib:samtec-tmm-mkt1",
       "scope": "generic_candidate",
-      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd",
-      "license": "restricted"
+      "sha256": "003fddebb4ea1cea6d1a29f24b15c58070b9493ae2f9ed47f1c5ee5262398dcd"
     },
     {
       "id": "lib:ssi-eeb-2011-1-0-1",
@@ -210,8 +190,7 @@
       "locator": "the whole document",
       "url": "lib:ssi-eeb-2011-1-0-1",
       "scope": "generic_candidate",
-      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de",
-      "license": "restricted"
+      "sha256": "1cfc70b9a6383bff4a9acee920d66a14d9234969d794f9e0d2d8ea08384e19de"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -220,8 +199,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-front-panel-cabcon-1-1",
@@ -230,8 +208,7 @@
       "locator": "the whole document",
       "url": "lib:usb-front-panel-cabcon-1-1",
       "scope": "generic_candidate",
-      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
-      "license": "restricted"
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e"
     },
     {
       "id": "lib:usb-type-c-spec-r2-0",
@@ -240,8 +217,7 @@
       "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
       "url": "lib:usb-type-c-spec-r2-0",
       "scope": "generic_candidate",
-      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
-      "license": "restricted"
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981"
     },
     {
       "id": "lib:wikimedia-socket-am5-pinmap",
@@ -250,8 +226,7 @@
       "locator": "the SVG pin groups: 1718 lands named by row letter (A to BD, 44 rows, I O Q S X Z not used) and column (1 to 41) on a square lattice of one pitch (100 units in x and y); rows C, E ... AA, AD ... BB hold columns 1 to 41 less 21, rows D ... Y, AB, AC, AE ... BA columns 2 to 40, rows B and BC columns 3 to 39, rows A and BD columns 3 to 39 less 16 to 19 and 21. The default view is the map Bottom View (class b0); its Top View is the mirror in x. No pitch in mm is given",
       "url": "lib:wikimedia-socket-am5-pinmap",
       "scope": "generic_candidate",
-      "sha256": "7c24b8caf9a605648ee82d7c9ab7d0d1856fcbf65e60aa2acc0f858ef212e3f4",
-      "license": "redistributable"
+      "sha256": "7c24b8caf9a605648ee82d7c9ab7d0d1856fcbf65e60aa2acc0f858ef212e3f4"
     }
   ],
   "dimensions": {

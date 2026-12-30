@@ -19,8 +19,7 @@
       "title": "Fractal Design Core 1100",
       "file": "resources/product.html",
       "locator": "Product FD-CA-CORE-1100-BL, specifications, interface, Silent R2 and downloads.",
-      "url": "https://www.fractal-design.com/products/cases/core-series/core-1100/core-1100/",
-      "license": "restricted"
+      "url": "https://www.fractal-design.com/products/cases/core-series/core-1100/core-1100/"
     },
     {
       "id": "sheet",
@@ -28,8 +27,7 @@
       "title": "Core 1100 product sheet",
       "file": "resources/sheet.pdf",
       "locator": "Pages 1–3, particularly Configurations, PSU/graphics card compatibility, bare and overall dimensions, and fan table.",
-      "url": "https://assets.fractal-design.com/files/uxzbxy2o/production/ccd8e9dc6d654fc3c815766556bb44741a8c898c.pdf",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/files/uxzbxy2o/production/ccd8e9dc6d654fc3c815766556bb44741a8c898c.pdf"
     },
     {
       "id": "manual",
@@ -37,8 +35,7 @@
       "title": "Core 1100 user guide v2.1",
       "file": "resources/manual.pdf",
       "locator": "Page 1 accessory contents and fan locations. Page 2 installation steps 1–9 and front I/O cables.",
-      "url": "https://assets.fractal-design.com/files/uxzbxy2o/production/ca7fcc0a23b08bb26efe8632d49ef3fa41151fe1.pdf",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/files/uxzbxy2o/production/ca7fcc0a23b08bb26efe8632d49ef3fa41151fe1.pdf"
     },
     {
       "id": "front",
@@ -47,8 +44,7 @@
       "file": "resources/front.png",
       "locator": "Closed front elevation. Two removable bay blanks, power, disk light, USB and audio, filter strips, Fractal badge.",
       "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/f15e93f3b31059d5bc626aad5d57cbf291db1e42-2560x2560.jpg?w=1600&fm=png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "rear",
@@ -57,8 +53,7 @@
       "file": "resources/rear.png",
       "locator": "Rear elevation with high PSU, rear I/O opening, rear fan fixing, four white installed covers and narrow ventilation strip.",
       "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/1e4bb7fb1910eb63d21221f163af880139cb401b-2560x2560.jpg?w=1600&fm=png",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "left",
@@ -67,8 +62,7 @@
       "file": "resources/left.png",
       "locator": "Vented left panel from the component side, rear on image left. Optional 120 mm fan station, screw heads and pull grip.",
       "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/2c3754b52708c4c6bf43a9b698e66a00d3f625d3-2560x2560.jpg?w=1600&fm=png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "right",
@@ -77,8 +71,7 @@
       "file": "resources/right.png",
       "locator": "Smooth steel back-of-tray side panel, rear on image right.",
       "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/c082a83a48dca473a5c86b464366e38d044cfaf3-2560x2560.jpg?w=1600&fm=png",
-      "view": "right",
-      "license": "restricted"
+      "view": "right"
     },
     {
       "id": "tray",
@@ -86,8 +79,7 @@
       "title": "Core 1100 official gallery, tray",
       "file": "resources/tray.png",
       "locator": "Open left side elevation, rails, slots, tray holes, embossed ribs, vertical drive bracket and optical cage.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/4e3800b4666fa2f8ca06b9baa6d1fc15a2c30651-2560x2560.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/4e3800b4666fa2f8ca06b9baa6d1fc15a2c30651-2560x2560.jpg?w=1600&fm=png"
     },
     {
       "id": "back-tray",
@@ -95,8 +87,7 @@
       "title": "Core 1100 official gallery, back-tray",
       "file": "resources/back-tray.png",
       "locator": "Opposite side open, behind-board tray ribs, routing cutouts, ties and cage.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/f3feabbc3faecb14b25efa2ec0815910fbc7484d-2560x2560.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/f3feabbc3faecb14b25efa2ec0815910fbc7484d-2560x2560.jpg?w=1600&fm=png"
     },
     {
       "id": "front-steel",
@@ -104,8 +95,7 @@
       "title": "Core 1100 official gallery, front-steel",
       "file": "resources/front-steel.png",
       "locator": "Front bezel removed exposes mounting screw patterns, white-bladed factory fan and the empty optical openings.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/79ce0a0a5bf3678442d88bf2ba89698ba2d91a2f-2560x2560.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/79ce0a0a5bf3678442d88bf2ba89698ba2d91a2f-2560x2560.jpg?w=1600&fm=png"
     },
     {
       "id": "fan-detail",
@@ -113,8 +103,7 @@
       "title": "Core 1100 official gallery, fan-detail",
       "file": "resources/fan-detail.png",
       "locator": "Detail of the fitted white rotor viewed through the exposed front steel; four black screws and alternate 80/92 mm holes.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/f2c97114829c5062664e7f0c10558b533970fca3-810x810.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/f2c97114829c5062664e7f0c10558b533970fca3-810x810.jpg?w=1600&fm=png"
     },
     {
       "id": "drive-detail",
@@ -122,8 +111,7 @@
       "title": "Core 1100 official gallery, drive-detail",
       "file": "resources/drive-detail.png",
       "locator": "Vertical removable bracket, grommets, stacked keys and smaller holes for 2.5-inch drives.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/7bd11ae077f7b1e1f80d5ab6239a9875f22e724e-810x810.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/7bd11ae077f7b1e1f80d5ab6239a9875f22e724e-810x810.jpg?w=1600&fm=png"
     },
     {
       "id": "three-quarter",
@@ -131,8 +119,7 @@
       "title": "Core 1100 official gallery, three-quarter",
       "file": "resources/three-quarter.png",
       "locator": "Closed case at an angle, front face chamfers, side mesh, feet and depth.",
-      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/ee493870a5dc084aedf0a465aa7df34b38f60d24-2560x2560.jpg?w=1600&fm=png",
-      "license": "restricted"
+      "url": "https://assets.fractal-design.com/images/uxzbxy2o/production/ee493870a5dc084aedf0a465aa7df34b38f60d24-2560x2560.jpg?w=1600&fm=png"
     },
     {
       "id": "r2-fan",
@@ -140,8 +127,7 @@
       "title": "Fractal Design Silent Series R2 120 mm fan specifications",
       "file": "resources/r2-fan.html",
       "locator": "120 mm fan specifications, fan connector: 3-Pin fan header. The case product page names Silent R2 as the fitted front fan, product sheet page 3 gives 120 mm and 1200 RPM.",
-      "url": "https://www.spacepromotion.nl/en/fractal-design-fd-fan-silent-series-r2-120mm/",
-      "license": "restricted"
+      "url": "https://www.spacepromotion.nl/en/fractal-design-fd-fan-silent-series-r2-120mm/"
     },
     {
       "id": "atx-psu-outline",
@@ -149,8 +135,7 @@
       "title": "ATX12V Power Supply Design Guide v2.2",
       "file": "resources/atx-psu-outline.pdf",
       "locator": "March 2005, Figure 9 on page 32. ATX 150 × 86 mm rear mounting face, four asymmetric 6-32 positions with 138, 114, 74 and 64 mm offsets. Core 1100 mounting orientation comes from the exact rear image.",
-      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf",
-      "license": "restricted"
+      "url": "https://theswissbay.ch/pdf/Datasheets/ATX12V_PSDG_2_2_public_br2.pdf"
     },
     {
       "id": "drive-mounting-reference",
@@ -158,8 +143,7 @@
       "title": "Seagate BarraCuda 2.5-inch product manual, Rev. J",
       "file": "resources/drive-mounting-reference.pdf",
       "locator": "Printed p.17 fig.2 bottom mount: x datum offsets 90.60 minus 14.00 = 76.60 mm, transverse spacing 61.72 mm; M3 × 0.5 screw threads. Generic form-factor reference for the three 2.5-inch carrier positions.",
-      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100804767j.pdf",
-      "license": "restricted"
+      "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100804767j.pdf"
     },
     {
       "id": "sff-8551",
@@ -167,8 +151,7 @@
       "title": "SFF-8551 Rev. 3.3, Form Factor of 5.25-inch CD Drives",
       "file": "resources/sff-8551.pdf",
       "locator": "Printed pp.9–10 table 5-1 and figure 5-1: body 146.05 × 41.53 mm, side M3 axes 10.00/21.84 mm above bottom, 79.25 mm apart along drive.",
-      "url": "https://members.snia.org/document/dl/25931",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25931"
     },
     {
       "id": "sff-8301",
@@ -176,8 +159,7 @@
       "title": "SFF-8301 Rev. 1.9, 3.5-inch Form Factor Drive Dimensions",
       "file": "resources/sff-8301.pdf",
       "locator": "Page 7 table 3-1, legacy four bottom screw coordinates 95.25 × 44.45 mm for the two grommeted HDD positions.",
-      "url": "https://members.snia.org/document/dl/25862",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25862"
     },
     {
       "id": "lib:adam-tech-usb-a3-c31-d-ra-cs1",
@@ -186,8 +168,7 @@
       "locator": "Drawing USB-A3/C31-D-RA-CS1 revision C (2021-12-10), sheet 1 of 1, scale NTS; dimensions in mm; the tolerance block reads inches (.X +/-.10, .XX +/-.020, .XXX +/-.015); front, side and top views and the recommended PCB layout",
       "url": "lib:adam-tech-usb-a3-c31-d-ra-cs1",
       "scope": "generic_candidate",
-      "sha256": "4d52ac59205cd22481e1e75233a7fe66679d3caa4e71321911c69014454fa067",
-      "license": "restricted"
+      "sha256": "4d52ac59205cd22481e1e75233a7fe66679d3caa4e71321911c69014454fa067"
     },
     {
       "id": "lib:asus-m5a97-asus-manual-e6441",
@@ -196,8 +177,7 @@
       "locator": "E6441_M5A97.pdf extracted from the zip listed as 'M5A97 User's Manual (English)', version E6441, 2011/06/30, on the ASUS support manual list (GetPDManual, model M5A97; www.asus.com/supportonly/M5A97/HelpDesk_Manual/); the cover prints M5A97, E6441, First Edition (V1) May 2011; 112 PDF pages; manual page 2-n is PDF page 16+n, page x is PDF page 10; pages cited per fact",
       "url": "lib:asus-m5a97-asus-manual-e6441",
       "scope": "generic_candidate",
-      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c",
-      "license": "restricted"
+      "sha256": "2b5db1a68465bad97dcd8b15a78dc2bff973752ae1b540708e57a6cdd42f234c"
     },
     {
       "id": "lib:intel-usb3-internal-connector-1-0",
@@ -206,8 +186,7 @@
       "locator": "Revision 1.0, 22 pages",
       "url": "lib:intel-usb3-internal-connector-1-0",
       "scope": "generic_candidate",
-      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4",
-      "license": "restricted"
+      "sha256": "8f9e19b866944b314effbb0bc17836590a07bfd7f6cd9a77e8db4a7f992919e4"
     },
     {
       "id": "lib:microatx-specification-1-2",
@@ -216,8 +195,7 @@
       "locator": "the whole document",
       "url": "lib:microatx-specification-1-2",
       "scope": "generic_candidate",
-      "sha256": "4ebbc59cb97e586e7d87e893fafbcb1fd73aa068ad70d932d0c87201e480545a",
-      "license": "redistributable"
+      "sha256": "4ebbc59cb97e586e7d87e893fafbcb1fd73aa068ad70d932d0c87201e480545a"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -226,8 +204,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-front-panel-cabcon-1-1",
@@ -236,8 +213,7 @@
       "locator": "the whole document",
       "url": "lib:usb-front-panel-cabcon-1-1",
       "scope": "generic_candidate",
-      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
-      "license": "restricted"
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e"
     }
   ],
   "dimensions": {

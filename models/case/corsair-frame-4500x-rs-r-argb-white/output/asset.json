@@ -19,8 +19,7 @@
       "title": "CORSAIR FRAME 4500X SERIES installation guide, English page fetched via translation proxy",
       "file": "resources/manual.html",
       "locator": "CORSAIR FRAME 4500X SERIES installation guide, English page fetched via translation proxy",
-      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/cases/frame-4500x-mid-tower-case/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/cases/frame-4500x-mid-tower-case/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en"
     },
     {
       "id": "product",
@@ -28,8 +27,7 @@
       "title": "White CC-9011315-WW product page and Tech Specs, English source captured via translation proxy",
       "file": "resources/product.html",
       "locator": "White CC-9011315-WW product page and Tech Specs, English source captured via translation proxy",
-      "url": "https://www-corsair-com.translate.goog/us/en/p/pc-cases/cc-9011315-ww/frame-4500x-rs-r-argb-panoramic-glass-mid-tower-pc-case-white-cc-9011315-ww?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/p/pc-cases/cc-9011315-ww/frame-4500x-rs-r-argb-panoramic-glass-mid-tower-pc-case-white-cc-9011315-ww?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en"
     },
     {
       "id": "fan-manual",
@@ -37,8 +35,7 @@
       "title": "RS120-R manual linked by the 4500X installation guide",
       "file": "resources/fan-manual.html",
       "locator": "RS120-R manual linked by the 4500X installation guide",
-      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs120r-argb/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs120r-argb/?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en"
     },
     {
       "id": "perspective",
@@ -46,8 +43,7 @@
       "title": "As-shipped exact RS-R white SKU, product gallery 01",
       "file": "resources/perspective.png",
       "locator": "As-shipped exact RS-R white SKU, product gallery 01",
-      "url": "https://assets.corsair.com/image/upload/c_pad,q_92,h_1050,w_1050,f_png/products/Cases/base-frame-4500x-config/gallery/rs-r/white/frame-4500x-rsr-wht_01.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,q_92,h_1050,w_1050,f_png/products/Cases/base-frame-4500x-config/gallery/rs-r/white/frame-4500x-rsr-wht_01.png"
     },
     {
       "id": "dimensions",
@@ -56,8 +52,7 @@
       "file": "resources/dimensions.png",
       "locator": "Exterior dimensions, gallery left side view in right half",
       "url": "https://assets.corsair.com/image/upload/f_png,w_1200/products/Cases/base-frame-4500x-config/content/rs-r/Panel09_Image_Dimensions_RS-R_WHITE_2x.png",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "dimensions-front",
@@ -66,8 +61,7 @@
       "file": "resources/dimensions-front.png",
       "locator": "Exterior dimensions, gallery front view in left half",
       "url": "https://assets.corsair.com/image/upload/f_png,w_1150/products/Cases/base-frame-4500x-config/content/rs-r/Panel09_Image_Dimensions_RS-R_WHITE_2x.png",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "front-io",
@@ -75,8 +69,7 @@
       "title": "Front I/O detail, white SKU",
       "file": "resources/front-io.png",
       "locator": "Front I/O detail, white SKU",
-      "url": "https://assets.corsair.com/image/upload/f_png,w_1200/products/Cases/base-frame-4500x-config/content/rs-r/Panel10_Image_RS-R_WHITE_2x.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/f_png,w_1200/products/Cases/base-frame-4500x-config/content/rs-r/Panel10_Image_RS-R_WHITE_2x.png"
     },
     {
       "id": "fan-photo",
@@ -84,8 +77,7 @@
       "title": "RS-R white fan bank detail, gallery 05",
       "file": "resources/fan-photo.png",
       "locator": "RS-R white fan bank detail, gallery 05",
-      "url": "https://assets.corsair.com/image/upload/c_pad,q_92,h_1050,w_1050,f_png/products/Cases/base-frame-4500x-config/gallery/rs-r/white/frame-4500x-rsr-wht_05.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_pad,q_92,h_1050,w_1050,f_png/products/Cases/base-frame-4500x-config/gallery/rs-r/white/frame-4500x-rsr-wht_05.png"
     },
     {
       "id": "exploded",
@@ -93,8 +85,7 @@
       "title": "Case guide exploded component diagram A–K",
       "file": "resources/exploded.webp",
       "locator": "Case guide exploded component diagram A–K",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Expanded_View.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Expanded_View.width-1000.format-webp.webp"
     },
     {
       "id": "cable-art",
@@ -102,8 +93,7 @@
       "title": "Manual connectors A through D, case-to-board heads",
       "file": "resources/cable-art.webp",
       "locator": "Manual connectors A through D, case-to-board heads",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Front_IO_Cables.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Front_IO_Cables.width-1000.format-webp.webp"
     },
     {
       "id": "standoffs",
@@ -111,8 +101,7 @@
       "title": "Motherboard tray installation diagram and size labels",
       "file": "resources/standoffs.webp",
       "locator": "Motherboard tray installation diagram and size labels",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_MB_Formats.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_MB_Formats.width-1000.format-webp.webp"
     },
     {
       "id": "fan-cables",
@@ -120,8 +109,7 @@
       "title": "RS120-R cable-end diagram",
       "file": "resources/fan-cables.png",
       "locator": "RS120-R A/B ARGB and C/D PWM cable ends, linked by 4500X user guide",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS120-R_Fans_Cables.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS120-R_Fans_Cables.width-2160.png"
     },
     {
       "id": "drive-art",
@@ -129,8 +117,7 @@
       "title": "4500X combination drive plate position",
       "file": "resources/drive-art.webp",
       "locator": "Combined drive plate D upper rear on the cable side of the tray",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Drive_Plate_Position.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Drive_Plate_Position.width-1000.format-webp.webp"
     },
     {
       "id": "lower-fans",
@@ -138,8 +125,7 @@
       "title": "Guide: bottom and shroud fan mounts and visible perforations",
       "file": "resources/lower-fans.webp",
       "locator": "Guide: bottom and shroud fan mounts and visible perforations",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Fans_Shroud_Bottom1.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_Fans_Shroud_Bottom1.width-1000.format-webp.webp"
     },
     {
       "id": "rear-seat",
@@ -147,8 +133,7 @@
       "title": "FRAME 4500X rear with PSU absent, as illustrated for PCIe cover removal",
       "file": "resources/rear-seat.webp",
       "locator": "Lower third of image, fan-down PSU cutout, captive axes seen outside at upper-left inset and lower-right corner, optional axes at extreme upper left and inset near lower-right.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_PCIe_Cover_Removal.width-1000.format-webp.webp",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/4500X_PCIe_Cover_Removal.width-1000.format-webp.webp"
     },
     {
       "id": "intel-usb3-internal-connector-1-0",
@@ -156,8 +141,7 @@
       "title": "Intel USB 3.0 Internal Connector and Cable Specification, Revision 1.0, August 20, 2010",
       "file": "resources/intel-usb3-internal-connector-1-0.pdf",
       "locator": "Fig. 3-1 and 3-2 pp. 18–19: Type-A board header and keyed cable plug.",
-      "url": "https://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/usb3-internal-connector-cable-specification.pdf",
-      "license": "restricted"
+      "url": "https://www.intel.com/content/dam/www/public/us/en/documents/technical-specifications/usb3-internal-connector-cable-specification.pdf"
     },
     {
       "id": "lib:gct-usb4085",
@@ -166,8 +150,7 @@
       "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
       "url": "lib:gct-usb4085",
       "scope": "generic_candidate",
-      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
-      "license": "restricted"
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
     },
     {
       "id": "lib:usb-2-0-specification",
@@ -176,8 +159,7 @@
       "locator": "Revision 2.0, April 27, 2000; chapter 6, mechanical; usb_20.pdf extracted from usb_20_20211008.zip",
       "url": "lib:usb-2-0-specification",
       "scope": "generic_candidate",
-      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61",
-      "license": "restricted"
+      "sha256": "d39698a33486c399124af92bd02e4f978fd9a836b5cf4e52e6e4633eb1d89f61"
     },
     {
       "id": "lib:usb-type-c-spec-r2-0",
@@ -186,8 +168,7 @@
       "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
       "url": "lib:usb-type-c-spec-r2-0",
       "scope": "generic_candidate",
-      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
-      "license": "restricted"
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981"
     }
   ],
   "dimensions": {

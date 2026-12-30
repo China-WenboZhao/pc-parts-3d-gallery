@@ -19,8 +19,7 @@
       "title": "Rocket 2230 1TB (SB-2130-1TB) product specifications",
       "file": "resources/product.html",
       "locator": "Selected model, gallery, host interface, capacity and dimensions.",
-      "url": "https://sabrent.com/products/sb-2130-1tb",
-      "license": "restricted"
+      "url": "https://sabrent.com/products/sb-2130-1tb"
     },
     {
       "id": "datasheet",
@@ -28,8 +27,7 @@
       "title": "Rocket 2230 1TB (SB-2130-1TB) documentation",
       "file": "resources/datasheet.pdf",
       "locator": "Model lineup, technical specifications or physical installation. SB-2130-1TB is identified by the SKU product page.",
-      "url": "https://sabrent.com/cdn/shop/files/ROCKET-2230_20-_20English_20Manual_451.pdf?v=7112580012416676861",
-      "license": "restricted"
+      "url": "https://sabrent.com/cdn/shop/files/ROCKET-2230_20-_20English_20Manual_451.pdf?v=7112580012416676861"
     },
     {
       "id": "label-face",
@@ -38,8 +36,7 @@
       "file": "resources/label-face.png",
       "locator": "Whole labeled module in the exact product gallery; labels, test pads and unoccupied fingers.",
       "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square10_92123b94-81d6-45c6-a65d-b097c88867d7.jpg?v=1686702911",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "perspective",
@@ -48,8 +45,7 @@
       "file": "resources/perspective.png",
       "locator": "Alternate product presentation from the same SKU. The outline and end details are visible.",
       "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square5_89518d5d-f8c5-4ea7-b866-49872920b998.jpg?v=1686702911",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "pcisig-m2",
@@ -57,8 +53,7 @@
       "title": "PCI Express M.2 Specification Revision 1.0",
       "file": "resources/pcisig-m2.pdf",
       "locator": "PCI-SIG Figures 13, 15–19 and Table 4. Nominal mechanical interface, module outline and key M.",
-      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf",
-      "license": "restricted"
+      "url": "https://web.archive.org/web/20200613074028id_/http://read.pudn.com/downloads794/doc/project/3133918/PCIe_M.2_Electromechanical_Spec_Rev1.0_Final_11012013_RS_Clean.pdf"
     },
     {
       "id": "color-managed-front",
@@ -67,8 +62,7 @@
       "file": "resources/color-managed-front.png",
       "locator": "The archived gallery view converted to RGB PNG without ICC metadata. Identical pixel values under the same registration.",
       "url": "https://cdn.shopify.com/s/files/1/0604/2461/8241/products/Square10_92123b94-81d6-45c6-a65d-b097c88867d7.jpg?v=1686702911",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     }
   ],
   "dimensions": {

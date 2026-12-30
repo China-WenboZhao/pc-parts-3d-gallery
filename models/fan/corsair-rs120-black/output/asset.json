@@ -18,16 +18,14 @@
       "kind": "manufacturer_spec",
       "file": "resources/product.html",
       "locator": "Exact Corsair product page, CO-9050188-WW. Black, single pack. Specifications, dimensions, technical specifications, package contents and connector descriptions.",
-      "url": "https://www-corsair-com.translate.goog/us/en/p/case-fans/co-9050188-ww/rs120-120mm-pwm-fan-co-9050188-ww?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/p/case-fans/co-9050188-ww/rs120-120mm-pwm-fan-co-9050188-ww?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en"
     },
     {
       "id": "guide",
       "kind": "manufacturer_manual",
       "file": "resources/guide.html",
       "locator": "Corsair quick start guide for RS Series, including the RS120 model. Installation, wiring, airflow FAQ and power ratings.",
-      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs-series/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
-      "license": "restricted"
+      "url": "https://www-corsair-com.translate.goog/us/en/explorer/diy-builder/fans/rs-series/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en"
     },
     {
       "id": "intake",
@@ -35,8 +33,7 @@
       "file": "resources/intake.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 Single Fan/0840006684206-3.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs.zip",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "exhaust",
@@ -44,8 +41,7 @@
       "file": "resources/exhaust.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 Single Fan/0840006684206-4.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs.zip",
-      "view": "back",
-      "license": "restricted"
+      "view": "back"
     },
     {
       "id": "edge-left",
@@ -53,8 +49,7 @@
       "file": "resources/edge-left.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 Single Fan/0840006684206-1.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "edge-right",
@@ -62,8 +57,7 @@
       "file": "resources/edge-right.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 Single Fan/0840006684206-5.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "contents",
@@ -71,40 +65,35 @@
       "file": "resources/contents.png",
       "locator": "Corsair press archive distributed by ASK Corporation, RS120 Single Fan/0840006684206-11.jpg. Decoded to PNG at original 2000 by 2000 resolution.",
       "url": "https://static.ask-corp.jp/high-res/corsair/rs.zip",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "dimension-drawing",
       "kind": "manufacturer_drawing",
       "file": "resources/dimension-drawing.png",
       "locator": "Corsair 120 mm × 120 mm × 25 mm fan-envelope diagram from the exact product page.",
-      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/v1718925140/products/Fans/base-rs-series-config/content/120/Image_Dimensions_RS120_Black.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/v1718925140/products/Fans/base-rs-series-config/content/120/Image_Dimensions_RS120_Black.png"
     },
     {
       "id": "pwm-input",
       "kind": "manufacturer_illustration",
       "file": "resources/pwm-input.png",
       "locator": "Exact series quick-start guide, figure for the four-position PWM connection to the motherboard and daisy-chained fans.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_RGB_Fans_Connecting_PWM_8.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_RGB_Fans_Connecting_PWM_8.width-2160.png"
     },
     {
       "id": "pwm-coupling",
       "kind": "manufacturer_photo",
       "file": "resources/pwm-coupling.png",
       "locator": "CO-9050188-WW Corsair gallery photograph 13, black PWM four-position input and pass-through.",
-      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-series-config/gallery/120/single/black/RS120_BLK_SNGL_13.png",
-      "license": "restricted"
+      "url": "https://assets.corsair.com/image/upload/c_limit,w_1400,f_png/products/Fans/base-rs-series-config/gallery/120/single/black/RS120_BLK_SNGL_13.png"
     },
     {
       "id": "pwm-chain",
       "kind": "manufacturer_illustration",
       "file": "resources/pwm-chain.png",
       "locator": "RS quick-start guide wiring figure, motor PWM daisy-chain between adjacent fans.",
-      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_Fans_Daisy_PWM_Solo_2.width-2160.png",
-      "license": "restricted"
+      "url": "https://d1q3zw97enxzq2.cloudfront.net/images/RS_Fans_Daisy_PWM_Solo_2.width-2160.png"
     }
   ],
   "dimensions": {

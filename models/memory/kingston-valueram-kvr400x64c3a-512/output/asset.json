@@ -18,16 +18,14 @@
       "kind": "manufacturer_drawing",
       "file": "resources/datasheet.pdf",
       "locator": "Manufacturer technical sheet for KVR400X64C3A/512: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
-      "url": "https://www.kingston.com/datasheets/KVR400X64C3A_512.pdf",
-      "license": "restricted"
+      "url": "https://www.kingston.com/datasheets/KVR400X64C3A_512.pdf"
     },
     {
       "id": "catalog",
       "kind": "product_catalogue",
       "file": "resources/catalog.json",
       "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN KVR400X64C3A/512. Refer to the published color and the single versus dual-module retail configuration.",
-      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KVR400X64C3A%2F512",
-      "license": "restricted"
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KVR400X64C3A%2F512"
     },
     {
       "id": "front",
@@ -35,16 +33,14 @@
       "file": "resources/front.png",
       "locator": "Manufacturer product-gallery panel 1. g0.png, first crop (0, 0, 830, 301), then tight bounds plus background (56, 62, 779, 248), retained at 723 × 186 pixels.",
       "url": "https://images.icecat.biz/img/gallery/2a4da4fb2ea5e0a8961a922842976d5293fe67ce.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "front-albedo",
       "kind": "editorial_photo",
       "title": "Appearance texture derived from the Kingston gallery photo",
       "file": "resources/front-albedo.png",
-      "locator": "Same 723 × 186 pixel grid as front. The gallery caption overlaps x=50–319, y=109–135. For the texture only, this strip samples the corresponding y and package locations about 360 px to the right, with a feathered perimeter. The obscured pixels are estimates. Use the original front receipt for all measurements and comparisons.",
-      "license": "restricted"
+      "locator": "Same 723 × 186 pixel grid as front. The gallery caption overlaps x=50–319, y=109–135. For the texture only, this strip samples the corresponding y and package locations about 360 px to the right, with a feathered perimeter. The obscured pixels are estimates. Use the original front receipt for all measurements and comparisons."
     }
   ],
   "dimensions": {

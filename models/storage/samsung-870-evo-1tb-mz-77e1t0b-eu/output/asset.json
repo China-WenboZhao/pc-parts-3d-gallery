@@ -19,8 +19,7 @@
       "title": "870 EVO 1TB (MZ-77E1T0B/EU) product specifications",
       "file": "resources/product.html",
       "locator": "Selected model, gallery, host interface, capacity and dimensions.",
-      "url": "https://www.samsung.com/uk/memory-storage/sata-ssd/870-evo-1tb-sata-3-2-5-ssd-mz-77e1t0b-eu/",
-      "license": "restricted"
+      "url": "https://www.samsung.com/uk/memory-storage/sata-ssd/870-evo-1tb-sata-3-2-5-ssd-mz-77e1t0b-eu/"
     },
     {
       "id": "datasheet",
@@ -28,8 +27,7 @@
       "title": "870 EVO 1TB (MZ-77E1T0B/EU) documentation",
       "file": "resources/datasheet.pdf",
       "locator": "Model lineup, technical specifications or physical installation. MZ-77E1T0B/EU is identified by the SKU product page.",
-      "url": "https://downloadcenter.samsung.com/content/UM/202604/20260416135201062/Samsung_SSD_870_EVO_Data_Sheet_Rev.2.0.pdf",
-      "license": "restricted"
+      "url": "https://downloadcenter.samsung.com/content/UM/202604/20260416135201062/Samsung_SSD_870_EVO_Data_Sheet_Rev.2.0.pdf"
     },
     {
       "id": "label-face",
@@ -38,8 +36,7 @@
       "file": "resources/label-face.png",
       "locator": "Terminal and compliance-label face. Both signal and power tongues plus four mount openings face the camera.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-358772619?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "reverse-face",
@@ -48,8 +45,7 @@
       "file": "resources/reverse-face.png",
       "locator": "Opposite cover, registered face-down in this terminal-up drive coordinate system.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-551808939?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "perspective",
@@ -58,8 +54,7 @@
       "file": "resources/perspective.png",
       "locator": "Oblique view of enclosure, edge mounts and connector end.",
       "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-358772620?wid=1600&hei=1200&fmt=png-alpha",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "drive-form-factor",
@@ -67,8 +62,7 @@
       "title": "SFF-8201",
       "file": "resources/drive-form-factor.pdf",
       "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
-      "url": "https://members.snia.org/document/dl/25851",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25851"
     },
     {
       "id": "connector-location",
@@ -76,8 +70,7 @@
       "title": "SFF-8223",
       "file": "resources/connector-location.pdf",
       "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
-      "url": "https://members.snia.org/document/dl/25855",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25855"
     },
     {
       "id": "device-land-layout",
@@ -85,8 +78,7 @@
       "title": "SFF-8482",
       "file": "resources/device-land-layout.pdf",
       "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
-      "url": "https://members.snia.org/document/dl/25920",
-      "license": "restricted"
+      "url": "https://members.snia.org/document/dl/25920"
     }
   ],
   "dimensions": {

@@ -19,8 +19,7 @@
       "title": "Frozen Edge 240 BLACK specifications",
       "file": "resources/spec.html",
       "locator": "Exact SKU, supported sockets, mechanical envelope, fan models, plugs and power or lighting data.",
-      "url": "https://www.thermalright.com/product/frozen-edge-240-black/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/frozen-edge-240-black/"
     },
     {
       "id": "manual",
@@ -28,8 +27,7 @@
       "title": "Frozen Edge 240 BLACK installation manual",
       "file": "resources/manual.pdf",
       "locator": "Exact installation/assembly diagrams and parts list, alternate motherboard hardware layouts, thermal contact and fan connections.",
-      "url": "https://download.thermalright.com/manuals/FROZENEDGE240BLACK.pdf",
-      "license": "restricted"
+      "url": "https://download.thermalright.com/manuals/FROZENEDGE240BLACK.pdf"
     },
     {
       "id": "front-original",
@@ -37,8 +35,7 @@
       "title": "Frozen Edge 240 BLACK front original",
       "file": "resources/front-original.jpg",
       "locator": "Unmodified native manufacturer gallery resource.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/7-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/7-1.jpg"
     },
     {
       "id": "drawing-original",
@@ -46,8 +43,7 @@
       "title": "Frozen Edge 240 BLACK drawing original",
       "file": "resources/drawing-original.jpg",
       "locator": "Unmodified native manufacturer gallery resource.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/FE240-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/FE240-1.jpg"
     },
     {
       "id": "pump-original",
@@ -55,8 +51,7 @@
       "title": "Frozen Edge 240 BLACK pump original",
       "file": "resources/pump-original.jpg",
       "locator": "Unmodified native manufacturer gallery resource.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/2-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/2-1.jpg"
     },
     {
       "id": "front",
@@ -65,8 +60,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
       "url": "https://www.thermalright.com/wp-content/uploads/2023/06/7-1.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "drawing",
@@ -74,8 +68,7 @@
       "title": "Frozen Edge 240 BLACK drawing",
       "file": "resources/drawing.png",
       "locator": "Manufacturer drawing view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/FE240-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/FE240-1.jpg"
     },
     {
       "id": "assembled",
@@ -83,8 +76,7 @@
       "title": "Frozen Edge 240 BLACK assembled",
       "file": "resources/assembled.png",
       "locator": "Manufacturer assembled view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/frozen-edge-240-black.png",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/frozen-edge-240-black.png"
     },
     {
       "id": "pump",
@@ -92,8 +84,7 @@
       "title": "Frozen Edge 240 BLACK pump",
       "file": "resources/pump.png",
       "locator": "Manufacturer pump view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/2-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/06/2-1.jpg"
     },
     {
       "id": "supplied-fan-tl-b12",
@@ -101,8 +92,7 @@
       "title": "Thermalright tl-b12 official front gallery",
       "file": "resources/supplied-fan-tl-b12.png",
       "locator": "Exact supplied fan by the product specification, manufacturer standalone intake gallery. The visible stationary blades and hub can be inspected independently of the heat exchanger.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2021/03/IMG_5157-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2021/03/IMG_5157-1.jpg"
     },
     {
       "id": "lib:molex-sd-47053-001",
@@ -111,8 +101,7 @@
       "locator": "Sales drawing SD-47053-001 revision C4, sheet 1 of 1, released 2019-07-11. A generic friction-lock candidate for the fan headers; ASUS does not name the installed supplier part",
       "url": "lib:molex-sd-47053-001",
       "scope": "generic_candidate",
-      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda",
-      "license": "restricted"
+      "sha256": "f4a7517e64a26386e591da55230674c8b43b3628e904d2de76c0fc235a0a9eda"
     }
   ],
   "dimensions": {

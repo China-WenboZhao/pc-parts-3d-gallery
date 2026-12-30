@@ -19,8 +19,7 @@
       "title": "AXP90-X53 FULL specifications",
       "file": "resources/spec.html",
       "locator": "Exact SKU, supported sockets, mechanical envelope, fan models, plugs and power or lighting data.",
-      "url": "https://www.thermalright.com/product/axp90-x53-full/",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/product/axp90-x53-full/"
     },
     {
       "id": "manual",
@@ -28,8 +27,7 @@
       "title": "AXP90-X53 FULL installation manual",
       "file": "resources/manual.pdf",
       "locator": "Exact installation/assembly diagrams and parts list, alternate motherboard hardware layouts, thermal contact and fan connections.",
-      "url": "https://download.thermalright.com/manuals/AXP90-X53FULL.pdf",
-      "license": "restricted"
+      "url": "https://download.thermalright.com/manuals/AXP90-X53FULL.pdf"
     },
     {
       "id": "drawing-original",
@@ -37,8 +35,7 @@
       "title": "AXP90-X53 FULL drawing original",
       "file": "resources/drawing-original.jpg",
       "locator": "Unmodified native manufacturer gallery resource.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2021/05/AXP90-X53線稿-Model-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2021/05/AXP90-X53線稿-Model-1.jpg"
     },
     {
       "id": "base-original",
@@ -46,8 +43,7 @@
       "title": "AXP90-X53 FULL base original",
       "file": "resources/base-original.jpg",
       "locator": "Unmodified native manufacturer gallery resource.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/3-2.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/3-2.jpg"
     },
     {
       "id": "front",
@@ -56,8 +52,7 @@
       "file": "resources/front.png",
       "locator": "Manufacturer front view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
       "url": "https://www.thermalright.com/wp-content/uploads/2023/11/4-2.jpg",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "drawing",
@@ -65,8 +60,7 @@
       "title": "AXP90-X53 FULL drawing",
       "file": "resources/drawing.png",
       "locator": "Manufacturer drawing view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2021/05/AXP90-X53線稿-Model-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2021/05/AXP90-X53線稿-Model-1.jpg"
     },
     {
       "id": "assembled",
@@ -74,8 +68,7 @@
       "title": "AXP90-X53 FULL assembled",
       "file": "resources/assembled.png",
       "locator": "Manufacturer assembled view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/axp90-x53-full.png",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2026/08/axp90-x53-full.png"
     },
     {
       "id": "base",
@@ -83,8 +76,7 @@
       "title": "AXP90-X53 FULL base",
       "file": "resources/base.png",
       "locator": "Manufacturer base view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/3-2.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/3-2.jpg"
     },
     {
       "id": "side",
@@ -93,8 +85,7 @@
       "file": "resources/side.png",
       "locator": "Manufacturer side view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
       "url": "https://www.thermalright.com/wp-content/uploads/2023/11/2-2.jpg",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "fins",
@@ -102,8 +93,7 @@
       "title": "AXP90-X53 FULL fins",
       "file": "resources/fins.png",
       "locator": "Manufacturer fins view decoded into PNG. Image bounds preserved and longer side capped at 1400 px.",
-      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/7-1.jpg",
-      "license": "restricted"
+      "url": "https://www.thermalright.com/wp-content/uploads/2023/11/7-1.jpg"
     }
   ],
   "dimensions": {

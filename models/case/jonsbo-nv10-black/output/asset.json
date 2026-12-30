@@ -19,8 +19,7 @@
       "title": "NV10 Black specifications",
       "file": "resources/spec.html",
       "locator": "Product-specific model, dimensions, materials, supported components and configuration limits.",
-      "url": "https://www.jonsbo.com/en/products/NV10Black.html",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/en/products/NV10Black.html"
     },
     {
       "id": "manual",
@@ -28,8 +27,7 @@
       "title": "NV10 Black installation guide",
       "file": "resources/manual.pdf",
       "locator": "Installation diagrams for enclosure stripping, board mounting, PSU orientation, cooling and drives. The gallery identifies the factory configuration of this exact variant.",
-      "url": "https://www.jonsbo.com/en/../Upfiles/down/NV10 Installation Manual.pdf",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/en/../Upfiles/down/NV10 Installation Manual.pdf"
     },
     {
       "id": "front",
@@ -38,8 +36,7 @@
       "file": "resources/front.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. front view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/20251993171.webp",
-      "view": "front",
-      "license": "restricted"
+      "view": "front"
     },
     {
       "id": "rear",
@@ -48,8 +45,7 @@
       "file": "resources/rear.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. rear view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/20251981504.webp",
-      "view": "rear_io",
-      "license": "restricted"
+      "view": "rear_io"
     },
     {
       "id": "side",
@@ -58,8 +54,7 @@
       "file": "resources/side.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. side view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/20251999036.webp",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "service",
@@ -68,8 +63,7 @@
       "file": "resources/service.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. service view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/20251911328.webp",
-      "view": "side",
-      "license": "restricted"
+      "view": "side"
     },
     {
       "id": "roof",
@@ -78,8 +72,7 @@
       "file": "resources/roof.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. roof view in the gallery.",
       "url": "https://www.jonsbo.com/UploadFiles/20251995610.webp",
-      "view": "top",
-      "license": "restricted"
+      "view": "top"
     },
     {
       "id": "angled",
@@ -87,8 +80,7 @@
       "title": "NV10 Black angled",
       "file": "resources/angled.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. angled view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/20251941178.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/20251941178.webp"
     },
     {
       "id": "exploded",
@@ -96,8 +88,7 @@
       "title": "NV10 Black exploded",
       "file": "resources/exploded.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. exploded view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/20251920187.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/20251920187.webp"
     },
     {
       "id": "tray",
@@ -105,8 +96,7 @@
       "title": "NV10 Black tray",
       "file": "resources/tray.png",
       "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. tray view in the gallery.",
-      "url": "https://www.jonsbo.com/UploadFiles/20251948374.webp",
-      "license": "restricted"
+      "url": "https://www.jonsbo.com/UploadFiles/20251948374.webp"
     },
     {
       "id": "lib:gct-usb4085",
@@ -115,8 +105,7 @@
       "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
       "url": "lib:gct-usb4085",
       "scope": "generic_candidate",
-      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
-      "license": "restricted"
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
     },
     {
       "id": "lib:usb-front-panel-cabcon-1-1",
@@ -125,8 +114,7 @@
       "locator": "the whole document",
       "url": "lib:usb-front-panel-cabcon-1-1",
       "scope": "generic_candidate",
-      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
-      "license": "restricted"
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e"
     },
     {
       "id": "lib:usb-type-c-spec-r2-0",
@@ -135,8 +123,7 @@
       "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
       "url": "lib:usb-type-c-spec-r2-0",
       "scope": "generic_candidate",
-      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
-      "license": "restricted"
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981"
     }
   ],
   "dimensions": {

@@ -19,8 +19,7 @@
       "title": "Intel 8th/9th Generation S-Platforms processor datasheet Vol. 1, Rev. 009",
       "file": "resources/intel-datasheet.pdf",
       "locator": "§1.5 p15 FCLGA desktop S package dimensions; §8.1 Table 8-1 p138 land count, min pitch, IHS and landside capacitors.",
-      "url": "https://cdrdv2-public.intel.com/337344/337344_8th-gen-core-family-datasheet-vol-1_Rev009.pdf",
-      "license": "restricted"
+      "url": "https://cdrdv2-public.intel.com/337344/337344_8th-gen-core-family-datasheet-vol-1_Rev009.pdf"
     },
     {
       "id": "sku-specs",
@@ -28,8 +27,7 @@
       "title": "i7-8700 specifications (Amazon-hosted exact-part technical sheet)",
       "file": "resources/sku-specs.pdf",
       "locator": "Pages 1–2 specifications for the i7-8700 including LGA1151, 3.20/4.60 GHz, six cores, twelve threads and UHD Graphics 630.",
-      "url": "https://images-na.ssl-images-amazon.com/images/I/71wRkUes9CL.pdf",
-      "license": "restricted"
+      "url": "https://images-na.ssl-images-amazon.com/images/I/71wRkUes9CL.pdf"
     },
     {
       "id": "intel-oblique",
@@ -38,8 +36,7 @@
       "file": "resources/intel-oblique.jpg",
       "locator": "Intel corporate release gallery image corroborates the package artwork carried by the exact SKU listing.",
       "url": "https://d1io3yog0oux5.cloudfront.net/_a84879c1f29e30dc2eb3f84c153c7601/intel/news/203/1843/image.jpeg",
-      "view": "angled",
-      "license": "restricted"
+      "view": "angled"
     },
     {
       "id": "front",
@@ -47,8 +44,7 @@
       "title": "Registered front package photograph",
       "file": "resources/front.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. Production laser markings, silver lid flange, green substrate and gold index triangle.",
-      "url": "https://static.wixstatic.com/media/dcbb58_549426f6a95d43a19c4e29768f6e1285~mv2.png",
-      "license": "restricted"
+      "url": "https://static.wixstatic.com/media/dcbb58_549426f6a95d43a19c4e29768f6e1285~mv2.png"
     },
     {
       "id": "back",
@@ -56,8 +52,7 @@
       "title": "Registered back package photograph",
       "file": "resources/back.png",
       "locator": "Full photograph, losslessly stored as RGB PNG after uniform working-resolution reduction if larger than 1570 pixels. Straight-on exact SKU listing artwork of 1,151 flat pads and central decoupling capacitors.",
-      "url": "https://m.media-amazon.com/images/I/A1ns1biWrNL._AC_SL1500_.jpg",
-      "license": "restricted"
+      "url": "https://m.media-amazon.com/images/I/A1ns1biWrNL._AC_SL1500_.jpg"
     }
   ],
   "dimensions": {
