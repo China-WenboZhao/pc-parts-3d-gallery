@@ -17,7 +17,7 @@
   },
   "jobs/case/jonsbo-nv10-black": {
     "prefix": "models/case/jonsbo-nv10-black",
-    "model": "df7e605f5b52520845b15af893d2dd4f89994b2fc2cd7c433bbdd6c153081c1b",
+    "model": "c5ba753f2096a4a101ff3291ab70b51e5e2c28c9049cb26b20f80827f3cecd2a",
     "asset": "723fe817010b24df5527193f1678dddbb8f7fa511558fee4fba11cd344dc0e1d",
     "state": "Optimized preview",
     "major": 3,
@@ -89,7 +89,7 @@
   },
   "jobs/cpu/intel-core-ultra-5-250k-plus": {
     "prefix": "models/cpu/intel-core-ultra-5-250k-plus",
-    "model": "1cafe9795b20058557550ff96fdb402178ade82ba3cdcce55b76c8d9368b3025",
+    "model": "d3836d69ccc9a321557568d75669584bfea5ba9d5219c31c020f2a6258a6f652",
     "asset": "60fab1c5f9cb8e9a750aa18230bb8c14c591d06614b1de6144a608d65f01713b",
     "state": "Optimized preview",
     "major": 0,
@@ -105,7 +105,7 @@
   },
   "jobs/cpu/amd-ryzen-5-5600x": {
     "prefix": "models/cpu/amd-ryzen-5-5600x",
-    "model": "2216ee8bc7ac2d9c708eb353cac5177cc7ce85cadbc0adeef0d81c2877e75fe6",
+    "model": "b096fd62054c6184449d3b461cc5a4b1e5317bfe1b89077ca46450f6cdde18e1",
     "asset": "45c4a147b3aac121429bf4fd15ec2734bfdfdeddf03b016c5c7a50cea57b61d0",
     "state": "Optimized preview",
     "major": 1,
@@ -113,7 +113,7 @@
   },
   "jobs/cpu/intel-core-i9-14900k": {
     "prefix": "models/cpu/intel-core-i9-14900k",
-    "model": "1cf7d417a85fc448da969ff8bb1e33111700315070e3aafe4df05c8520ced675",
+    "model": "fa7b1f659582b57a1ceb32eae04149a3b740a01856c942398df11cd1a873d9dc",
     "asset": "7254c0e26c9275589693fbcc1a001d34ad9c0d42809195707b691ddd71906b44",
     "state": "Optimized preview",
     "major": 0,
@@ -137,8 +137,8 @@
   },
   "jobs/fan/thermalright-tl-c12r-s": {
     "prefix": "models/fan/thermalright-tl-c12r-s",
-    "model": "8a6dc46170cb7de2bdb8b2fa39cc60376991ec18a764fc0b48445ecbee580692",
-    "asset": "74ce398ed401f31fac9ad23ff37cf22d2783be92b1c8a415a7be9883aa423da0",
+    "model": "4858337653d96c38d677ab2b6d305e30c960504854cf1cbc54ba2841d395ba54",
+    "asset": "bb75cd83aa3f31db8a3cc488b7184673f52b77e036f8bafe0d6de2cd1e7e0b79",
     "state": "Optimized preview",
     "major": 0,
     "thumbnail": "previews/fan--thermalright-tl-c12r-s.png"
@@ -225,7 +225,7 @@
   },
   "jobs/memory/adata-xpg-spectrix-d60g-rgb-ax4u32008g16a-dt60": {
     "prefix": "models/memory/adata-xpg-spectrix-d60g-rgb-ax4u32008g16a-dt60",
-    "model": "ee011a9fef586632e0543a6f486e647f802534941e5be6b74e6d37bf7c53b5ad",
+    "model": "109a1593e76a5840c5d38b9781b86341dfafdb6ebf359d4cdc14ff8422dbd750",
     "asset": "c55b1befc09d4aa75fcba62dda4386a4c8b8ae2e92758b4f97bb28d1d024e7a1",
     "state": "Optimized preview",
     "major": 1,
@@ -273,7 +273,7 @@
   },
   "jobs/motherboard/asus-rog-strix-b850-a-gaming-wifi7-neo": {
     "prefix": "models/motherboard/asus-rog-strix-b850-a-gaming-wifi7-neo",
-    "model": "78dafe0bd83276ad808d0a55013f675af32b3c54173e0002c59d17337fe7c434",
+    "model": "bc124859467df62cc7b49b5485eb41bffc12feb6998068ae220ecbfe206c83ec",
     "asset": "625b124d1e86c7f3b90baac843978df8a968b1631ad6f645c3c6a5e2a68af985",
     "state": "Optimized preview",
     "major": 6,
@@ -329,7 +329,7 @@
   },
   "jobs/storage/samsung-870-evo-1tb-mz-77e1t0b-eu": {
     "prefix": "models/storage/samsung-870-evo-1tb-mz-77e1t0b-eu",
-    "model": "2107efa85c6d25ae3d8d480a6d6dc0f4ccec7e6bf505caf36f57b8f2000b42fa",
+    "model": "ad6521a4c430d7ee3828809ffa3c43119bf9d96e006665092d257f7cf7af00fe",
     "asset": "be51f49b34c4175729f258e3dbeab752d7cbf794e4db77c3f3242d10d3d6027d",
     "state": "Optimized preview",
     "major": 1,

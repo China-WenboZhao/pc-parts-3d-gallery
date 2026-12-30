@@ -3784,7 +3784,7 @@
         "FAN2_LEADS"
       ],
       "glb": "output/accessories/additional-fan-2.glb",
-      "sha256": "1e5afce9277a84545592196e4dbfe8a19d937b869771879540a7e7d67981fc9b"
+      "sha256": "82a0c2f0dbbccbefeec433cbfbb691149c26723830d868af4a064e731be8d0a5"
     },
     {
       "id": "additional-fan-3",
@@ -3801,7 +3801,7 @@
         "FAN3_LEADS"
       ],
       "glb": "output/accessories/additional-fan-3.glb",
-      "sha256": "c0cc94ec4dbf4331c5ebcdfc727d65dd103c2dcad30eb09cee57def1facd55a5"
+      "sha256": "1267acee9b3988dd85cf1b28d774eb23e8eb1baaaa4f5fb949c9b7a8df2fd7f0"
     }
   ]
 }
