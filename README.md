@@ -4,7 +4,7 @@
 
 Select a preview to open that product in the interactive viewer. [Open the gallery](https://china-wenbozhao.github.io/pc-parts-3d-gallery/)
 
-The viewer loads models on demand. Choose **Download GLB** to save the part or an accessory for Blender. Public models use material colors. Photo-only labels and fine markings can appear plain.
+The viewer loads models on demand. Choose **Download GLB** to save the part or an accessory for Blender. Models include textures with documented redistribution permission. Other surfaces use material colors, so some printed markings can appear plain.
 
 ## Cases
 
