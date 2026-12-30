@@ -1,0 +1,8255 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "jonsbo-nv10-black",
+  "identity": {
+    "manufacturer": "JONSBO",
+    "model": "NV10 Black",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y case height",
+    "origin": "Lower rear left exterior corner; +X across the width to the right, +Z from rear to front."
+  },
+  "sources": [
+    {
+      "id": "spec",
+      "kind": "manufacturer_specification",
+      "title": "NV10 Black specifications",
+      "file": "resources/spec.html",
+      "locator": "Product-specific model, dimensions, materials, supported components and configuration limits.",
+      "url": "https://www.jonsbo.com/en/products/NV10Black.html",
+      "license": "restricted"
+    },
+    {
+      "id": "manual",
+      "kind": "manufacturer_manual",
+      "title": "NV10 Black installation guide",
+      "file": "resources/manual.pdf",
+      "locator": "Installation diagrams for enclosure stripping, board mounting, PSU orientation, cooling and drives. The gallery identifies the factory configuration of this exact variant.",
+      "url": "https://www.jonsbo.com/en/../Upfiles/down/NV10 Installation Manual.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "title": "NV10 Black front",
+      "file": "resources/front.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. front view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251993171.webp",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "rear",
+      "kind": "manufacturer_photo",
+      "title": "NV10 Black rear",
+      "file": "resources/rear.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. rear view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251981504.webp",
+      "view": "rear_io",
+      "license": "restricted"
+    },
+    {
+      "id": "side",
+      "kind": "manufacturer_photo",
+      "title": "NV10 Black side",
+      "file": "resources/side.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. side view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251999036.webp",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "service",
+      "kind": "manufacturer_photo",
+      "title": "NV10 Black service",
+      "file": "resources/service.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. service view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251911328.webp",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "roof",
+      "kind": "manufacturer_photo",
+      "title": "NV10 Black roof",
+      "file": "resources/roof.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. roof view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251995610.webp",
+      "view": "top",
+      "license": "restricted"
+    },
+    {
+      "id": "angled",
+      "kind": "manufacturer_detail",
+      "title": "NV10 Black angled",
+      "file": "resources/angled.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. angled view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251941178.webp",
+      "license": "restricted"
+    },
+    {
+      "id": "exploded",
+      "kind": "manufacturer_detail",
+      "title": "NV10 Black exploded",
+      "file": "resources/exploded.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. exploded view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251920187.webp",
+      "license": "restricted"
+    },
+    {
+      "id": "tray",
+      "kind": "manufacturer_detail",
+      "title": "NV10 Black tray",
+      "file": "resources/tray.png",
+      "locator": "PNG decoded from the manufacturer image, capped at 1500 pixels on each side. tray view in the gallery.",
+      "url": "https://www.jonsbo.com/UploadFiles/20251948374.webp",
+      "license": "restricted"
+    },
+    {
+      "id": "lib:gct-usb4085",
+      "kind": "manufacturer_drawing",
+      "title": "GCT USB4085, USB 2.0 Type-C receptacle, 16 pin, dip type, PCB top mount, product drawing",
+      "locator": "Drawing USB4085 revision B (2023-02-28), sheet 1 of 3: top view, section A-A, section B-B, front and side views; units mm, tolerances X. +/-0.50, X.X +/-0.30, X.XX +/-0.20, X.XXX +/-0.10",
+      "url": "lib:gct-usb4085",
+      "scope": "generic_candidate",
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
+      "license": "restricted"
+    },
+    {
+      "id": "lib:usb-front-panel-cabcon-1-1",
+      "kind": "standard",
+      "title": "USB-IF USB 3.1/USB Type-C Desktop Front Panel Cable and Connector Implementation Document, Revision 1.1, July 2017",
+      "locator": "the whole document",
+      "url": "lib:usb-front-panel-cabcon-1-1",
+      "scope": "generic_candidate",
+      "sha256": "7ae8e1bdc17e80e525012ce4cbe4711bbbb5e89a2c5098fb0e48d6e3e805881e",
+      "license": "restricted"
+    },
+    {
+      "id": "lib:usb-type-c-spec-r2-0",
+      "kind": "standard",
+      "title": "USB-IF Universal Serial Bus Type-C Cable and Connector Specification, Release 2.0, August 2019",
+      "locator": "Release 2.0, 373 pages; chapter 3, mechanical",
+      "url": "lib:usb-type-c-spec-r2-0",
+      "scope": "generic_candidate",
+      "sha256": "87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 205,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    },
+    "depth": {
+      "value": 205,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    },
+    "thickness": {
+      "value": 108,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    },
+    "envelopeX": {
+      "value": 205,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    },
+    "envelopeY": {
+      "value": 108,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    },
+    "envelopeZ": {
+      "value": 205,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "spec"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "FRAME",
+      "nodeName": "interface:FRAME",
+      "label": "jonsbo-nv10-black-frame",
+      "family": "jonsbo-nv10-black-frame",
+      "component": "frame",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "exploded",
+        "spec",
+        "tray",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "tray",
+            "manual",
+            "exploded",
+            "spec"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "tray",
+            "manual",
+            "exploded",
+            "spec"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "tray",
+            "manual",
+            "exploded",
+            "spec"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "exploded"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 198.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "spec"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 104,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 198.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "spec"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          54,
+          102.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "exploded"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "exploded"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LEFT_PANEL",
+      "nodeName": "interface:LEFT_PANEL",
+      "label": "jonsbo-nv10-black-left-panel",
+      "family": "jonsbo-nv10-black-left-panel",
+      "component": "left-panel",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "service",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "service",
+            "spec",
+            "service"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "service",
+            "spec",
+            "service"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "service",
+            "spec",
+            "service"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "service"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 3.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "service"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 108,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "service"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 188,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "service"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          1.65,
+          54,
+          102.5
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "service"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "service"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FRONT_PANEL",
+      "nodeName": "interface:FRONT_PANEL",
+      "label": "jonsbo-nv10-black-front-panel",
+      "family": "jonsbo-nv10-black-front-panel",
+      "component": "front-panel",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "front",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "spec",
+            "front"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "spec",
+            "front"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "spec",
+            "front"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "front"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 205,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 108,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 8.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "front"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          54,
+          200.75
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RIGHT_PANEL",
+      "nodeName": "interface:RIGHT_PANEL",
+      "label": "jonsbo-nv10-black-right-panel",
+      "family": "jonsbo-nv10-black-right-panel",
+      "component": "right-panel",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "side",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "side",
+            "spec",
+            "side"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "side",
+            "spec",
+            "side"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "side",
+            "spec",
+            "side"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "side"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 3.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "side"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 108,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "side"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 188,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "side"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          203.35,
+          54,
+          102.5
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "side"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "side"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "ROOF_PANEL",
+      "nodeName": "interface:ROOF_PANEL",
+      "label": "jonsbo-nv10-black-roof-panel",
+      "family": "jonsbo-nv10-black-roof-panel",
+      "component": "roof-panel",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "roof",
+        "spec",
+        "exploded",
+        "tray",
+        "rear",
+        "angled",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "exploded",
+            "tray",
+            "rear",
+            "angled",
+            "manual",
+            "roof",
+            "exploded"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "exploded",
+            "tray",
+            "rear",
+            "angled",
+            "manual",
+            "roof",
+            "exploded"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "exploded",
+            "tray",
+            "rear",
+            "angled",
+            "manual",
+            "roof",
+            "exploded"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "roof"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 201.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 178.582405,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "strapRise",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "pegDrop",
+            "value": 3.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          107,
+          90.8412
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FLOOR",
+      "nodeName": "interface:FLOOR",
+      "label": "jonsbo-nv10-black-floor",
+      "family": "jonsbo-nv10-black-floor",
+      "component": "floor",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "exploded",
+        "spec",
+        "side",
+        "service",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "side",
+            "service",
+            "manual",
+            "exploded"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "side",
+            "service",
+            "manual",
+            "exploded"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "exploded",
+            "spec",
+            "side",
+            "service",
+            "manual",
+            "exploded"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "exploded"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 201.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 201.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "footHeight",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          1,
+          102.5
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "exploded"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "exploded"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "REAR_SHEET",
+      "nodeName": "interface:REAR_SHEET",
+      "label": "jonsbo-nv10-black-rear-sheet",
+      "family": "jonsbo-nv10-black-rear-sheet",
+      "component": "rear-sheet",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 205,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 108,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 8.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          54,
+          4.25
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "IO_SHIELD",
+      "nodeName": "interface:IO_SHIELD",
+      "label": "jonsbo-nv10-black-io-shield",
+      "family": "jonsbo-nv10-black-io-shield",
+      "component": "io-shield",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 162.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 48.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          107.728,
+          76.421,
+          1
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PSU_SEAT",
+      "nodeName": "interface:PSU_SEAT",
+      "label": "jonsbo-nv10-black-psu-seat",
+      "family": "jonsbo-nv10-black-psu-seat",
+      "component": "psu-seat",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 85.231839,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 46.421053,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 3.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          152.245,
+          26.0526,
+          1.65
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "EXPANSION_SLOTS",
+      "nodeName": "interface:EXPANSION_SLOTS",
+      "label": "jonsbo-nv10-black-expansion-slots",
+      "family": "jonsbo-nv10-black-expansion-slots",
+      "component": "expansion-slots",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec",
+        "exploded",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 76.993818,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 43.64,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "guideExtent",
+            "value": 42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "guideRise",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          57.992,
+          26.6842,
+          3.3
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SLOT_COVER_1",
+      "nodeName": "interface:SLOT_COVER_1",
+      "label": "jonsbo-nv10-black-slot-cover-1",
+      "family": "jonsbo-nv10-black-slot-cover-1",
+      "component": "slot-cover-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec",
+        "exploded",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 75.837249,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 17.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "gauge",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          60.8186,
+          36.8442,
+          2.15
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SLOT_COVER_2",
+      "nodeName": "interface:SLOT_COVER_2",
+      "label": "jonsbo-nv10-black-slot-cover-1",
+      "family": "jonsbo-nv10-black-slot-cover-1",
+      "component": "slot-cover-1",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec",
+        "exploded",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "exploded",
+            "manual",
+            "rear",
+            "exploded"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 75.837249,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 17.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          },
+          {
+            "name": "gauge",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "exploded"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          60.8186,
+          16.5242,
+          2.15
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOTHERBOARD_TRAY",
+      "nodeName": "interface:MOTHERBOARD_TRAY",
+      "label": "jonsbo-nv10-black-motherboard-tray",
+      "family": "jonsbo-nv10-black-motherboard-tray",
+      "component": "motherboard-tray",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "tray",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "tray"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "tray"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "tray"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "tray"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 180,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "tray"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "tray"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 175,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "tray"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          99.51,
+          47.0796,
+          91.5082
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "TRAY_POST_F",
+      "nodeName": "interface:TRAY_POST_F",
+      "label": "jonsbo-nv10-black-tray-post-f",
+      "family": "jonsbo-nv10-black-tray-post-f",
+      "component": "tray-post-f",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "tray",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "tray"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          178.16,
+          51.0796,
+          39.5282
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "TRAY_POST_J",
+      "nodeName": "interface:TRAY_POST_J",
+      "label": "jonsbo-nv10-black-tray-post-f",
+      "family": "jonsbo-nv10-black-tray-post-f",
+      "component": "tray-post-f",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "tray",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "tray"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          178.16,
+          51.0796,
+          171.6082
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "TRAY_POST_C",
+      "nodeName": "interface:TRAY_POST_C",
+      "label": "jonsbo-nv10-black-tray-post-f",
+      "family": "jonsbo-nv10-black-tray-post-f",
+      "component": "tray-post-f",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "tray",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "tray"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          20.68,
+          51.0796,
+          16.6682
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "TRAY_POST_H",
+      "nodeName": "interface:TRAY_POST_H",
+      "label": "jonsbo-nv10-black-tray-post-f",
+      "family": "jonsbo-nv10-black-tray-post-f",
+      "component": "tray-post-f",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "tray",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "tray",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "tray"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          20.68,
+          51.0796,
+          171.6082
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "tray"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "USB_C_1",
+      "nodeName": "interface:USB_C_1",
+      "label": "usb-c-receptacle",
+      "family": "usb-c-receptacle",
+      "component": "front-usb-c",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "roof",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "spec",
+            "manual",
+            "roof"
+          ],
+          "locator": "The specified Type-C receptacle and roof opening establish the nominal 24 positions. The roof photo does not resolve the fitted spring population or wiring."
+        },
+        "positions": {
+          "value": 24,
+          "status": "nominal",
+          "sourceIds": [
+            "spec",
+            "manual",
+            "roof"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 12,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 13,
+              "rows": 1,
+              "columns": 12,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "spec",
+            "manual",
+            "roof"
+          ]
+        },
+        "modeledCount": 24,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "spec",
+            "manual",
+            "roof"
+          ],
+          "locator": "The specified Type-C receptacle and roof opening establish the nominal 24 positions. The roof photo does not resolve the fitted spring population or wiring."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "roof"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "shellWidth",
+            "value": 8.34,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.06,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "shellHeight",
+            "value": 2.56,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "shellLength",
+            "value": 6.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 6.69,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.055,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueLength",
+            "value": 4.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueRootLength",
+            "value": 1.62,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueRootThickness",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "contactSpan",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "contactPitch",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "contactOffset",
+            "value": 1.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "contactWidth",
+            "value": 0.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.04,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "signalContactLength",
+            "value": 3.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "powerContactExtension",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "shellOuterWidth",
+            "value": 8.94,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "lib:gct-usb4085"
+            ]
+          },
+          {
+            "name": "shellOuterHeight",
+            "value": 3.16,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "lib:gct-usb4085"
+            ]
+          },
+          {
+            "name": "bodyDepth",
+            "value": 9.17,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "lib:gct-usb4085"
+            ]
+          },
+          {
+            "name": "tongueThickness",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "contactProud",
+            "value": 0.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.03,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueStepStart",
+            "value": 1.37,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueTipChamferWidth",
+            "value": 0.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          },
+          {
+            "name": "tongueTipChamferLength",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "lib:usb-type-c-spec-r2-0"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          158.0846,
+          103.415,
+          191.4013
+        ],
+        "quaternion": [
+          -0.7071067811865476,
+          0,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "POWER_BUTTON",
+      "nodeName": "interface:POWER_BUTTON",
+      "label": "jonsbo-nv10-black-power-button",
+      "family": "jonsbo-nv10-black-power-button",
+      "component": "power-button",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "roof",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "roof"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 10.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 3.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 10.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          177.1227,
+          106.49,
+          191.4013
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "TYPE_E_LEAD",
+      "nodeName": "interface:TYPE_E_LEAD",
+      "label": "usb-c-internal",
+      "family": "usb-c-internal",
+      "component": "internal-type-e-lead",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ],
+          "locator": "Nominal motherboard mating head; internal terminal population and wire mapping are not independently visible."
+        },
+        "positions": {
+          "value": 20,
+          "status": "nominal",
+          "sourceIds": [
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 10,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ]
+        },
+        "modeledCount": 20,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ],
+          "locator": "Nominal motherboard mating head; internal terminal population and wire mapping are not independently visible."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 13,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 10,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "recess",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "contactLength",
+            "value": 2.26,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "contactWidth",
+            "value": 0.38,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "thickness",
+            "value": 0.12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "shellW",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "shellH",
+            "value": 3.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "bladeW",
+            "value": 9.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "bladeH",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "projection",
+            "value": 2.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          },
+          {
+            "name": "sleeve",
+            "value": 0.38,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "lib:usb-front-panel-cabcon-1-1"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          194.5,
+          80,
+          156
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PANEL_HEADER_LEAD",
+      "nodeName": "interface:PANEL_HEADER_LEAD",
+      "label": "front-panel-header",
+      "family": "front-panel-header",
+      "component": "internal-front-panel-lead",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ],
+          "locator": "Nominal motherboard mating head; internal terminal population and wire mapping are not independently visible."
+        },
+        "positions": {
+          "value": 10,
+          "status": "nominal",
+          "sourceIds": [
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 5,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            10
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ]
+        },
+        "modeledCount": 9,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual"
+          ],
+          "locator": "Nominal motherboard mating head; internal terminal population and wire mapping are not independently visible."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 13,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "colPitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "rowPitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "recess",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "contactLength",
+            "value": 2.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "contactWidth",
+            "value": 1.23,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "thickness",
+            "value": 0.12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 10,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          194.5,
+          64,
+          154
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RISER_MOTHERBOARD_EDGE",
+      "nodeName": "interface:RISER_MOTHERBOARD_EDGE",
+      "label": "pcie-cem",
+      "family": "pcie-cem",
+      "component": "riser-edge-plug",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ],
+          "locator": "Nominal full-length PCIe x16 mating contact locations. Fitted conductors, electrical lane routing and exact pin-one marks are unresolved."
+        },
+        "positions": {
+          "value": 164,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 12,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 83,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 94,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ]
+        },
+        "modeledCount": 164,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ],
+          "locator": "Nominal full-length PCIe x16 mating contact locations. Fitted conductors, electrical lane routing and exact pin-one marks are unresolved."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "pcie-key",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "spec",
+          "manual",
+          "spec"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 89.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "firstField",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "secondField",
+            "value": 71,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "gap",
+            "value": 3.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "padMetal",
+            "value": 0.12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 1.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "land",
+            "value": 0.69,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "boardGauge",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "padDepth",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.8,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          2,
+          92.7
+        ],
+        "quaternion": [
+          7.850462293418876e-17,
+          -0.7071067811865475,
+          7.850462293418876e-17,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RISER_GPU_SOCKET",
+      "nodeName": "interface:RISER_GPU_SOCKET",
+      "label": "pcie-cem",
+      "family": "pcie-cem",
+      "component": "riser-card-socket",
+      "matingRole": "edge_card_receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "spring_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ],
+          "locator": "Nominal full-length PCIe x16 mating contact locations. Fitted conductors, electrical lane routing and exact pin-one marks are unresolved."
+        },
+        "positions": {
+          "value": 164,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 12,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 83,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 94,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ]
+        },
+        "modeledCount": 164,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "spec"
+          ],
+          "locator": "Nominal full-length PCIe x16 mating contact locations. Fitted conductors, electrical lane routing and exact pin-one marks are unresolved."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "pcie-cem-key",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "spec"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "contactPitch",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "preKeySpan",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "postKeySpan",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "housingLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "keyCentreFromEnd",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "keyToNextContact",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "pegToTailShort",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "pegToTailLong",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "upperFaceOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tabFaceOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "housingHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "slotBottomHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "slotDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactGap",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "slotWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "keyWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "shortSlotLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "longSlotLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tabStepBelowTop",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tabFaceHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tabGap",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tailRowInner",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tailRowSpacing",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tabLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "housingBottomHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "footLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "pocketDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "pocketWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "leadIn",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactThickness",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "latchArmLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "latchArmWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "latchHeadLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "latchHeadWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "latchHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          86,
+          2,
+          92.7
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          7.850462293418877e-17,
+          0.7071067811865476,
+          -7.850462293418877e-17
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          2.2204460492503136e-16,
+          2.2204460492503128e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "RISER_RIBBON",
+      "nodeName": "interface:RISER_RIBBON",
+      "label": "jonsbo-nv10-black-riser-ribbon",
+      "family": "jonsbo-nv10-black-riser-ribbon",
+      "component": "riser-ribbon",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 80,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 10.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 114.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          46,
+          2,
+          92.7
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CONTROL_TRIM",
+      "nodeName": "interface:CONTROL_TRIM",
+      "label": "jonsbo-nv10-black-control-trim",
+      "family": "jonsbo-nv10-black-control-trim",
+      "component": "control-trim",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "roof",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "roof",
+            "spec",
+            "roof"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "roof"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 201.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 22.877595,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "roof"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          102.5,
+          107,
+          192.0112
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "roof"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PCIE_RETAINER",
+      "nodeName": "interface:PCIE_RETAINER",
+      "label": "jonsbo-nv10-black-retainer",
+      "family": "jonsbo-nv10-black-retainer",
+      "component": "retainer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "rear",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "rear",
+            "spec",
+            "rear"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "rear"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 20.595054,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 49.894737,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 10.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "rear"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          19.1692,
+          25.579,
+          -5.3
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "rear"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_1",
+      "nodeName": "interface:BOARD_RISER_SCREW_1",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          3.2,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_2",
+      "nodeName": "interface:BOARD_RISER_SCREW_2",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          3.2,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_3",
+      "nodeName": "interface:BOARD_RISER_SCREW_3",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          15,
+          3.2,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_4",
+      "nodeName": "interface:BOARD_RISER_SCREW_4",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          22.5,
+          3.2,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_5",
+      "nodeName": "interface:BOARD_RISER_SCREW_5",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          3.2,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOARD_RISER_SCREW_6",
+      "nodeName": "interface:BOARD_RISER_SCREW_6",
+      "label": "jonsbo-nv10-black-board-riser-screw",
+      "accessory": "Loose package item A",
+      "family": "jonsbo-nv10-black-board-riser-screw",
+      "component": "board-riser-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 6.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          3.2,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_1",
+      "nodeName": "interface:WASHER_1",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          0.375,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_2",
+      "nodeName": "interface:WASHER_2",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          8.7,
+          0.375,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_3",
+      "nodeName": "interface:WASHER_3",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          17.4,
+          0.375,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_4",
+      "nodeName": "interface:WASHER_4",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          26.1,
+          0.375,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_5",
+      "nodeName": "interface:WASHER_5",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          0.375,
+          8.7
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_6",
+      "nodeName": "interface:WASHER_6",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          8.7,
+          0.375,
+          8.7
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_7",
+      "nodeName": "interface:WASHER_7",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          17.4,
+          0.375,
+          8.7
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "WASHER_8",
+      "nodeName": "interface:WASHER_8",
+      "label": "jonsbo-nv10-black-washer",
+      "accessory": "Loose package item B",
+      "family": "jonsbo-nv10-black-washer",
+      "component": "washer",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          26.1,
+          0.375,
+          8.7
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FLEX_PSU_SCREW_1",
+      "nodeName": "interface:FLEX_PSU_SCREW_1",
+      "label": "jonsbo-nv10-black-flex-psu-screw",
+      "accessory": "Loose package item C",
+      "family": "jonsbo-nv10-black-flex-psu-screw",
+      "component": "flex-psu-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          3.7,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FLEX_PSU_SCREW_2",
+      "nodeName": "interface:FLEX_PSU_SCREW_2",
+      "label": "jonsbo-nv10-black-flex-psu-screw",
+      "accessory": "Loose package item C",
+      "family": "jonsbo-nv10-black-flex-psu-screw",
+      "component": "flex-psu-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          8.1,
+          3.7,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FLEX_PSU_SCREW_3",
+      "nodeName": "interface:FLEX_PSU_SCREW_3",
+      "label": "jonsbo-nv10-black-flex-psu-screw",
+      "accessory": "Loose package item C",
+      "family": "jonsbo-nv10-black-flex-psu-screw",
+      "component": "flex-psu-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          16.2,
+          3.7,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FLEX_PSU_SCREW_4",
+      "nodeName": "interface:FLEX_PSU_SCREW_4",
+      "label": "jonsbo-nv10-black-flex-psu-screw",
+      "accessory": "Loose package item C",
+      "family": "jonsbo-nv10-black-flex-psu-screw",
+      "component": "flex-psu-screw",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 7.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          24.3,
+          3.7,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "HEX_WRENCH_1",
+      "nodeName": "interface:HEX_WRENCH_1",
+      "label": "jonsbo-nv10-black-hex-wrench",
+      "accessory": "Loose package item E",
+      "family": "jonsbo-nv10-black-hex-wrench",
+      "component": "hex-wrench",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          1,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SPARE_FOOT_1",
+      "nodeName": "interface:SPARE_FOOT_1",
+      "label": "jonsbo-nv10-black-spare-foot",
+      "accessory": "Loose package item F",
+      "family": "jonsbo-nv10-black-spare-foot",
+      "component": "spare-foot",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          2.5,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SPARE_FOOT_2",
+      "nodeName": "interface:SPARE_FOOT_2",
+      "label": "jonsbo-nv10-black-spare-foot",
+      "accessory": "Loose package item F",
+      "family": "jonsbo-nv10-black-spare-foot",
+      "component": "spare-foot",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          20.2,
+          2.5,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SPARE_FOOT_3",
+      "nodeName": "interface:SPARE_FOOT_3",
+      "label": "jonsbo-nv10-black-spare-foot",
+      "accessory": "Loose package item F",
+      "family": "jonsbo-nv10-black-spare-foot",
+      "component": "spare-foot",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          40.4,
+          2.5,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SPARE_FOOT_4",
+      "nodeName": "interface:SPARE_FOOT_4",
+      "label": "jonsbo-nv10-black-spare-foot",
+      "accessory": "Loose package item F",
+      "family": "jonsbo-nv10-black-spare-foot",
+      "component": "spare-foot",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "spec"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "manual",
+            "spec",
+            "manual"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 18.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 2,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          60.6,
+          2.5,
+          0
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "caseAssembly": {
+    "locations": [
+      {
+        "interfaceId": "PSU_SEAT",
+        "options": [
+          {
+            "id": "supply-0",
+            "kind": "psu",
+            "format": "Flex ATX (1U)",
+            "count": 1,
+            "conditions": "One 1U Flex supply secured to the rear seat by the supplied C screws, maximum length 150 mm.",
+            "sources": [
+              "manual",
+              "spec"
+            ],
+            "locator": "Installation diagrams and exact product specification, psu section.",
+            "status": "documented"
+          }
+        ],
+        "installed": []
+      },
+      {
+        "interfaceId": "EXPANSION_SLOTS",
+        "options": [
+          {
+            "id": "brackets",
+            "kind": "gpu",
+            "format": "low-profile PCI bracket",
+            "count": 2,
+            "conditions": "Contiguous positions, shared by card bracket thickness.",
+            "sources": [
+              "manual",
+              "spec"
+            ],
+            "locator": "Installation diagrams and exact product specification, gpu section.",
+            "status": "documented"
+          }
+        ],
+        "installed": [
+          "SLOT_COVER_1",
+          "SLOT_COVER_2"
+        ]
+      },
+      {
+        "interfaceId": "MOTHERBOARD_TRAY",
+        "options": [
+          {
+            "id": "board-0",
+            "kind": "motherboard",
+            "format": "Mini-ITX",
+            "count": 1,
+            "conditions": "Install movable standoffs only at the sites used by this motherboard.",
+            "sources": [
+              "manual",
+              "spec"
+            ],
+            "locator": "Installation diagrams and exact product specification, motherboard section.",
+            "status": "documented"
+          }
+        ],
+        "installed": []
+      }
+    ],
+    "limits": [
+      {
+        "interfaceId": "MOTHERBOARD_TRAY",
+        "kind": "cpu-cooler",
+        "dimension": "height",
+        "valueMm": 38,
+        "conditions": "Installed CPU heat spreader toward closed panel or opposing PSU/module, standard mounting orientation.",
+        "sources": [
+          "spec",
+          "manual"
+        ],
+        "locator": "Published cpu-cooler clearance and illustrated installation configurations.",
+        "status": "documented"
+      },
+      {
+        "interfaceId": "EXPANSION_SLOTS",
+        "kind": "gpu",
+        "dimension": "length",
+        "valueMm": 190,
+        "conditions": "Maximum published installed card length, from rear bracket to the forward limitation. Depends on PSU, drives and cooling where they share that volume.",
+        "sources": [
+          "spec",
+          "manual"
+        ],
+        "locator": "Published gpu clearance and illustrated installation configurations.",
+        "status": "documented"
+      },
+      {
+        "interfaceId": "PSU_SEAT",
+        "kind": "psu",
+        "dimension": "length",
+        "valueMm": 150,
+        "conditions": "Installed power supply depth, rear face to cable exit, subject to bracket setting and cable bend. ",
+        "sources": [
+          "spec",
+          "manual"
+        ],
+        "locator": "Published psu clearance and illustrated installation configurations.",
+        "status": "documented"
+      },
+      {
+        "interfaceId": "EXPANSION_SLOTS",
+        "kind": "gpu",
+        "dimension": "side power lead clearance",
+        "valueMm": null,
+        "conditions": "Side power plug diameter, bend radius and connector location depend on the installed graphics card.",
+        "sources": [
+          "spec",
+          "manual"
+        ],
+        "locator": "Published gpu clearance and illustrated installation configurations.",
+        "status": "unknown"
+      }
+    ],
+    "removablePanels": [
+      "ROOF_PANEL",
+      "FLOOR"
+    ]
+  },
+  "accessories": [
+    {
+      "id": "pcie-extension",
+      "label": "D · PCIe 4.0 graphics extension cable",
+      "members": [
+        "RISER_RIBBON",
+        "RISER_MOTHERBOARD_EDGE",
+        "RISER_GPU_SOCKET"
+      ],
+      "glb": "output/accessories/pcie-extension.glb",
+      "sha256": "f9073b6a1734ec40987214c7baa56ae10ba9f184cfbd9c626db057f2edd2c0b2"
+    },
+    {
+      "id": "board-riser-screw-kit",
+      "label": "A · board riser screw × 6",
+      "members": [
+        "BOARD_RISER_SCREW_1",
+        "BOARD_RISER_SCREW_2",
+        "BOARD_RISER_SCREW_3",
+        "BOARD_RISER_SCREW_4",
+        "BOARD_RISER_SCREW_5",
+        "BOARD_RISER_SCREW_6"
+      ],
+      "glb": "output/accessories/board-riser-screw-kit.glb",
+      "sha256": "11aac01dd3dd8879cf2624ebf980c9b6804d770333c20ac67bb692b29a3d79a5"
+    },
+    {
+      "id": "washer-kit",
+      "label": "B · washer × 8",
+      "members": [
+        "WASHER_1",
+        "WASHER_2",
+        "WASHER_3",
+        "WASHER_4",
+        "WASHER_5",
+        "WASHER_6",
+        "WASHER_7",
+        "WASHER_8"
+      ],
+      "glb": "output/accessories/washer-kit.glb",
+      "sha256": "29a1dc678032f9ce544e7c5a449ca1eaab9eecdf1179b4dd1d3abd8a6578a9cb"
+    },
+    {
+      "id": "flex-psu-screw-kit",
+      "label": "C · flex psu screw × 4",
+      "members": [
+        "FLEX_PSU_SCREW_1",
+        "FLEX_PSU_SCREW_2",
+        "FLEX_PSU_SCREW_3",
+        "FLEX_PSU_SCREW_4"
+      ],
+      "glb": "output/accessories/flex-psu-screw-kit.glb",
+      "sha256": "ff3daa8fca6e99c9aa4a14e2f170a36e160199193f02917c1c1f5b0b59a75833"
+    },
+    {
+      "id": "hex-wrench-kit",
+      "label": "E · hex wrench × 1",
+      "members": [
+        "HEX_WRENCH_1"
+      ],
+      "glb": "output/accessories/hex-wrench-kit.glb",
+      "sha256": "062823981d051a4a855bed8c537d0206652e1b21954afab141e10fa482a87a68"
+    },
+    {
+      "id": "spare-foot-kit",
+      "label": "F · spare foot × 4",
+      "members": [
+        "SPARE_FOOT_1",
+        "SPARE_FOOT_2",
+        "SPARE_FOOT_3",
+        "SPARE_FOOT_4"
+      ],
+      "glb": "output/accessories/spare-foot-kit.glb",
+      "sha256": "f49b70f64151f294b20d6d990e26eeb75d4de40eaab95fbec58b81900d360b83"
+    }
+  ]
+}

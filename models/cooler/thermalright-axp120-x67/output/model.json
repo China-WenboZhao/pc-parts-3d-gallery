@@ -1,0 +1,32 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "cooler",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -1.9,
+      0,
+      0
+    ],
+    "max": [
+      147.6,
+      68.6,
+      123.5
+    ]
+  },
+  "cableNotes": {
+    "FAN_1_PWM_WIRE": "Captive to the TL-C12015 stationary frame. The hidden passage and free bend outside the pad are estimated.",
+    "FAN_1_PWM_LEAD": "Free end of the captive TL-C12015 lead. The rear accepts the four jacket ends opposite the CPU FAN insertion face."
+  },
+  "encoding": "gzip"
+}

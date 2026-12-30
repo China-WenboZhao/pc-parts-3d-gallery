@@ -1,0 +1,362 @@
+{
+  "jobs/case/corsair-frame-4500x-rs-r-argb-white": {
+    "prefix": "models/case/corsair-frame-4500x-rs-r-argb-white",
+    "model": "3bf90173e2af50dc455d861868093462d9b4e7953209a2ce08c73fb7afa524ff",
+    "asset": "29d64523ad4f82239d2c43330a1d44c34326e7834b66628839eec635589f7e6f",
+    "state": "Optimized preview",
+    "major": 8,
+    "thumbnail": "previews/case--corsair-frame-4500x-rs-r-argb-white.png"
+  },
+  "jobs/case/fractal-design-core-1100-black": {
+    "prefix": "models/case/fractal-design-core-1100-black",
+    "model": "b0e03fc042b9fdf71fd48747d434ea7ec78ebece3240f75bb2eaf03807ebfc30",
+    "asset": "d3ad047f87fe587fea0e05cec10c5c020767f306b7c4da68406a1e172f2df580",
+    "state": "Optimized preview",
+    "major": 5,
+    "thumbnail": "previews/case--fractal-design-core-1100-black.png"
+  },
+  "jobs/case/jonsbo-nv10-black": {
+    "prefix": "models/case/jonsbo-nv10-black",
+    "model": "c5ba753f2096a4a101ff3291ab70b51e5e2c28c9049cb26b20f80827f3cecd2a",
+    "asset": "723fe817010b24df5527193f1678dddbb8f7fa511558fee4fba11cd344dc0e1d",
+    "state": "Optimized preview",
+    "major": 3,
+    "thumbnail": "previews/case--jonsbo-nv10-black.png"
+  },
+  "jobs/case/jonsbo-tk-4-wood": {
+    "prefix": "models/case/jonsbo-tk-4-wood",
+    "model": "96a0348e28edfc458d0d78441d373edf3b25e63e86bcd6a23f7cc4a89296354f",
+    "asset": "79104a73cbd524066dc8e9d0cb66b7ffe13633dec511e691ecbce483d9b6fbb1",
+    "state": "Optimized preview",
+    "major": 6,
+    "thumbnail": "previews/case--jonsbo-tk-4-wood.png"
+  },
+  "jobs/case/jonsbo-c6-handle-black": {
+    "prefix": "models/case/jonsbo-c6-handle-black",
+    "model": "d4b8464bcfee5ea26d3887ad31607ac602aa13cc288b7778cb8c0e376e5ab04d",
+    "asset": "628241a2c13a747e5355187422898c430d5f8c6ea8f64cb99684f0478c90afaf",
+    "state": "Optimized preview",
+    "major": 3,
+    "thumbnail": "previews/case--jonsbo-c6-handle-black.png"
+  },
+  "jobs/cooler/sama-sm360-white": {
+    "prefix": "models/cooler/sama-sm360-white",
+    "model": "c9d34d4a380d3815ff241b2f7fa56c3adcbbe124bda247ec09c3e5180808eb83",
+    "asset": "361ea8161f80c9831987d4d529514bef222d9503f854c7a719900aff58855e58",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/cooler--sama-sm360-white.png"
+  },
+  "jobs/cooler/thermalright-peerless-assassin-120-se": {
+    "prefix": "models/cooler/thermalright-peerless-assassin-120-se",
+    "model": "301f78517901497913a39440b18c50928ad0019f38ecc5a2ede27521330df1f6",
+    "asset": "2e9bb779d67003dfa497b8b5fe34bf8541a236119f500f73575ca53d4a316f15",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/cooler--thermalright-peerless-assassin-120-se.png"
+  },
+  "jobs/cooler/thermalright-axp120-x67": {
+    "prefix": "models/cooler/thermalright-axp120-x67",
+    "model": "5c03e7323bd10be70b5ace7f5c01dfaa4d14e7439c01941eaa029b9349fc7387",
+    "asset": "ca77b3086b06a910b5d0f4bd48ba4ad4f2f01bcb102810bda788ff6624f6bc7b",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/cooler--thermalright-axp120-x67.png"
+  },
+  "jobs/cooler/thermalright-axp90-x53-full": {
+    "prefix": "models/cooler/thermalright-axp90-x53-full",
+    "model": "c2015ac3d334dfa889c386dc7ef7b0fc393cca83b1cba44fb8bbeb994f207037",
+    "asset": "1534cb2ca5eed2715104943b191e5eac8061f60eafed783c8f098167df7d5b0e",
+    "state": "Optimized preview",
+    "major": 4,
+    "thumbnail": "previews/cooler--thermalright-axp90-x53-full.png"
+  },
+  "jobs/cooler/thermalright-frozen-edge-240-black": {
+    "prefix": "models/cooler/thermalright-frozen-edge-240-black",
+    "model": "c1821a9c48586fad000bef7be082b1bc0723d47b7b0da71e4d1f009e2d952a1e",
+    "asset": "55f7254662f838cbc436b5a42d6731d80014f12b92565d34f6492c45f8d42619",
+    "state": "Optimized preview",
+    "major": 2,
+    "thumbnail": "previews/cooler--thermalright-frozen-edge-240-black.png"
+  },
+  "jobs/cpu/amd-ryzen-7-9800x3d": {
+    "prefix": "models/cpu/amd-ryzen-7-9800x3d",
+    "model": "844424f6b91f8d4d62b4dc7b117ba6f9d9223bad10b1edb5440760f26d2b5eff",
+    "asset": "e6f23536ea3c986c39bb14267725d4d90f7e5702487b6b935c7dd72e53959db0",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/cpu--amd-ryzen-7-9800x3d.png"
+  },
+  "jobs/cpu/intel-core-ultra-5-250k-plus": {
+    "prefix": "models/cpu/intel-core-ultra-5-250k-plus",
+    "model": "d3836d69ccc9a321557568d75669584bfea5ba9d5219c31c020f2a6258a6f652",
+    "asset": "60fab1c5f9cb8e9a750aa18230bb8c14c591d06614b1de6144a608d65f01713b",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/cpu--intel-core-ultra-5-250k-plus.png"
+  },
+  "jobs/cpu/intel-core-i7-8700": {
+    "prefix": "models/cpu/intel-core-i7-8700",
+    "model": "d2ab50895951b93967a0c8cd53f1f6a6e1abec5b83da77317315223b12450db4",
+    "asset": "65f6a65253969d2748e16f517ffc38c17df77e70670eeb814cc24e7fcf4ec30c",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/cpu--intel-core-i7-8700.png"
+  },
+  "jobs/cpu/amd-ryzen-5-5600x": {
+    "prefix": "models/cpu/amd-ryzen-5-5600x",
+    "model": "b096fd62054c6184449d3b461cc5a4b1e5317bfe1b89077ca46450f6cdde18e1",
+    "asset": "45c4a147b3aac121429bf4fd15ec2734bfdfdeddf03b016c5c7a50cea57b61d0",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/cpu--amd-ryzen-5-5600x.png"
+  },
+  "jobs/cpu/intel-core-i9-14900k": {
+    "prefix": "models/cpu/intel-core-i9-14900k",
+    "model": "fa7b1f659582b57a1ceb32eae04149a3b740a01856c942398df11cd1a873d9dc",
+    "asset": "7254c0e26c9275589693fbcc1a001d34ad9c0d42809195707b691ddd71906b44",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/cpu--intel-core-i9-14900k.png"
+  },
+  "jobs/fan/corsair-rs120-argb-black": {
+    "prefix": "models/fan/corsair-rs120-argb-black",
+    "model": "cca6a8ef885517abefb3c8d1acf1bd86ced9841b66fe8014154388f2b2183b25",
+    "asset": "c5621c601d2db457c8bfba78d3564615864fc573a8cb49e101cf7ace0c3701e5",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/fan--corsair-rs120-argb-black.png"
+  },
+  "jobs/fan/corsair-rs120-black": {
+    "prefix": "models/fan/corsair-rs120-black",
+    "model": "055232e4c0f4a30fc93fe4a8d6539a62ca4e4ddcc04376719700470b3b7a4444",
+    "asset": "9fefc012ff9c2baec34fda7f19dece41f7bd75d515254233d881c797b1935fcb",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/fan--corsair-rs120-black.png"
+  },
+  "jobs/fan/thermalright-tl-c12r-s": {
+    "prefix": "models/fan/thermalright-tl-c12r-s",
+    "model": "4858337653d96c38d677ab2b6d305e30c960504854cf1cbc54ba2841d395ba54",
+    "asset": "bb75cd83aa3f31db8a3cc488b7184673f52b77e036f8bafe0d6de2cd1e7e0b79",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/fan--thermalright-tl-c12r-s.png"
+  },
+  "jobs/fan/phanteks-t30-120": {
+    "prefix": "models/fan/phanteks-t30-120",
+    "model": "0a7cbcdcadea1f276708b245e25bb03ec77b4ea33309d4255abb07dc90e3b998",
+    "asset": "9bcd30a746f0222c80258f029df1f6b038be8dad9454351e221668cda86086db",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/fan--phanteks-t30-120.png"
+  },
+  "jobs/fan/arctic-p14-pwm-pst": {
+    "prefix": "models/fan/arctic-p14-pwm-pst",
+    "model": "364972e34c3e3311c257103b0c6e0a45dbc67c557e2b0483e2ffae49369419ad",
+    "asset": "20e808d60f7e18c9599016e49338260e95fe661d6d28dd67ee03f410f927bc04",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/fan--arctic-p14-pwm-pst.png"
+  },
+  "jobs/gpu/asus-rog-astral-rtx5090-o32g-white": {
+    "prefix": "models/gpu/asus-rog-astral-rtx5090-o32g-white",
+    "model": "b0889120cc98aee1a34b82435faed818def0626f252ea21c2145f931176ff9aa",
+    "asset": "a3696fa46e0be37b6379a4d27f2d09fc3095d8b81cc6976e62d7cd7cfa4fd424",
+    "state": "Optimized preview",
+    "major": 4,
+    "thumbnail": "previews/gpu--asus-rog-astral-rtx5090-o32g-white.png"
+  },
+  "jobs/gpu/sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6": {
+    "prefix": "models/gpu/sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6",
+    "model": "4d22728237ce0782c73b8c168ddab463559a1783a584d4ad1c8f15027a254204",
+    "asset": "a90e71446d936d6d74595d2fd055929fb77c95997c74cd69a1dd3a98d02a654c",
+    "state": "Optimized preview",
+    "major": 2,
+    "thumbnail": "previews/gpu--sapphire-nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6.png"
+  },
+  "jobs/gpu/sapphire-pulse-radeon-rx-6400-4g-gddr6": {
+    "prefix": "models/gpu/sapphire-pulse-radeon-rx-6400-4g-gddr6",
+    "model": "b145d70329a6871cd258e69e58783f1b0f33e46dae628cb37fa6bd46e91394e7",
+    "asset": "60180b2ac765a7fc94688bbeb121bfad4eb7528b70573820ba5de2dd274a3c43",
+    "state": "Optimized preview",
+    "major": 4,
+    "thumbnail": "previews/gpu--sapphire-pulse-radeon-rx-6400-4g-gddr6.png"
+  },
+  "jobs/gpu/sapphire-pulse-radeon-rx-5500-xt-8g-gddr6": {
+    "prefix": "models/gpu/sapphire-pulse-radeon-rx-5500-xt-8g-gddr6",
+    "model": "2601658ba36ad769d3e92e968ac9b1c9436ea84917438c6f1b00e7c985636076",
+    "asset": "42ac056cd794aff1531e9ff1698152257f1fe6c8502e63133d9babafbcf2bc51",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/gpu--sapphire-pulse-radeon-rx-5500-xt-8g-gddr6.png"
+  },
+  "jobs/gpu/sapphire-pure-radeon-rx-7800-xt-16g-gddr6": {
+    "prefix": "models/gpu/sapphire-pure-radeon-rx-7800-xt-16g-gddr6",
+    "model": "d016fc3edc6604945764bca2725f6fa996d94155b7be12e49c47f9e23bfcc339",
+    "asset": "7eebf01f3c6bd57ff974e615d9f1c23693f7f8d4b04b513248ed4fe20da602a3",
+    "state": "Optimized preview",
+    "major": 2,
+    "thumbnail": "previews/gpu--sapphire-pure-radeon-rx-7800-xt-16g-gddr6.png"
+  },
+  "jobs/memory/adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk": {
+    "prefix": "models/memory/adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk",
+    "model": "3eba1bb7424ef22dafaf068c86d1a494ab33a1e11d4a054dd140879d586277e6",
+    "asset": "3c0a07eda92262ae4308b57e17350190fcdf6e90198fb67b3c9a3a827567bcc5",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/memory--adata-xpg-lancer-rgb-black-ax5u6000c4016g-dclarbk.png"
+  },
+  "jobs/memory/kingston-fury-renegade-kf436c16rb12k2-32": {
+    "prefix": "models/memory/kingston-fury-renegade-kf436c16rb12k2-32",
+    "model": "22c173c998131ad6f19ffab4a46d05ab0586251a6fe2794d5aa0b56d3259db2c",
+    "asset": "153dc91c7b4c5abf5de652ac36635cb495a3ddebbd76f34f581796a63babdeca",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/memory--kingston-fury-renegade-kf436c16rb12k2-32.png"
+  },
+  "jobs/memory/kingston-hyperx-fury-blue-hx318c10f-8": {
+    "prefix": "models/memory/kingston-hyperx-fury-blue-hx318c10f-8",
+    "model": "913ed579cbe716e7830233c8e4688b0192ee121c138698bb7a8f1440f8271d42",
+    "asset": "19e1cf63961fb4705f6e2601a7320641b369edfd39bd1c608e421f4ea7a7a458",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/memory--kingston-hyperx-fury-blue-hx318c10f-8.png"
+  },
+  "jobs/memory/adata-xpg-spectrix-d60g-rgb-ax4u32008g16a-dt60": {
+    "prefix": "models/memory/adata-xpg-spectrix-d60g-rgb-ax4u32008g16a-dt60",
+    "model": "109a1593e76a5840c5d38b9781b86341dfafdb6ebf359d4cdc14ff8422dbd750",
+    "asset": "c55b1befc09d4aa75fcba62dda4386a4c8b8ae2e92758b4f97bb28d1d024e7a1",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/memory--adata-xpg-spectrix-d60g-rgb-ax4u32008g16a-dt60.png"
+  },
+  "jobs/memory/kingston-valueram-kvr400x64c3a-512": {
+    "prefix": "models/memory/kingston-valueram-kvr400x64c3a-512",
+    "model": "9ff5e4dc837d075fedc61df2ba12af2a83efd38a75e3ed1df44a42220ea2b114",
+    "asset": "b74331c274348711778a37086e5cbffee1d5177f1ce0dfd066e670de609e200a",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/memory--kingston-valueram-kvr400x64c3a-512.png"
+  },
+  "jobs/motherboard/asus-b650e-max-gaming-wifi-w": {
+    "prefix": "models/motherboard/asus-b650e-max-gaming-wifi-w",
+    "model": "01b05f031bde0b3133b07a7f1866934e70b8de4e24460c3d7556ec71b3c823b7",
+    "asset": "c07c5c597f612881abbee2052afc7061a50e0f669b3bfc6af18fcecfbd766e2c",
+    "state": "Optimized preview",
+    "major": 4,
+    "thumbnail": "previews/motherboard--asus-b650e-max-gaming-wifi-w.png"
+  },
+  "jobs/motherboard/asrock-b450m-pro4-r2-0": {
+    "prefix": "models/motherboard/asrock-b450m-pro4-r2-0",
+    "model": "495cd608b6611bb4c249503e936e85e0c6ca6deda01aee37f0ad0d52f66a64d7",
+    "asset": "6d1e5472bef3f3acec01454a7f241a915bec50cd431729ff3574994bfa62389a",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/motherboard--asrock-b450m-pro4-r2-0.png"
+  },
+  "jobs/motherboard/asus-m5a97": {
+    "prefix": "models/motherboard/asus-m5a97",
+    "model": "334d478c50d81e8866732201df44699c49b9ddabf84a899653617976ad9952bc",
+    "asset": "dfd71af58bc3c62e5a7df3ec181134b927c2bf1b104eb2216cf4ddd24f141a58",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/motherboard--asus-m5a97.png"
+  },
+  "jobs/motherboard/asrock-b660m-itx-ac": {
+    "prefix": "models/motherboard/asrock-b660m-itx-ac",
+    "model": "218f9f95571c1b8c7f01903e2013f2178cf745de68949637b99de170f4cb280b",
+    "asset": "32374d62234eeea58c567d766d04bccaaf0a82f32508cb365a56d3dae00c8de1",
+    "state": "Optimized preview",
+    "major": 12,
+    "thumbnail": "previews/motherboard--asrock-b660m-itx-ac.png"
+  },
+  "jobs/motherboard/asus-rog-strix-b850-a-gaming-wifi7-neo": {
+    "prefix": "models/motherboard/asus-rog-strix-b850-a-gaming-wifi7-neo",
+    "model": "bc124859467df62cc7b49b5485eb41bffc12feb6998068ae220ecbfe206c83ec",
+    "asset": "625b124d1e86c7f3b90baac843978df8a968b1631ad6f645c3c6a5e2a68af985",
+    "state": "Optimized preview",
+    "major": 6,
+    "thumbnail": "previews/motherboard--asus-rog-strix-b850-a-gaming-wifi7-neo.png"
+  },
+  "jobs/psu/corsair-rm850e-white-cp-9020293-na": {
+    "prefix": "models/psu/corsair-rm850e-white-cp-9020293-na",
+    "model": "4cb743107cbf91f603fcde7a85daad63aee876bb72b2f166ed872efec4f0b4f3",
+    "asset": "e9e7d87ebeda4456634b6c844ab9d8a6918cb3ea9a014b3039c76553d19e035b",
+    "state": "Optimized preview",
+    "major": 4,
+    "thumbnail": "previews/psu--corsair-rm850e-white-cp-9020293-na.png"
+  },
+  "jobs/psu/thermalright-tg-500s": {
+    "prefix": "models/psu/thermalright-tg-500s",
+    "model": "0789438fa066f6ea668f534dff92c603fdebcbb61dd304ec39a6499ec3eb2522",
+    "asset": "e466803d3ead4a16758091da9861feee2deb0261d97047322f7e65573173b6d7",
+    "state": "Optimized preview",
+    "major": 3,
+    "thumbnail": "previews/psu--thermalright-tg-500s.png"
+  },
+  "jobs/psu/thermalright-tg-1650": {
+    "prefix": "models/psu/thermalright-tg-1650",
+    "model": "485dbe23585baa61310dbfe83fcc02dd2b39e0fd316f28afd14b647b1ccebfd7",
+    "asset": "714ee0ad8e2adc96b340dcdb924a0328697d89f5fd55c8ada57de275e6f60422",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/psu--thermalright-tg-1650.png"
+  },
+  "jobs/psu/thermalright-tb-650": {
+    "prefix": "models/psu/thermalright-tb-650",
+    "model": "f8b5d9da19d3d0f06769f81d3c6c41990ca1a17f6ab9cc8e9e0e9b9d02e1ce34",
+    "asset": "f44debd50af73e3747d8e7212dd6246490ac42b9568bca069c5123ca51a9e26e",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/psu--thermalright-tb-650.png"
+  },
+  "jobs/psu/thermalright-sg-850": {
+    "prefix": "models/psu/thermalright-sg-850",
+    "model": "e6819285d8e614b51a1e6e77bdd97b5255e0f0da6069ac1704efc6e970464a47",
+    "asset": "033ccedcfac288ebcc9e8e05a9b75247b262263e8e5ec18d5d8f36c2323a0076",
+    "state": "Optimized preview",
+    "major": 3,
+    "thumbnail": "previews/psu--thermalright-sg-850.png"
+  },
+  "jobs/storage/samsung-9100-pro-1tb-mz-vap1t0bw": {
+    "prefix": "models/storage/samsung-9100-pro-1tb-mz-vap1t0bw",
+    "model": "3db57efd5068a4cc7e7aceb3dd455bcb285ea9422e1af3e935baa4aa917d6352",
+    "asset": "ea08009765ee13cc5ad3e3960fde9e1d5a1947e4f6c0d6ab9a5ca0e3310a5649",
+    "state": "Optimized preview",
+    "major": 0,
+    "thumbnail": "previews/storage--samsung-9100-pro-1tb-mz-vap1t0bw.png"
+  },
+  "jobs/storage/samsung-870-evo-1tb-mz-77e1t0b-eu": {
+    "prefix": "models/storage/samsung-870-evo-1tb-mz-77e1t0b-eu",
+    "model": "ad6521a4c430d7ee3828809ffa3c43119bf9d96e006665092d257f7cf7af00fe",
+    "asset": "be51f49b34c4175729f258e3dbeab752d7cbf794e4db77c3f3242d10d3d6027d",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/storage--samsung-870-evo-1tb-mz-77e1t0b-eu.png"
+  },
+  "jobs/storage/toshiba-n300-nas-22tb-hdwg62cuzsva": {
+    "prefix": "models/storage/toshiba-n300-nas-22tb-hdwg62cuzsva",
+    "model": "dd1b31c91db408ae765b26db7232aa6d23fc6270ae755de703fa67bec25cf03a",
+    "asset": "11045465e4c4775a202f99ef334063f626de35da8faab1e5f6c2adb5c3858c2a",
+    "state": "Optimized preview",
+    "major": 1,
+    "thumbnail": "previews/storage--toshiba-n300-nas-22tb-hdwg62cuzsva.png"
+  },
+  "jobs/storage/sabrent-rocket-2230-1tb-sb-2130-1tb": {
+    "prefix": "models/storage/sabrent-rocket-2230-1tb-sb-2130-1tb",
+    "model": "d5cc4456640931d8cbd2d402ba7954baf54f8590634bdb8902f9ab7dd638a9c8",
+    "asset": "d9ad1e99a8da349bfe2f375dd8e1c58c7c08c18ca5d56b1c21bc5f1ad5168728",
+    "state": "Preview of reviewed model",
+    "major": 1,
+    "thumbnail": "previews/storage--sabrent-rocket-2230-1tb-sb-2130-1tb.png"
+  },
+  "jobs/storage/western-digital-wd-black-sn850x-1tb-wds100t2x0e-00bca0": {
+    "prefix": "models/storage/western-digital-wd-black-sn850x-1tb-wds100t2x0e-00bca0",
+    "model": "69531b611177989d773bc4ed1cafb5a048bd32eb053ee429ddc08d9833c7ce7d",
+    "asset": "e174f069f957d8a13a4afe1cde2db7f88d49eb043a3c1bd4a64e48ee0660661b",
+    "state": "Preview of reviewed model",
+    "major": 1,
+    "thumbnail": "previews/storage--western-digital-wd-black-sn850x-1tb-wds100t2x0e-00bca0.png"
+  }
+}

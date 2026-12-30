@@ -1,0 +1,32 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "body",
+      "features",
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "memory",
+    "version": "0.1.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      -4.779999999999999,
+      -10.729999999999997
+    ],
+    "max": [
+      133.35,
+      3.51,
+      31.25
+    ]
+  },
+  "encoding": "gzip"
+}

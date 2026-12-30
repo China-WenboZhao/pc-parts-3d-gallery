@@ -1,0 +1,5085 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "phanteks-t30-120",
+  "identity": {
+    "manufacturer": "Phanteks",
+    "model": "T30-120",
+    "revision": "PH-F120T30_BG"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_product_page",
+      "file": "resources/product.html",
+      "locator": "Exact product listing with dimensions, power and connectivity.",
+      "url": "https://phanteks.com/product/t30-120/",
+      "license": "restricted"
+    },
+    {
+      "id": "manual",
+      "kind": "manufacturer_manual",
+      "file": "resources/manual.pdf",
+      "locator": "Product specification sheet or installation guide.",
+      "url": "https://phanteks.com/manuals/T30_Manual_v1.0.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer front view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-1.webp",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "back",
+      "kind": "manufacturer_photo",
+      "file": "resources/back.png",
+      "locator": "Manufacturer back view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-3.webp",
+      "view": "back",
+      "license": "restricted"
+    },
+    {
+      "id": "side",
+      "kind": "manufacturer_photo",
+      "file": "resources/side.png",
+      "locator": "Manufacturer side view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-5.webp",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "oblique",
+      "kind": "manufacturer_photo",
+      "file": "resources/oblique.png",
+      "locator": "Manufacturer oblique view, converted to PNG over white at a maximum 1400 px with the full field preserved.",
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/PH-F120T30_BG-2.webp",
+      "license": "restricted"
+    },
+    {
+      "id": "harness-detail",
+      "kind": "manufacturer_photo",
+      "file": "resources/harness-detail.png",
+      "locator": "Unscaled 360,630 to 1230,882 detail in the 2000 × 2000 harness-gallery. The joined shells, stepped backs, cable split and free end appear above the first two fan frames.",
+      "url": "https://phanteks.com/wp-content/uploads/2024/02/06_PH-F120T30_BG_120MM.webp",
+      "view": "detail",
+      "license": "restricted"
+    },
+    {
+      "id": "pwm-mate-drawing",
+      "kind": "manufacturer_drawing",
+      "file": "resources/pwm-mate-drawing.pdf",
+      "locator": "Molex SD-47053-001 rev C4 sheet 1, mates with 47054 series. The T30 manual documents a 4-pin PWM motherboard or cable interface. Pitch, post section and three-position offset guide are nominal mating geometry. Phanteks does not name its installed cable-end supplier.",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/470/47053/470531000_sd.pdf",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    },
+    "depth": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    },
+    "thickness": {
+      "value": 30,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    },
+    "envelopeX": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    },
+    "envelopeY": {
+      "value": 30,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    },
+    "envelopeZ": {
+      "value": 120,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "manual",
+        "product"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "MOUNT_NW",
+      "nodeName": "interface:MOUNT_NW",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "front",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.562,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 30,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "mouthRadius",
+            "value": 3.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "sinkDepth",
+            "value": 0.72,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          30,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_NE",
+      "nodeName": "interface:MOUNT_NE",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "front",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.562,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 30,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "mouthRadius",
+            "value": 3.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "sinkDepth",
+            "value": 0.72,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          112.5,
+          30,
+          7.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_SW",
+      "nodeName": "interface:MOUNT_SW",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "front",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.562,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 30,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "mouthRadius",
+            "value": 3.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "sinkDepth",
+            "value": 0.72,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.5,
+          30,
+          112.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "MOUNT_SE",
+      "nodeName": "interface:MOUNT_SE",
+      "label": "fan-screw-bore",
+      "family": "fan-screw-bore",
+      "component": "corner-bore",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "front",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "front",
+            "manual",
+            "front",
+            "manual",
+            "back"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "padRadius",
+            "value": 3.562,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "boreRadius",
+            "value": 2.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "span",
+            "value": 30,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "flange",
+            "value": 2.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.7,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "mouthRadius",
+            "value": 3.02,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "sinkDepth",
+            "value": 0.72,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          112.5,
+          30,
+          112.5
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PWM_IN",
+      "nodeName": "interface:PWM_IN",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-input",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "harness-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "Offset continuous guide on one long face spanning the first three nominal post positions",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "harness-detail",
+          "manual",
+          "oblique",
+          "pwm-mate-drawing",
+          "harness-detail"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "product"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 4.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseWidth",
+            "value": 10.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseDepth",
+            "value": 4.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseLength",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "guideCenterOffset",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideSpan",
+            "value": 5.58,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideFaceOffset",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          142,
+          2.65,
+          50.0007
+        ],
+        "quaternion": [
+          -2.638179120999286e-10,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          5.276358241998572e-10,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "PWM_OUT",
+      "nodeName": "interface:PWM_OUT",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-output",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "harness-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "Offset continuous guide on one long face spanning the first three nominal post positions",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "harness-detail",
+          "manual",
+          "oblique",
+          "pwm-mate-drawing",
+          "harness-detail"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "product"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 12.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "openingWidth",
+            "value": 10.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "openingDepth",
+            "value": 5.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wellDepth",
+            "value": 7.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "guideCenterOffset",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideSpan",
+            "value": 5.08,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideFaceOffset",
+            "value": 1.405,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          132.2,
+          2.65,
+          117.8
+        ],
+        "quaternion": [
+          -2.638179120999286e-10,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          5.276358241998572e-10,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SPEED_MODE",
+      "nodeName": "interface:SPEED_MODE",
+      "label": "fan-speed-mode-control",
+      "family": "fan-speed-mode-control",
+      "component": "rear-speed-selector",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "back",
+        "manual"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "back",
+            "manual",
+            "manual",
+            "back"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "back",
+            "manual",
+            "manual",
+            "back"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "back",
+            "manual",
+            "manual",
+            "back"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "back"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 9.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 1.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "leverWidth",
+            "value": 2.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "leverDepth",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "leverHeight",
+            "value": 0.46,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "socketWidth",
+            "value": 8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          },
+          {
+            "name": "socketDepth",
+            "value": 1.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "back"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          47.1723,
+          2.72,
+          80.2606
+        ],
+        "quaternion": [
+          0.17968229654107176,
+          -0.2735661680234909,
+          0.052099467144444744,
+          0.9434836880078264
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "back"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -0.49748773043275224,
+          -0.367559934786831,
+          0.7857516480468685
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "back"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "EXTENSION_INPUT",
+      "nodeName": "interface:EXTENSION_INPUT",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-input",
+      "matingRole": "cable_plug",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "harness-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "Offset continuous guide on one long face spanning the first three nominal post positions",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "harness-detail",
+          "manual",
+          "oblique",
+          "pwm-mate-drawing",
+          "harness-detail"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "product"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 5.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 4.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.45,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseWidth",
+            "value": 10.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseDepth",
+            "value": 4.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "noseLength",
+            "value": 6.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "guideCenterOffset",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideSpan",
+            "value": 5.58,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideFaceOffset",
+            "value": 1.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -10.8,
+          2.65,
+          -19
+        ],
+        "quaternion": [
+          7.850462293418876e-17,
+          -0.7071067811865475,
+          7.850462293418876e-17,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "EXTENSION_OUTPUT",
+      "nodeName": "interface:EXTENSION_OUTPUT",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "pwm-output",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "manual",
+        "harness-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "manual",
+            "pwm-mate-drawing"
+          ],
+          "locator": "Phanteks guide p.2 and the nominal motherboard mate, SD-47053-001 sheet 1, support four positions on 2.54 mm pitch. The gallery hides the contacts. Fitted occupancy, pin 1 and wiring are unknown."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "Offset continuous guide on one long face spanning the first three nominal post positions",
+        "status": "verified",
+        "sourceIds": [
+          "manual",
+          "harness-detail",
+          "manual",
+          "oblique",
+          "pwm-mate-drawing",
+          "harness-detail"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "product"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 12.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 10.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "columns",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "well",
+            "value": 1.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "post",
+            "value": 0.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.08,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "depthOfContact",
+            "value": 5.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalOpening",
+            "value": 0.78,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "metalWidth",
+            "value": 1.24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.5,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "inset",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "openingWidth",
+            "value": 10.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "openingDepth",
+            "value": 5.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "wellDepth",
+            "value": 7.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "guideCenterOffset",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideSpan",
+            "value": 5.08,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          },
+          {
+            "name": "guideFaceOffset",
+            "value": 1.405,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "pwm-mate-drawing"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -10.8,
+          2.65,
+          19
+        ],
+        "quaternion": [
+          7.850462293418876e-17,
+          -0.7071067811865475,
+          7.850462293418876e-17,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          -2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "product"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_1",
+      "nodeName": "interface:CASE_SCREWS_1",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_2",
+      "nodeName": "interface:CASE_SCREWS_2",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          12,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_3",
+      "nodeName": "interface:CASE_SCREWS_3",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          24,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_SCREWS_4",
+      "nodeName": "interface:CASE_SCREWS_4",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "case-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2.375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 4.3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          36,
+          6.8,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "UNC_RADIATOR_SCREWS_1",
+      "nodeName": "interface:UNC_RADIATOR_SCREWS_1",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "unc-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 1.7526,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.79375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "UNC_RADIATOR_SCREWS_2",
+      "nodeName": "interface:UNC_RADIATOR_SCREWS_2",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "unc-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 1.7526,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.79375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          12,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "UNC_RADIATOR_SCREWS_3",
+      "nodeName": "interface:UNC_RADIATOR_SCREWS_3",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "unc-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 1.7526,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.79375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          24,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "UNC_RADIATOR_SCREWS_4",
+      "nodeName": "interface:UNC_RADIATOR_SCREWS_4",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "unc-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 1.7526,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.79375,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          36,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "M4_RADIATOR_SCREWS_1",
+      "nodeName": "interface:M4_RADIATOR_SCREWS_1",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "m4-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          0,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "M4_RADIATOR_SCREWS_2",
+      "nodeName": "interface:M4_RADIATOR_SCREWS_2",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "m4-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          12,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "M4_RADIATOR_SCREWS_3",
+      "nodeName": "interface:M4_RADIATOR_SCREWS_3",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "m4-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          24,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "M4_RADIATOR_SCREWS_4",
+      "nodeName": "interface:M4_RADIATOR_SCREWS_4",
+      "label": "fan-mounting-fastener",
+      "family": "fan-mounting-fastener",
+      "component": "m4-radiator-screws",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "manual",
+            "product"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "manual"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "shaftRadius",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "length",
+            "value": 36,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "headHeight",
+            "value": 2.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 0.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.035,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "taper",
+            "value": 0.79,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotWidth",
+            "value": 0.75,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotSpan",
+            "value": 3.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "slotDepth",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "segments",
+            "value": 24,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 1,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "threadedLength",
+            "value": 7.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.3,
+            "sourceIds": [
+              "manual"
+            ]
+          },
+          {
+            "name": "crestHalfFraction",
+            "value": 0.08333333333333333,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "manual"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          36,
+          36,
+          0
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "manual"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "accessories": [
+    {
+      "id": "pwm-extension",
+      "label": "500 mm PWM extension cable",
+      "members": [
+        "EXTENSION_WIRING",
+        "EXTENSION_INPUT",
+        "EXTENSION_OUTPUT"
+      ],
+      "glb": "output/accessories/pwm-extension.glb",
+      "sha256": "d023cd6ed158e55dea9e8dad7793239c985b4a451479ced5e434448a5e3c1dab"
+    },
+    {
+      "id": "case-screws",
+      "label": "4 × Short fan mounting screw",
+      "members": [
+        "CASE_SCREWS_1",
+        "CASE_SCREWS_2",
+        "CASE_SCREWS_3",
+        "CASE_SCREWS_4"
+      ],
+      "glb": "output/accessories/case-screws.glb",
+      "sha256": "5847ddf742cb7204d07f31e318312b4b0e52286b64bf0f6ba43ce067b13c3a9e"
+    },
+    {
+      "id": "unc-radiator-screws",
+      "label": "4 × UNC 6-32 radiator screw",
+      "members": [
+        "UNC_RADIATOR_SCREWS_1",
+        "UNC_RADIATOR_SCREWS_2",
+        "UNC_RADIATOR_SCREWS_3",
+        "UNC_RADIATOR_SCREWS_4"
+      ],
+      "glb": "output/accessories/unc-radiator-screws.glb",
+      "sha256": "7fed87c73dc32431ddd742871609acd7954a6d20571c77c7088ebb8ecebe1af1"
+    },
+    {
+      "id": "m4-radiator-screws",
+      "label": "4 × M4 radiator screw",
+      "members": [
+        "M4_RADIATOR_SCREWS_1",
+        "M4_RADIATOR_SCREWS_2",
+        "M4_RADIATOR_SCREWS_3",
+        "M4_RADIATOR_SCREWS_4"
+      ],
+      "glb": "output/accessories/m4-radiator-screws.glb",
+      "sha256": "af43da5e7222a07ca444a8727f5142b93466cfa6a2b499bc10a2b04b96d2c044"
+    }
+  ]
+}

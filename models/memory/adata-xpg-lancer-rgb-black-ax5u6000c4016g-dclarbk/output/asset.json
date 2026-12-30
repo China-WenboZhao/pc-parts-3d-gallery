@@ -1,0 +1,828 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "adata-adata-xpg-lancer-rgb-black-ddr5-6000-cl40-32gb-2-16gb-ax5u6000c4016g-dclarbk",
+  "identity": {
+    "manufacturer": "ADATA",
+    "model": "ADATA XPG LANCER RGB Black DDR5-6000 CL40 32GB (2 × 16GB), AX5U6000C4016G-DCLARBK",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_drawing",
+      "file": "resources/datasheet.pdf",
+      "locator": "Manufacturer technical sheet for AX5U6000C4016G-DCLARBK: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
+      "url": "https://objects.icecat.biz/objects/mmo_95767209_1642513352_4478_15092.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "catalog",
+      "kind": "product_catalogue",
+      "file": "resources/catalog.json",
+      "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN AX5U6000C4016G-DCLARBK. Refer to the published color and the single versus dual-module retail configuration.",
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=ADATA&ProductCode=AX5U6000C4016G-DCLARBK",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer product-gallery panel 1. g0.png, first crop (0, 0, 1020, 394), then tight bounds plus background (38, 37, 983, 357), retained at 945 × 320 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/e9cbe6afe3c3f30a33c6e1b80d5f9df7669fc14b.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "reverse",
+      "kind": "manufacturer_photo",
+      "file": "resources/reverse.png",
+      "locator": "Manufacturer product-gallery panel 2. g1.png, first crop (0, 0, 1012, 392), then tight bounds plus background (37, 38, 976, 355), retained at 939 × 317 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/59426aa8970a9d37fd96351c9f08b3a9305e11e6.jpg",
+      "view": "reverse",
+      "license": "restricted"
+    },
+    {
+      "id": "oblique",
+      "kind": "manufacturer_photo",
+      "file": "resources/oblique.png",
+      "locator": "Manufacturer gallery panel 3, oblique view for height, outer shape and color. Supplied configuration identified by AX5U6000C4016G-DCLARBK.",
+      "url": "https://images.icecat.biz/img/gallery/3932a8cf1a3e8f5aedac4954c33bfa5be4e5f941.jpg",
+      "view": "angled",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse"
+      ]
+    },
+    "depth": {
+      "value": 31.25,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeY": {
+      "value": 8,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeZ": {
+      "value": 40,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "DIMM-EDGE",
+      "nodeName": "interface:DIMM-EDGE",
+      "label": "ddr5-dimm",
+      "family": "ddr5-dimm",
+      "component": "card-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "catalog",
+        "datasheet",
+        "front"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "catalog",
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "catalog",
+            "reverse"
+          ]
+        },
+        "positions": {
+          "value": 288,
+          "status": "verified",
+          "sourceIds": [
+            "catalog",
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "catalog",
+            "reverse"
+          ]
+        },
+        "populated": {
+          "value": 288,
+          "status": "verified",
+          "sourceIds": [
+            "catalog",
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "catalog",
+            "reverse"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 24,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 37,
+              "rows": 1,
+              "columns": 39,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 76,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 108,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 121,
+              "rows": 1,
+              "columns": 24,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 145,
+              "rows": 1,
+              "columns": 23,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 168,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 181,
+              "rows": 1,
+              "columns": 39,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 220,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 252,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 265,
+              "rows": 1,
+              "columns": 24,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "catalog",
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "catalog",
+            "reverse"
+          ]
+        },
+        "modeledCount": 288,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "Exact part view does not establish a readable first electrical pin independently of the keyed bank geometry."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "ddr5-dimm-key",
+        "status": "verified",
+        "sourceIds": [
+          "catalog",
+          "datasheet",
+          "front",
+          "datasheet",
+          "front",
+          "catalog",
+          "reverse"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "front"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "firstPad",
+            "value": 3.2285,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 62.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 57.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyStep",
+            "value": 6.1613,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.5865,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padFilm",
+            "value": 0.018,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "laminateFilm",
+            "value": 0.008,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "tipSetback",
+            "value": 0.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardThickness",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardWidth",
+            "value": 133.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "edgeDepth",
+            "value": 2.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyFromBrandLeft",
+            "value": 68.0431,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cornerRadius",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "leftRampEnd",
+            "value": 33,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rightRampStart",
+            "value": 99.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rampLength",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "endSetback",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyMouthRun",
+            "value": 0.62,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyMiddleRun",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyMouthHalfAtBreak",
+            "value": 0.89,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyMiddleHalf",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyStemRun",
+            "value": 0.83,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyStemHalf",
+            "value": 0.73,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          66.675,
+          -0.635,
+          29.95
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "kit-module-quantity",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "DIMMs supplied per retail SKU",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "module-capacity-gb",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Capacity of each supplied DIMM, GB",
+      "value": 16,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-capacity-gb",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Total retail memory capacity, GB",
+      "value": 32,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "modeled-quantity",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "DIMMs represented by this GLB",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "memory-technology",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "DRAM module generation and desktop form factor",
+      "value": "DDR5 UDIMM",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "transfer-rate",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Advertised data rate, MT/s",
+      "value": 6000,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "cas-latency",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "CAS latency at advertised data rate, cycles",
+      "value": 40,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "contact-count",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Total contact fingers across both faces",
+      "value": 288,
+      "status": "documented",
+      "sourceIds": [
+        "catalog",
+        "datasheet",
+        "front"
+      ],
+      "locator": "Exact XPG product catalog entry for black-ax5u6000c4016g-dclarbk, pin specification 288 pins per independently inserted full-length DIMM (two modules in the retail kit).",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-placement",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Installable units per retail kit",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kit composition in the exact part-number table.",
+      "conditions": "Reuse this one-DIMM asset once per physical module. Use the motherboard population guide for slot selection."
+    },
+    {
+      "id": "envelope-length",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Module length mm",
+      "value": 133.35,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-height",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Module height mm",
+      "value": 40,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-thickness",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Overall fitted thickness mm",
+      "value": 8,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "pcb-retention-and-key",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Assembled PCB retention and key geometry",
+      "value": {
+        "leftNotchesZMm": [
+          [
+            15.08,
+            18.03
+          ],
+          [
+            21.16,
+            24.1
+          ]
+        ],
+        "rightNotchesZMm": [
+          [
+            15.22,
+            18.11
+          ],
+          [
+            21.29,
+            24.24
+          ]
+        ],
+        "keyCenterXMm": 68.0431,
+        "keyMouthMm": 1.95,
+        "roundedRoofZMm": 27.81
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "reverse",
+        "datasheet"
+      ],
+      "locator": "Latch edges at front x=12/930 and reverse x=924/13. The key appears near front (482,284–310) and reverse (460,282–307). Datasheet p. 1 gives the assembled exterior only.",
+      "conditions": "Both silhouette calibrations use four points without held-out residuals. The cut profiles, laminate gauge and mating tolerances are unverified from a mechanical drawing or physical slot. The existing pad datum and contact pitch are unchanged."
+    },
+    {
+      "id": "pcb-flank-packages",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Exposed fitted package bodies on the branded PCB face",
+      "value": {
+        "galleryLeft": 6,
+        "bannerRight": 4
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "oblique",
+        "datasheet",
+        "front"
+      ],
+      "locator": "Gallery panel 3, oblique x=123–162 y=308–399, and the datasheet page 1 banner at x=1511–1536 y=495–576. The front registration supports placement.",
+      "conditions": "Only discernible rectangular bodies are included. Exact functions, stock, heights, positions below the visible plane and counts under the heat spreader are unknown."
+    },
+    {
+      "id": "rgb-crown-section",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Fitted crown diffuser and spreader-to-board construction",
+      "value": "Continuous crown, side windows, dark left end and green right return, with estimated recessed contact layers connecting the plates to both PCB faces.",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse",
+        "oblique"
+      ],
+      "locator": "Datasheet p. 1 embedded 1920 × 648 banner x≈990–1580 y≈246–422, front and reverse RGB window outlines, and oblique gallery left edge x≈37–86 y≈90–195.",
+      "conditions": "The visible surfaces, cap shape and assembled stack are approximations. The diffuser section, mounts, internal IC placement, thermal contact layer geometry/material and optical drive are unknown. The exported emissive palette represents a static gallery appearance."
+    },
+    {
+      "id": "spreader-and-contact-finish",
+      "subject": "AX5U6000C4016G-DCLARBK",
+      "predicate": "Spreader, stripe and card-edge appearance",
+      "value": "Directional black spreader coating, distinct light stripe field, warm exposed laminate and gold-colored fingers.",
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "reverse",
+        "oblique",
+        "datasheet"
+      ],
+      "locator": "Oblique x≈190–610 y≈100–300 for the brushed response. Front (496,301) and reverse (445,301) for the laminate. Datasheet p. 1 specifies black heatsink color.",
+      "conditions": "Stripe depth, gloss, anisotropy, emission and plating chemistry are unmeasured. The proof renderer uses base color and core PBR. Anisotropy and emissive response are stored in the GLB and are visible in supporting viewers. PCB artwork still uses the registered source lighting. The estimated 0.19 mm raised stripes fall below the whole-view geometry depth-edge step. The grazing close-ups and exported mesh show their relief."
+    }
+  ]
+}

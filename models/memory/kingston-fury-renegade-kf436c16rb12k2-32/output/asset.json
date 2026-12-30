@@ -1,0 +1,781 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "kingston-kingston-fury-renegade-ddr4-3600-cl16-32gb-2-16gb-kf436c16rb12k2-32",
+  "identity": {
+    "manufacturer": "Kingston",
+    "model": "Kingston FURY Renegade DDR4-3600 CL16 32GB (2 × 16GB), KF436C16RB12K2/32",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_drawing",
+      "file": "resources/datasheet.pdf",
+      "locator": "Manufacturer technical sheet for KF436C16RB12K2/32: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
+      "url": "https://www.kingston.com/datasheets/KF436C16RB12K2_32.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "catalog",
+      "kind": "product_catalogue",
+      "file": "resources/catalog.json",
+      "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN KF436C16RB12K2/32. Refer to the published color and the single versus dual-module retail configuration.",
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KF436C16RB12K2%2F32",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer product-gallery panel 3. g2.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (100, 272, 1501, 727), retained at 1150 × 373 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/d7a8a824fd4e0847b72acf3cccce36675bea83e5.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "reverse",
+      "kind": "manufacturer_photo",
+      "file": "resources/reverse.png",
+      "locator": "Manufacturer product-gallery panel 4. g3.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (100, 273, 1501, 727), retained at 1150 × 373 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/f6e78c763d4bb68422bfa82ce135fa30fb2e9904.jpg",
+      "view": "reverse",
+      "license": "restricted"
+    },
+    {
+      "id": "oblique",
+      "kind": "manufacturer_photo",
+      "file": "resources/oblique.png",
+      "locator": "Manufacturer gallery panel 2, oblique view for height, outer shape and color. Supplied configuration identified by KF436C16RB12K2/32.",
+      "url": "https://images.icecat.biz/img/gallery/420151b6ee476b30c03ebce03ba74029c483c9a5.jpg",
+      "view": "angled",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "depth": {
+      "value": 31.25,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeY": {
+      "value": 8.29,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeZ": {
+      "value": 41.98,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "DIMM-EDGE",
+      "nodeName": "interface:DIMM-EDGE",
+      "label": "ddr4-dimm",
+      "family": "ddr4-dimm",
+      "component": "card-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "reverse",
+            "datasheet",
+            "front",
+            "reverse"
+          ]
+        },
+        "positions": {
+          "value": 288,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "reverse",
+            "datasheet",
+            "front",
+            "reverse"
+          ]
+        },
+        "populated": {
+          "value": 288,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "reverse",
+            "datasheet",
+            "front",
+            "reverse"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 24,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 25,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 38,
+              "rows": 1,
+              "columns": 40,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 78,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 110,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 123,
+              "rows": 1,
+              "columns": 22,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 145,
+              "rows": 1,
+              "columns": 22,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 167,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 180,
+              "rows": 1,
+              "columns": 32,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 212,
+              "rows": 1,
+              "columns": 40,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 252,
+              "rows": 1,
+              "columns": 13,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 265,
+              "rows": 1,
+              "columns": 24,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "reverse",
+            "datasheet",
+            "front",
+            "reverse"
+          ]
+        },
+        "modeledCount": 288,
+        "pin1": {
+          "localMm": [
+            63.325,
+            -0.652,
+            -0.36
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "datasheet"
+          ],
+          "locator": "Page 2, MODULE DIMENSIONS. Pin 1 label at the reverse-left end of the long bank, 3.35 mm in from that edge and at X=130.00 mm in the brand-face assembly frame."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "ddr4-dimm-key",
+        "status": "verified",
+        "sourceIds": [
+          "datasheet",
+          "front",
+          "reverse",
+          "datasheet",
+          "front",
+          "reverse"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "front"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "shortBankFromBrandLeft",
+            "value": 3.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "pinOneFromReverseLeft",
+            "value": 3.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 56.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 64.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.5865,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padFilm",
+            "value": 0.018,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "laminateFilm",
+            "value": 0.008,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "tipSetback",
+            "value": 0.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardThickness",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardWidth",
+            "value": 133.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "edgeDepth",
+            "value": 2.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyFromBrandLeft",
+            "value": 61.0943,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cornerRadius",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "leftRampEnd",
+            "value": 33,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rightRampStart",
+            "value": 99.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rampLength",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "endSetback",
+            "value": 0.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          66.675,
+          -0.635,
+          29.95
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "kit-module-quantity",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "DIMMs supplied per retail SKU",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "module-capacity-gb",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Capacity of each supplied DIMM, GB",
+      "value": 16,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-capacity-gb",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Total retail memory capacity, GB",
+      "value": 32,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "modeled-quantity",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "DIMMs represented by this GLB",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "memory-technology",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "DRAM module generation and desktop form factor",
+      "value": "DDR4 UDIMM",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "transfer-rate",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Advertised data rate, MT/s",
+      "value": 3600,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "cas-latency",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "CAS latency at advertised data rate, cycles",
+      "value": 16,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "contact-count",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Total contact fingers across both faces",
+      "value": 288,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "2 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-placement",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Installable units per retail kit",
+      "value": 2,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kit composition in the exact part-number table.",
+      "conditions": "Reuse this one-DIMM asset once per physical module. Use the motherboard population guide for slot selection."
+    },
+    {
+      "id": "envelope-length",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Module length mm",
+      "value": 133.35,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-height",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Module height mm",
+      "value": 41.98,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-thickness",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Overall fitted thickness mm",
+      "value": 8.29,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "contact-banks",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Physical contact count and span on either face",
+      "value": "67 fingers over 56.10 mm on the short bank and 77 over 64.60 mm on the long bank, at 0.85 mm pitch.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse"
+      ],
+      "locator": "Datasheet p. 2, MODULE DIMENSIONS and the two whole gallery photos, finger rows y=347–354 px.",
+      "conditions": "Dimensions are center to center. Both banks appear on both PCB faces."
+    },
+    {
+      "id": "contact-numbering",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Sourced physical Pin 1 and electrical numbering limits",
+      "value": "Pin 1 is at the reverse-left end of the long bank, 3.35 mm from the reverse-left edge or X=130.00 mm in the brand-face frame.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "reverse"
+      ],
+      "locator": "Datasheet p. 2, MODULE DIMENSIONS, Pin 1 label on the view with the key right of center. The same bank is on the left in reverse.png.",
+      "conditions": "The drawing identifies selected reverse-side numbers. Full pin functions and branded-face electrical numbering are unpublished in these sources. Front-face IDs identify geometric sites. The stock contact sheet overlays the Pin 1 projection on the front photo because the insertion-axis view has no registered edge photo. Use the reverse view or the contract's signed Pin 1 coordinates to identify the face."
+    },
+    {
+      "id": "pcb-package-layout",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "PCB package footprints behind the fitted spreaders",
+      "value": "Sixteen FBGAs in two banks of four per face, plus one approximately 3.3 × 2.35 mm unidentified reverse-side rectangle near X=61.8 mm, Z=21.8 mm.",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse"
+      ],
+      "locator": "Datasheet p. 1 DESCRIPTION documents the 16 FBGA bodies. Page 2, MODULE DIMENSIONS, shows both bare-card views and the isolated reverse-side rectangle.",
+      "conditions": "Package outlines are scaled from the drawing views. Installed photos conceal the packages. The drawing gives no package heights or identification for the small reverse-side body."
+    },
+    {
+      "id": "spreader-fasteners",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Installed heat-spreader fastener geometry",
+      "value": "Two fitted assemblies, with recessed Phillips heads on the reverse face and raised serrated ends on the branded face.",
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "reverse",
+        "oblique",
+        "datasheet"
+      ],
+      "locator": "Gallery face panels near x=60 px and x=1091 px, oblique panel 2, and the fitted elevation on datasheet p. 2.",
+      "conditions": "Exposed footprints are photo-traced. Seat, drive and end depths are estimates. A section or disassembled specimen would be needed for the hidden shafts and retention details."
+    },
+    {
+      "id": "spreader-formed-sections",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Folded crown and stamped surface relief",
+      "value": "Seven formed crests, a continuous center badge with the photographed FURY mark, four end ridges per face, reverse diagonal bands, and a branded-face inset V and raised FURY field.",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front",
+        "reverse",
+        "oblique"
+      ],
+      "locator": "Datasheet p. 2, MODULE WITH HEAT SPREADER, and gallery panel 2 for the crown. Straight-on gallery panels 3 and 4 for the individual stamp footprints.",
+      "conditions": "Local return sections, emboss heights and recess depths are approximate. The available oblique photo shows the branded side. The stock structural sheets suppress depths below 0.5 mm, including some fastener, V and logo relief, even where the GLB contains separate surfaces."
+    },
+    {
+      "id": "lateral-pcb-marks",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Electrical function of the two round gold-colored PCB marks",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "reverse",
+        "oblique"
+      ],
+      "locator": "Exposed side shoulders near front (18,197) and (1130,258) px and reverse (20,258) and (1132,196) px.",
+      "conditions": "The model carries the visible marks as surface details. The gallery and datasheet do not establish the marks' electrical role."
+    },
+    {
+      "id": "face-registration",
+      "subject": "KF436C16RB12K2/32",
+      "predicate": "Independent accuracy of the face calibrations",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "reverse",
+        "datasheet"
+      ],
+      "locator": "The saved calibrations for front and reverse use four points from the silhouette and the published overall dimensions.",
+      "conditions": "The four-point fits have no held-out residual. Photo-traced geometry is estimated."
+    }
+  ]
+}

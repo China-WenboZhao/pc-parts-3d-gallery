@@ -1,0 +1,685 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "kingston-kingston-hyperx-fury-blue-ddr3-1866-cl10-8gb-hx318c10f-8",
+  "identity": {
+    "manufacturer": "Kingston",
+    "model": "Kingston HyperX FURY Blue DDR3-1866 CL10 8GB, HX318C10F/8",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_drawing",
+      "file": "resources/datasheet.pdf",
+      "locator": "Manufacturer technical sheet for HX318C10F/8: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
+      "url": "https://www.kingston.com/datasheets/HX318C10F_8.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "catalog",
+      "kind": "product_catalogue",
+      "file": "resources/catalog.json",
+      "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN HX318C10F/8. Refer to the published color and the single versus dual-module retail configuration.",
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=HX318C10F%2F8",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer product-gallery panel 2. g1.png, first crop (0, 0, 1600, 1000), then tight bounds plus background (38, 300, 1563, 691), retained at 1150 × 295 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/447dac2445e1994d01b6d86d102367e47441dc07.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "oblique",
+      "kind": "manufacturer_photo",
+      "file": "resources/oblique.png",
+      "locator": "Manufacturer gallery panel 1, oblique view for height, outer shape and color. Supplied configuration identified by HX318C10F/8.",
+      "url": "https://images.icecat.biz/img/gallery/5cd8bab5fe17911b8a2e29e14679739327166e6c.jpg",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "crown",
+      "kind": "manufacturer_photo",
+      "file": "resources/crown.png",
+      "locator": "Manufacturer gallery 3, photograph of the narrow HyperX-marked top ridge.",
+      "url": "https://images.icecat.biz/img/gallery/d673d503bbc3b75c0b55be93e9c5713c7b3b1fa6.jpg",
+      "view": "side",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "depth": {
+      "value": 30,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeY": {
+      "value": 7.08,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeZ": {
+      "value": 32.8,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "DIMM-EDGE",
+      "nodeName": "interface:DIMM-EDGE",
+      "label": "ddr3-dimm",
+      "family": "ddr3-dimm",
+      "component": "card-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "oblique"
+          ]
+        },
+        "positions": {
+          "value": 240,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "oblique"
+          ]
+        },
+        "populated": {
+          "value": 240,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "oblique"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 72,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 73,
+              "rows": 1,
+              "columns": 48,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 121,
+              "rows": 1,
+              "columns": 72,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 193,
+              "rows": 1,
+              "columns": 48,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front",
+            "oblique"
+          ]
+        },
+        "modeledCount": 240,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "Exact part view does not establish a readable first electrical pin independently of the keyed bank geometry."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "ddr3-dimm-key",
+        "status": "verified",
+        "sourceIds": [
+          "datasheet",
+          "front",
+          "datasheet",
+          "front",
+          "oblique"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "front"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "firstPad",
+            "value": 5.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 71,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 47,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyStep",
+            "value": 5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.69,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "padFilm",
+            "value": 0.018,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "laminateFilm",
+            "value": 0.008,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "tipSetback",
+            "value": 0.22,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardThickness",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardWidth",
+            "value": 133.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "edgeDepth",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyFromBrandLeft",
+            "value": 78.65,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cornerRadius",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "leftRampEnd",
+            "value": 33,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rightRampStart",
+            "value": 99.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "rampLength",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          66.675,
+          -0.635,
+          28.6
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "front"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "kit-module-quantity",
+      "subject": "HX318C10F/8",
+      "predicate": "DIMMs supplied per retail SKU",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "module-capacity-gb",
+      "subject": "HX318C10F/8",
+      "predicate": "Capacity of each supplied DIMM, GB",
+      "value": 8,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-capacity-gb",
+      "subject": "HX318C10F/8",
+      "predicate": "Total retail memory capacity, GB",
+      "value": 8,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "modeled-quantity",
+      "subject": "HX318C10F/8",
+      "predicate": "DIMMs represented by this GLB",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "memory-technology",
+      "subject": "HX318C10F/8",
+      "predicate": "DRAM module generation and desktop form factor",
+      "value": "DDR3 UDIMM",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "transfer-rate",
+      "subject": "HX318C10F/8",
+      "predicate": "Advertised data rate, MT/s",
+      "value": 1866,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "cas-latency",
+      "subject": "HX318C10F/8",
+      "predicate": "CAS latency at advertised data rate, cycles",
+      "value": 10,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "contact-count",
+      "subject": "HX318C10F/8",
+      "predicate": "Total contact fingers across both faces",
+      "value": 240,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "envelope-length",
+      "subject": "HX318C10F/8",
+      "predicate": "Module length mm",
+      "value": 133.35,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-height",
+      "subject": "HX318C10F/8",
+      "predicate": "Module height mm",
+      "value": 32.8,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "envelope-thickness",
+      "subject": "HX318C10F/8",
+      "predicate": "Overall fitted thickness mm",
+      "value": 7.08,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Manufacturer module dimensions where listed, otherwise scaled from the photographed installed configuration.",
+      "conditions": "Per assembled module."
+    },
+    {
+      "id": "rear-appearance",
+      "subject": "HX318C10F/8",
+      "predicate": "Rear face printing and exact embossing",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "datasheet"
+      ],
+      "locator": "The sourced view shows the front. A separate plain reverse elevation showing the label and print is unavailable.",
+      "conditions": "Shading and reverse decoration are approximate."
+    },
+    {
+      "id": "key-axis",
+      "subject": "HX318C10F/8",
+      "predicate": "Polarizing notch center from the branded left edge, mm",
+      "value": 78.65,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Kingston p. 2, lower dimensioned outline. The 54.70 mm datum is from the short bank. Front gallery shows that bank to the right."
+    },
+    {
+      "id": "center-package-identity",
+      "subject": "HX318C10F/8",
+      "predicate": "Electrical function of the small leaded package",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Page 2, lower bare-module illustration with the short bank at left. One small package has four leads at each end. The body occupies approximately [629,910,643,937) on a 1224 × 1584 raster. Its height, electrical function and marking are unspecified."
+    },
+    {
+      "id": "stamp-section",
+      "subject": "HX318C10F/8",
+      "predicate": "Section through the upper apertures and lower pressings",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "oblique",
+        "datasheet"
+      ],
+      "locator": "Front rows 26–54 show seven dark slits. Rows 204–234 show two closed pressings and three lower openings. Page 2 upper elevation confirms all twelve footprints. The recess interior, metal gauge and stamp depth are obscured, so their depths are estimated."
+    },
+    {
+      "id": "crown-section",
+      "subject": "HX318C10F/8",
+      "predicate": "Internal crown joint dimensions and bend radii",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "crown",
+        "front",
+        "datasheet"
+      ],
+      "locator": "The p. 2 end view gives 7.08 mm overall. Crown rows 461–540 span both folds at x=1000, with a seam near row 487 above the print. Seam clearance, sheet thickness, bend radii and concealed interlocks lack dimensioned sections. Crown and front registration each use four outline points without an independent check. The recessed surfaces at the chevrons and the underlap beneath the printed tongue approximate the visible dark joints. At columns 205–324 and 1278–1403, the two visible edges step across rows 490–509. The recessed metal behind the lips is estimated because the edge-on photograph does not show how the tabs engage inside the joint."
+    },
+    {
+      "id": "land-centers-at-key",
+      "subject": "HX318C10F/8",
+      "predicate": "Estimated center-to-center distance across the socket key, mm",
+      "value": 5,
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "oblique",
+        "datasheet"
+      ],
+      "locator": "Front y=274, centers near x=652.5 and 695.5, separated by about five local pitches. The oblique photograph gives about 4.9 pitches. The drawn 54.70 mm key axis from the short-bank end anchors the banks. Front first and last centers near x=50.5 and 1099 agree at the ends. The reverse lands follow the two-faced layout on p. 2. Finished land tolerances and electrical pin 1 are unspecified."
+    },
+    {
+      "id": "fbga-footprints",
+      "subject": "HX318C10F/8",
+      "predicate": "Short-bank end clearance to the nearest package in the lower bare-board elevation, mm",
+      "value": 5.5,
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kingston p. 2, lower bare-board illustration at 1224 × 1584 px. The short-bank PCB edge at x=265 and first body edge at x≈296 give 31 × 133.35 / 751 ≈ 5.5 mm. Both bare elevations show eight individual bodies. Each face uses its own orientation and board extent. The outlines are illustrations and the fitted package heights are unspecified."
+    }
+  ]
+}

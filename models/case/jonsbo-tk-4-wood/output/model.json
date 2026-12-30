@@ -1,0 +1,39 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "case",
+    "version": "1.0.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      298.6,
+      495,
+      495
+    ]
+  },
+  "cableNotes": {
+    "USB3_HEADER_LEAD": "Captive front I/O cable with a free motherboard plug rendered in an estimated service-side pose. Manual p. 2 identifies the lead; its usable reach and routing are unverified.",
+    "TYPE_E_LEAD": "Captive front I/O cable with a free motherboard plug rendered in an estimated service-side pose. Manual p. 2 identifies the lead; its usable reach and routing are unverified.",
+    "HD_AUDIO_LEAD": "Captive front I/O cable with a free motherboard plug rendered in an estimated service-side pose. Manual p. 2 identifies the lead; its usable reach and routing are unverified.",
+    "POWER_SW_LEAD": "Captive front-controls branch with an individually selectable disconnected end. Display pose is estimated from the manual p. 2 lead diagrams. Reach, installed route and board pin assignment are unverified.",
+    "POWER_LED_PLUS": "Captive front-controls branch with an individually selectable disconnected end. Display pose is estimated from the manual p. 2 lead diagrams. Reach, installed route and board pin assignment are unverified.",
+    "POWER_LED_MINUS": "Captive front-controls branch with an individually selectable disconnected end. Display pose is estimated from the manual p. 2 lead diagrams. Reach, installed route and board pin assignment are unverified.",
+    "HDD_LED_LEAD": "Captive front-controls branch with an individually selectable disconnected end. Display pose is estimated from the manual p. 2 lead diagrams. Reach, installed route and board pin assignment are unverified."
+  },
+  "encoding": "gzip"
+}

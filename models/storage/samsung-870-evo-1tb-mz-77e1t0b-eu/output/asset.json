@@ -1,0 +1,2806 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "samsung-870-evo-1tb-mz-77e1t0b-eu",
+  "identity": {
+    "manufacturer": "Samsung",
+    "model": "870 EVO 1TB (MZ-77E1T0B/EU)",
+    "revision": "MZ-77E1T0B/EU"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "title": "870 EVO 1TB (MZ-77E1T0B/EU) product specifications",
+      "file": "resources/product.html",
+      "locator": "Selected model, gallery, host interface, capacity and dimensions.",
+      "url": "https://www.samsung.com/uk/memory-storage/sata-ssd/870-evo-1tb-sata-3-2-5-ssd-mz-77e1t0b-eu/",
+      "license": "restricted"
+    },
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_manual",
+      "title": "870 EVO 1TB (MZ-77E1T0B/EU) documentation",
+      "file": "resources/datasheet.pdf",
+      "locator": "Model lineup, technical specifications or physical installation. MZ-77E1T0B/EU is identified by the SKU product page.",
+      "url": "https://downloadcenter.samsung.com/content/UM/202604/20260416135201062/Samsung_SSD_870_EVO_Data_Sheet_Rev.2.0.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "label-face",
+      "kind": "manufacturer_photo",
+      "title": "870 EVO 1TB (MZ-77E1T0B/EU) gallery 1",
+      "file": "resources/label-face.png",
+      "locator": "Terminal and compliance-label face. Both signal and power tongues plus four mount openings face the camera.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-358772619?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "reverse-face",
+      "kind": "manufacturer_photo",
+      "title": "870 EVO 1TB (MZ-77E1T0B/EU) gallery 0",
+      "file": "resources/reverse-face.png",
+      "locator": "Opposite cover, registered face-down in this terminal-up drive coordinate system.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-551808939?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "perspective",
+      "kind": "manufacturer_photo",
+      "title": "870 EVO 1TB (MZ-77E1T0B/EU) gallery 2",
+      "file": "resources/perspective.png",
+      "locator": "Oblique view of enclosure, edge mounts and connector end.",
+      "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-77e1t0b-eu/gallery/uk-870-evo-sata-3-2-5-ssd-mz-77e1t0b-eu-358772620?wid=1600&hei=1200&fmt=png-alpha",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "drive-form-factor",
+      "kind": "standard",
+      "title": "SFF-8201",
+      "file": "resources/drive-form-factor.pdf",
+      "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
+      "url": "https://members.snia.org/document/dl/25851",
+      "license": "restricted"
+    },
+    {
+      "id": "connector-location",
+      "kind": "standard",
+      "title": "SFF-8223",
+      "file": "resources/connector-location.pdf",
+      "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
+      "url": "https://members.snia.org/document/dl/25855",
+      "license": "restricted"
+    },
+    {
+      "id": "device-land-layout",
+      "kind": "standard",
+      "title": "SFF-8482",
+      "file": "resources/device-land-layout.pdf",
+      "locator": "Generic published reference dimensions; see Figure 3-1 or device plug Figure 4-1, as applicable.",
+      "url": "https://members.snia.org/document/dl/25920",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 100,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "depth": {
+      "value": 69.85,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "label-face"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 100,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    },
+    "envelopeY": {
+      "value": 6.8,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    },
+    "envelopeZ": {
+      "value": 69.85,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "SATA-SIGNAL",
+      "nodeName": "interface:SATA-SIGNAL",
+      "label": "SATA signal",
+      "family": "sata-signal",
+      "component": "sata-device-signal",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "datasheet",
+        "label-face",
+        "device-land-layout"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "positions": {
+          "value": 7,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "populated": {
+          "value": 7,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 2,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 3,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 4,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 5,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 6,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 7,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "modeledCount": 7,
+        "pin1": {
+          "localMm": [
+            -3.81,
+            1.7,
+            -0.2450000000000001
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "device-land-layout"
+          ],
+          "locator": "Viewed from the exposed underside. S1 is the end of the short field opposite the gap, P1 starts the larger field next to that gap, per Fig.4-1."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "sata-l-tongue",
+        "status": "verified",
+        "sourceIds": [
+          "datasheet",
+          "label-face",
+          "device-land-layout",
+          "datasheet",
+          "label-face",
+          "connector-location",
+          "device-land-layout",
+          "reverse-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "device-land-layout"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.84,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "device-land-layout"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 10.41,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "reach",
+            "value": 5.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tip",
+            "value": 0.37,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "contactHeight",
+            "value": 3.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "connector-location"
+            ]
+          },
+          {
+            "name": "tongueThickness",
+            "value": 1.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "keyHeight",
+            "value": 1.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "keyWall",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "film",
+            "value": 0.045,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback1",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback2",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback3",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback4",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback5",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback6",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback7",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipBand",
+            "value": 0.34,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipCorner",
+            "value": 0.14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipBevel",
+            "value": 0.025,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "anchorClearance",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "reverse-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          2.735,
+          1.7,
+          27.64
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SATA-POWER",
+      "nodeName": "interface:SATA-POWER",
+      "label": "SATA power",
+      "family": "sata-power",
+      "component": "sata-device-power",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "datasheet",
+        "label-face",
+        "device-land-layout"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "positions": {
+          "value": 15,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "populated": {
+          "value": 15,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 2,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 3,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 4,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 5,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 6,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 7,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 8,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 9,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 10,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 11,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 12,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 13,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 14,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 15,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "label-face",
+            "device-land-layout",
+            "datasheet",
+            "label-face",
+            "connector-location",
+            "device-land-layout",
+            "reverse-face"
+          ]
+        },
+        "modeledCount": 15,
+        "pin1": {
+          "localMm": [
+            -8.89,
+            1.7,
+            -0.5249999999999999
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "label-face",
+            "device-land-layout"
+          ],
+          "locator": "Viewed from the exposed underside. S1 is the end of the short field opposite the gap, P1 starts the larger field next to that gap, per Fig.4-1."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "sata-power-l-tongue",
+        "status": "verified",
+        "sourceIds": [
+          "datasheet",
+          "label-face",
+          "device-land-layout",
+          "datasheet",
+          "label-face",
+          "connector-location",
+          "device-land-layout",
+          "reverse-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "device-land-layout"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.84,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "device-land-layout"
+            ]
+          },
+          {
+            "name": "tongueWidth",
+            "value": 20.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "reach",
+            "value": 5.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tip",
+            "value": 0.37,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "contactHeight",
+            "value": 3.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "connector-location"
+            ]
+          },
+          {
+            "name": "tongueThickness",
+            "value": 1.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "keyHeight",
+            "value": 1.15,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "keyWall",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "film",
+            "value": 0.045,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback1",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback2",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback3",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback4",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback5",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback6",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback7",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback8",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback9",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback10",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback11",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback12",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback13",
+            "value": 0.86,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback14",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "setback15",
+            "value": 1.42,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipBand",
+            "value": 0.34,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipCorner",
+            "value": 0.14,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "tipBevel",
+            "value": 0.025,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "anchorClearance",
+            "value": 0.18,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "reverse-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          2.735,
+          1.7,
+          46.69
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOTTOM-MOUNT-1",
+      "nodeName": "interface:BOTTOM-MOUNT-1",
+      "label": "M3 bottom mount 1",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-bottom-mount",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 1.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "lip",
+            "value": 1.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "leadIn",
+            "value": 0.26,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          14,
+          6.8,
+          4.07
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOTTOM-MOUNT-2",
+      "nodeName": "interface:BOTTOM-MOUNT-2",
+      "label": "M3 bottom mount 2",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-bottom-mount",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 1.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "lip",
+            "value": 1.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "leadIn",
+            "value": 0.26,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          14,
+          6.8,
+          65.79
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOTTOM-MOUNT-3",
+      "nodeName": "interface:BOTTOM-MOUNT-3",
+      "label": "M3 bottom mount 3",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-bottom-mount",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 1.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "lip",
+            "value": 1.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "leadIn",
+            "value": 0.26,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          90.6,
+          6.8,
+          4.07
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BOTTOM-MOUNT-4",
+      "nodeName": "interface:BOTTOM-MOUNT-4",
+      "label": "M3 bottom mount 4",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-bottom-mount",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "label-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "radius",
+            "value": 1.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "lip",
+            "value": 1.57,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          },
+          {
+            "name": "leadIn",
+            "value": 0.26,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "label-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          90.6,
+          6.8,
+          65.79
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "label-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SIDE-MOUNT-1",
+      "nodeName": "interface:SIDE-MOUNT-1",
+      "label": "M3 side mount 1",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-side-mount",
+      "matingRole": "mount",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "drive-form-factor"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "horizontal",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "radius",
+            "value": 1.47,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          14,
+          3.8,
+          0
+        ],
+        "quaternion": [
+          1,
+          0,
+          0,
+          -4.930380657631324e-32
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          9.860761315262648e-32,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SIDE-MOUNT-2",
+      "nodeName": "interface:SIDE-MOUNT-2",
+      "label": "M3 side mount 2",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-side-mount",
+      "matingRole": "mount",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "drive-form-factor"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "horizontal",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "radius",
+            "value": 1.47,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          14,
+          3.8,
+          69.85
+        ],
+        "quaternion": [
+          2.220446049250313e-16,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -4.440892098500626e-16,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SIDE-MOUNT-3",
+      "nodeName": "interface:SIDE-MOUNT-3",
+      "label": "M3 side mount 3",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-side-mount",
+      "matingRole": "mount",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "drive-form-factor"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "horizontal",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "radius",
+            "value": 1.47,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          90.6,
+          3.8,
+          0
+        ],
+        "quaternion": [
+          1,
+          0,
+          0,
+          -4.930380657631324e-32
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          9.860761315262648e-32,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SIDE-MOUNT-4",
+      "nodeName": "interface:SIDE-MOUNT-4",
+      "label": "M3 side mount 4",
+      "family": "drive-m3-mount",
+      "component": "drive-m3-side-mount",
+      "matingRole": "mount",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "estimated",
+          "sourceIds": [
+            "drive-form-factor",
+            "label-face",
+            "perspective",
+            "drive-form-factor",
+            "datasheet",
+            "label-face",
+            "perspective"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "drive-form-factor"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "horizontal",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "radius",
+            "value": 1.47,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "axisHeight",
+            "value": 3.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "penetration",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          },
+          {
+            "name": "faceHeight",
+            "value": 6.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "drive-form-factor"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          90.6,
+          3.8,
+          69.85
+        ],
+        "quaternion": [
+          2.220446049250313e-16,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -4.440892098500626e-16,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "drive-form-factor"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "model",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "model",
+      "value": "MZ-77E1T0B/EU",
+      "status": "verified",
+      "sourceIds": [
+        "datasheet",
+        "product",
+        "label-face"
+      ],
+      "locator": "Exact drive model. Specific capacity and family are printed on the exposed cover."
+    },
+    {
+      "id": "capacity",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "capacity",
+      "value": "1TB",
+      "status": "verified",
+      "sourceIds": [
+        "datasheet",
+        "product",
+        "label-face"
+      ],
+      "locator": "Product line-up and capacity on drive label."
+    },
+    {
+      "id": "form-factor",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "form-factor",
+      "value": "2.5-inch SATA SSD",
+      "status": "verified",
+      "sourceIds": [
+        "datasheet",
+        "product"
+      ],
+      "locator": "Form factor and interface."
+    },
+    {
+      "id": "drive-dimensions-mm",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "drive-dimensions-mm",
+      "value": [
+        100,
+        69.85,
+        6.8
+      ],
+      "status": "verified",
+      "sourceIds": [
+        "datasheet",
+        "product"
+      ],
+      "locator": "Product physical specification, length × width × height."
+    },
+    {
+      "id": "host-link",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "host-link",
+      "value": "SATA 6 Gbit/s",
+      "status": "verified",
+      "sourceIds": [
+        "datasheet",
+        "product"
+      ],
+      "locator": "Host/storage interface."
+    },
+    {
+      "id": "mounting-thread",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "mounting-thread",
+      "value": "M3",
+      "status": "nominal",
+      "sourceIds": [
+        "drive-form-factor",
+        "datasheet"
+      ],
+      "locator": "SFF Table 3-1 mounting-thread size; fasteners are supplied by the case."
+    },
+    {
+      "id": "connector-layout",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "connector-layout",
+      "value": "SATA 7 data plus 15 power",
+      "status": "verified",
+      "sourceIds": [
+        "label-face",
+        "device-land-layout",
+        "datasheet"
+      ],
+      "locator": "Documented SATA host; separate device tongues. Individual 7 and 15 gold fingers visible on the photographed drive."
+    },
+    {
+      "id": "drive-coordinate-datum",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "drive-coordinate-datum",
+      "value": {
+        "x0": "Connector end of the enclosure",
+        "y0": "Reverse/logo exterior cover",
+        "z0": "Long side closest to the SATA signal field",
+        "positiveY": "Toward the label face",
+        "labelFaceMountingYmm": 6.8
+      },
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "label-face",
+        "reverse-face"
+      ],
+      "locator": "Samsung data sheet p. 3 gives the enclosure thickness. The gallery shows the distinct terminal/label and uninterrupted logo faces. This describes the export frame. The generated coordinateFrame description is fixed to the generic board convention."
+    },
+    {
+      "id": "sata-tongue-tip-datum",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "sata-tongue-tip-datum",
+      "value": {
+        "interfaceIds": [
+          "SATA-SIGNAL",
+          "SATA-POWER"
+        ],
+        "tongueTipXmm": 0.37,
+        "offsetFromExportedFrameLocalMm": [
+          0,
+          0,
+          2.365
+        ]
+      },
+      "status": "estimated",
+      "sourceIds": [
+        "label-face",
+        "device-land-layout"
+      ],
+      "locator": "Label-face connector crop x=103–228, y=349–962 px and SFF-8482 Fig. 4-1, printed p. 10. Both exported interface origins are at the housing center, X=2.735 mm. Local +Z points toward the mate. The job connector supports a separate physical mating face, while the exporter fixes the frame position at the housing origin."
+    },
+    {
+      "id": "sata-guide-depth",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "sata-guide-depth",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "perspective",
+        "label-face",
+        "device-land-layout"
+      ],
+      "locator": "Perspective gallery x=1250–1295, y=350–415 and x=1245–1294, y=923–989 px shows both open outer guides. SFF-8482 printed pp. 8 and 10 explains guide function and shows a related device plug. Aperture depth, cross-section and exact mate clearance are estimated in the model because the guide backs and dimensional views are unavailable."
+    },
+    {
+      "id": "mounting-screw-penetration-mm",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "mounting-screw-penetration-mm",
+      "value": {
+        "side": 2,
+        "bottom": 2.5
+      },
+      "status": "nominal",
+      "sourceIds": [
+        "drive-form-factor",
+        "datasheet"
+      ],
+      "locator": "SFF-8201 Table 3-1 A38 and A41 with Note 5, pp. 8–9, for a drive up to 7 mm tall. Samsung data sheet p. 3 states 6.8 mm."
+    },
+    {
+      "id": "mount-hidden-geometry",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "mount-hidden-geometry",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "drive-form-factor",
+        "label-face",
+        "perspective"
+      ],
+      "locator": "SFF-8201 Fig. 3-1 gives nominal axes and accepted penetration. The exact long-side entrances and finishes are obscured by the Samsung gallery angles. The label face shows the four silver seats and tapered lips (e.g. x=273–329, y=1001–1083 px), with no depth measurement. Threads and blind depths are simplified. The generated side-mount contact reference is the broad label-face projection and cannot establish the side entrances."
+    },
+    {
+      "id": "factory-screw-hidden-geometry",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "factory-screw-hidden-geometry",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face"
+      ],
+      "locator": "Label-face x≈461–544, y≈968–1051 px shows the single recessed installed head and its driver recess. Depth, exact driver shape and metal finish are estimated from this one view."
+    },
+    {
+      "id": "sata-contact-plating",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "sata-contact-plating",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "device-land-layout"
+      ],
+      "locator": "Label-face x=110–171 px over the seven and fifteen lands shows a rounded brighter lead-in and warm land color. SFF-8482 Fig. 4-1 is the dimensional reference for primary lands. The gallery does not establish the exact drive plating stack or lead-in profile."
+    },
+    {
+      "id": "gallery-registration-precision",
+      "subject": "870 EVO 1TB (MZ-77E1T0B/EU)",
+      "predicate": "gallery-registration-precision",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "label-face",
+        "reverse-face",
+        "drive-form-factor"
+      ],
+      "locator": "The original label-face registration has a held-out residual of 4.2765 px at the mount near nominal x=14 mm, z=4.07 mm, above the 3.485 px check limit. The reverse-face fit has four points and no independent checkpoints."
+    }
+  ]
+}

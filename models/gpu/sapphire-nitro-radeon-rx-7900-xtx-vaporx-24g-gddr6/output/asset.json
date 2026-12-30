@@ -1,0 +1,4209 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "sapphire-nitro-amd-radeon-rx-7900-xtx-vaporx-24gb-gddr6",
+  "identity": {
+    "manufacturer": "SAPPHIRE",
+    "model": "NITRO+ AMD Radeon RX 7900 XTX VAPORX 24GB GDDR6",
+    "revision": "11322-01-40G"
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "product",
+      "kind": "manufacturer_specification",
+      "file": "resources/product.html",
+      "locator": "Exact card specification: output display ports, external power, total dimensions, slots, fans and clocks.",
+      "url": "https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6",
+      "license": "restricted"
+    },
+    {
+      "id": "pcie-reference",
+      "kind": "technical_reference",
+      "file": "resources/pcie-reference.bin",
+      "locator": "PCI Express physical card edge dimensions and link widths.",
+      "url": "https://en.wikipedia.org/wiki/PCI_Express",
+      "license": "restricted"
+    },
+    {
+      "id": "dp-reference",
+      "kind": "technical_reference",
+      "file": "resources/dp-reference.bin",
+      "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
+      "url": "https://en.wikipedia.org/wiki/DisplayPort",
+      "license": "restricted"
+    },
+    {
+      "id": "hdmi-reference",
+      "kind": "technical_reference",
+      "file": "resources/hdmi-reference.bin",
+      "locator": "Type and nominal contact count of the standard connector. The exact installed position comes from the product gallery.",
+      "url": "https://en.wikipedia.org/wiki/HDMI",
+      "license": "restricted"
+    },
+    {
+      "id": "pcie-six",
+      "kind": "technical_reference",
+      "file": "resources/pcie-six.jpg",
+      "locator": "6+2 PCIe mating cable plug. Connector-side GPU pins inferred where not directly visible.",
+      "url": "https://www.playtool.com/pages/psuconnectors/pcie6plus2.jpg",
+      "license": "restricted"
+    },
+    {
+      "id": "output-face",
+      "kind": "editorial_photo",
+      "file": "resources/output-face.png",
+      "locator": "TechPowerUp photograph of the output bracket on the exact review card.",
+      "url": "https://tpucdn.com/review/sapphire-radeon-rx-7900-xtx-nitro/images/outputs.jpg",
+      "view": "rear_io",
+      "license": "restricted"
+    },
+    {
+      "id": "light-detail",
+      "kind": "manufacturer_photo",
+      "file": "resources/light-detail.png",
+      "locator": "Exact manufacturer lighting feature image. The product description identifies the supported external synchronization modes where specified.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/productinteractivebanner/nitro-7900-series/rx7900_argb_491x457.ashx?v=06da0f9649604ab595583ea5caefa7db",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "fan-face",
+      "kind": "manufacturer_photo",
+      "file": "resources/fan-face.png",
+      "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C01.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "backplate",
+      "kind": "manufacturer_photo",
+      "file": "resources/backplate.png",
+      "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C05.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "bottom",
+      "license": "restricted"
+    },
+    {
+      "id": "upper-edge",
+      "kind": "manufacturer_photo",
+      "file": "resources/upper-edge.png",
+      "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C04.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "bracket-perspective",
+      "kind": "manufacturer_photo",
+      "file": "resources/bracket-perspective.png",
+      "locator": "Full maker gallery member 11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_C03.jpg converted without cropping. See perspective and bracket visibility before using it for measurements.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "support-bundle",
+      "kind": "manufacturer_photo",
+      "file": "resources/support-bundle.png",
+      "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_Photo_High_resolution/11322_01_RX7900XTX_NITRO_24GGDDR6_Full_Box_Card.jpg. Packing photograph includes the separately supplied full-length metal support; the retaining and contact hardware use the reference product perspective.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "c01-native",
+      "kind": "manufacturer_photo",
+      "file": "resources/c01-native.png",
+      "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C01.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "c02-native",
+      "kind": "manufacturer_photo",
+      "file": "resources/c02-native.png",
+      "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C02.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "angled",
+      "license": "restricted"
+    },
+    {
+      "id": "c04-native",
+      "kind": "manufacturer_photo",
+      "file": "resources/c04-native.png",
+      "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C04.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "side",
+      "license": "restricted"
+    },
+    {
+      "id": "c05-native",
+      "kind": "manufacturer_photo",
+      "file": "resources/c05-native.png",
+      "locator": "11322_01_RX7900XTX_NITRO_24GGDDR6_C05.jpg, complete 2800 × 1750 frame decoded to RGB PNG at the original sample grid.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "bottom",
+      "license": "restricted"
+    },
+    {
+      "id": "c02-artwork",
+      "kind": "manufacturer_photo",
+      "file": "resources/c02-artwork.png",
+      "locator": "Media pack C02.jpg native samples. Artwork rectangle (370, 255, 2415, 1550), no resizing. Whole-frame geometry and independent check points recorded on c02-native.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "detail",
+      "license": "restricted"
+    },
+    {
+      "id": "c04-artwork",
+      "kind": "manufacturer_photo",
+      "file": "resources/c04-artwork.png",
+      "locator": "Media pack C04.jpg native samples. Artwork rectangle (244, 706, 2498, 868), no resizing. Whole-frame geometry and independent check points recorded on c04-native.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "detail",
+      "license": "restricted"
+    },
+    {
+      "id": "c05-artwork",
+      "kind": "manufacturer_photo",
+      "file": "resources/c05-artwork.png",
+      "locator": "Media pack C05.jpg native samples. Artwork rectangle (352, 548, 2242, 1105), no resizing. Whole-frame geometry and independent check points recorded on c05-native.",
+      "url": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11322_01_rx7900xtx_vaporx_nitro_24gddr6/11322_01_rx7900xtx_nitro_24ggddr6_photo_high_resolution-v2.ashx?v=dbc0e6a8dcc244c28cadc982a2525006",
+      "view": "detail",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 275.3541,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "c05-native"
+      ]
+    },
+    "depth": {
+      "value": 135.75,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "product",
+        "c05-native"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 331.8,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "product",
+        "bracket-perspective",
+        "output-face"
+      ]
+    },
+    "envelopeY": {
+      "value": 72,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "product",
+        "bracket-perspective",
+        "output-face"
+      ]
+    },
+    "envelopeZ": {
+      "value": 151.6,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "product",
+        "bracket-perspective",
+        "output-face"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "PCIE_EDGE",
+      "nodeName": "interface:PCIE_EDGE",
+      "label": "pcie-x16",
+      "family": "pcie-x16",
+      "component": "edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "fan-face",
+        "pcie-reference"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "estimated",
+          "sourceIds": [
+            "fan-face",
+            "pcie-reference"
+          ],
+          "locator": "Nominal full-length x16 connector. Electrical link width reported separately; individual signal assignments and termination on unused lanes are unverified."
+        },
+        "positions": {
+          "value": 164,
+          "status": "nominal",
+          "sourceIds": [
+            "fan-face",
+            "pcie-reference"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 12,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 83,
+              "rows": 1,
+              "columns": 11,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 94,
+              "rows": 1,
+              "columns": 71,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "fan-face",
+            "pcie-reference"
+          ]
+        },
+        "modeledCount": 164,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "fan-face",
+            "pcie-reference"
+          ],
+          "locator": "Nominal full-length x16 connector. Electrical link width reported separately; individual signal assignments and termination on unused lanes are unverified."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-reference"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 11,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-reference"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 71,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-reference"
+            ]
+          },
+          {
+            "name": "keyStep",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-reference"
+            ]
+          },
+          {
+            "name": "boardThickness",
+            "value": 1.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "fan-face"
+            ]
+          },
+          {
+            "name": "plating",
+            "value": 0.015,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "fan-face"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 0.68,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "fan-face"
+            ]
+          },
+          {
+            "name": "padLength",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "fan-face"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          88.68,
+          -0.8,
+          132
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "FAN_SHROUD",
+      "nodeName": "interface:FAN_SHROUD",
+      "label": "graphics-card-hardware",
+      "family": "graphics-card-hardware",
+      "component": "cooling-fans",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "fan-face",
+        "product"
+      ],
+      "outlineOnly": {
+        "reason": "a relief: a board-specific part with no contacts",
+        "upgrade": "none: a relief stays a job connector"
+      },
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "fan-face",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "fan-face",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "missingPositions": [],
+          "numbering": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c01-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": []
+      },
+      "frame": {
+        "positionMm": [
+          162.15,
+          0,
+          61.1
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c01-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c01-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "HEATSINK",
+      "nodeName": "interface:HEATSINK",
+      "label": "graphics-card-hardware",
+      "family": "graphics-card-hardware",
+      "component": "heatsink",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "upper-edge",
+        "product"
+      ],
+      "outlineOnly": {
+        "reason": "a relief: a board-specific part with no contacts",
+        "upgrade": "none: a relief stays a job connector"
+      },
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "upper-edge",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "upper-edge",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "missingPositions": [],
+          "numbering": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": []
+      },
+      "frame": {
+        "positionMm": [
+          161.75,
+          0,
+          59.25
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BACKPLATE",
+      "nodeName": "interface:BACKPLATE",
+      "label": "graphics-card-hardware",
+      "family": "graphics-card-hardware",
+      "component": "vented-backplate",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "backplate",
+        "product"
+      ],
+      "outlineOnly": {
+        "reason": "a relief: a board-specific part with no contacts",
+        "upgrade": "none: a relief stays a job connector"
+      },
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "backplate",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "backplate",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "missingPositions": [],
+          "numbering": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": []
+      },
+      "frame": {
+        "positionMm": [
+          139.8725,
+          -1.6,
+          60.8819
+        ],
+        "quaternion": [
+          0.7071067811865476,
+          0,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          -1,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "HDMI1",
+      "nodeName": "interface:HDMI1",
+      "label": "hdmi-a-receptacle",
+      "family": "hdmi-a-receptacle",
+      "component": "hdmi",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "output-face"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "positions": {
+          "value": 19,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "populated": {
+          "value": 19,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 9,
+              "numbering": "column_major"
+            },
+            {
+              "firstPosition": 19,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "modeledCount": 19,
+        "pin1": {
+          "localMm": [
+            4.5,
+            0.7599999999999998,
+            2.075
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "trapezoid-opening",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "output-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "nominal",
+        "complete": false,
+        "sourceIds": [
+          "output-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "envelopeWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactPitch",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingSideHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingBottomWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "cavityDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueThickness",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueTipRecess",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactProud",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          5.775,
+          6.1428,
+          49.2856
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "HDMI2",
+      "nodeName": "interface:HDMI2",
+      "label": "hdmi-a-receptacle",
+      "family": "hdmi-a-receptacle",
+      "component": "hdmi",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "output-face"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "positions": {
+          "value": 19,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "populated": {
+          "value": 19,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 9,
+              "numbering": "column_major"
+            },
+            {
+              "firstPosition": 19,
+              "rows": 1,
+              "columns": 1,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "modeledCount": 19,
+        "pin1": {
+          "localMm": [
+            4.5,
+            0.7599999999999998,
+            2.075
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "trapezoid-opening",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "output-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "nominal",
+        "complete": false,
+        "sourceIds": [
+          "output-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "envelopeWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactPitch",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingSideHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingBottomWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "cavityDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueThickness",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueTipRecess",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactProud",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          5.775,
+          6.1427,
+          70.3571
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "DP1",
+      "nodeName": "interface:DP1",
+      "label": "displayport-receptacle",
+      "family": "displayport-receptacle",
+      "component": "displayport",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "output-face"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "positions": {
+          "value": 20,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "populated": {
+          "value": 20,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 10,
+              "numbering": "column_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "modeledCount": 20,
+        "pin1": {
+          "localMm": [
+            5.5,
+            0.6499999999999997,
+            3.1950000000000003
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "chamfered-corner",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "output-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "nominal",
+        "complete": false,
+        "sourceIds": [
+          "output-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "envelopeWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "chamferLeg",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactPitch",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "shellWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "flangeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "baseSetback",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "cavityDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueThickness",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueSkirt",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueArmWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueTipRecess",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactProud",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.195,
+          6.1428,
+          91.2142
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "DP2",
+      "nodeName": "interface:DP2",
+      "label": "displayport-receptacle",
+      "family": "displayport-receptacle",
+      "component": "displayport",
+      "matingRole": "receptacle",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "output-face"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "positions": {
+          "value": 20,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "populated": {
+          "value": 20,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 2,
+              "columns": 10,
+              "numbering": "column_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "modeledCount": 20,
+        "pin1": {
+          "localMm": [
+            5.5,
+            0.6499999999999997,
+            3.1950000000000003
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "output-face"
+          ]
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "chamfered-corner",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "output-face"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "nominal",
+        "complete": false,
+        "sourceIds": [
+          "output-face"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "envelopeWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "envelopeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "openingHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "chamferLeg",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactHeight",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactPitch",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "shellWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "flangeDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "baseSetback",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "cavityDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueOffset",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueThickness",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueSkirt",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueArmWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "tongueTipRecess",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactDepth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactLength",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactWidth",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          },
+          {
+            "name": "contactProud",
+            "value": null,
+            "unit": "mm",
+            "status": "unknown",
+            "sourceIds": []
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          7.195,
+          6.1429,
+          112.2857
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "nominal",
+        "sourceIds": [
+          "output-face"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "AUX_1",
+      "nodeName": "interface:AUX_1",
+      "label": "pcie-aux-8pin",
+      "family": "pcie-aux-8pin",
+      "component": "pcie-aux-8pin",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c04-native",
+        "c05-native",
+        "pcie-six"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "positions": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "populated": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 5,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "modeledCount": 8,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "No numbered corner or pin-1 marking resolves in C04 or C05."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "pcie-8pin-keyed-cavities-and-latch",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six",
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 17.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 10,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "open",
+            "value": 3.234,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postSetback",
+            "value": 3.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postLength",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pin",
+            "value": 0.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "chamfer",
+            "value": 0.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "catchWidth",
+            "value": 3.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchRise",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c04-native"
+            ]
+          },
+          {
+            "name": "catchRun",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchInset",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          226.65,
+          3.975,
+          19.65
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "AUX_2",
+      "nodeName": "interface:AUX_2",
+      "label": "pcie-aux-8pin",
+      "family": "pcie-aux-8pin",
+      "component": "pcie-aux-8pin",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c04-native",
+        "c05-native",
+        "pcie-six"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "positions": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "populated": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 5,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "modeledCount": 8,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "No numbered corner or pin-1 marking resolves in C04 or C05."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "pcie-8pin-keyed-cavities-and-latch",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six",
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 17.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 10,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "open",
+            "value": 3.234,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postSetback",
+            "value": 3.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postLength",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pin",
+            "value": 0.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "chamfer",
+            "value": 0.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "catchWidth",
+            "value": 3.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchRise",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c04-native"
+            ]
+          },
+          {
+            "name": "catchRun",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchInset",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          246.45,
+          3.975,
+          19.65
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "AUX_3",
+      "nodeName": "interface:AUX_3",
+      "label": "pcie-aux-8pin",
+      "family": "pcie-aux-8pin",
+      "component": "pcie-aux-8pin",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c04-native",
+        "c05-native",
+        "pcie-six"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "positions": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "populated": {
+          "value": 8,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 5,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six",
+            "product",
+            "c04-native",
+            "c05-native",
+            "pcie-six"
+          ]
+        },
+        "modeledCount": 8,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "No numbered corner or pin-1 marking resolves in C04 or C05."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "pcie-8pin-keyed-cavities-and-latch",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six",
+          "product",
+          "c04-native",
+          "c05-native",
+          "pcie-six"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "rows",
+            "value": 2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 17.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 9.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 10,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "open",
+            "value": 3.234,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postSetback",
+            "value": 3.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "postLength",
+            "value": 4.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "pin",
+            "value": 0.95,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "chamfer",
+            "value": 0.76,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "pcie-six"
+            ]
+          },
+          {
+            "name": "catchWidth",
+            "value": 3.7,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchRise",
+            "value": 1.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c04-native"
+            ]
+          },
+          {
+            "name": "catchRun",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "catchInset",
+            "value": 0.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          266.25,
+          3.975,
+          19.65
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "LIGHTING_SYNC",
+      "nodeName": "interface:LIGHTING_SYNC",
+      "label": "argb-5v-3pin",
+      "family": "argb-5v-3pin",
+      "component": "lighting-sync-header",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c05-native"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "c05-native"
+          ]
+        },
+        "positions": {
+          "value": 4,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "c05-native"
+          ]
+        },
+        "populated": {
+          "value": 3,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "c05-native"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            3
+          ],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "c05-native"
+          ]
+        },
+        "modeledCount": 3,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": [],
+          "locator": "C05 shows the vacant site relative to the paired posts. No electrical numbering is legible."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "argb-missing-position-3",
+        "status": "verified",
+        "sourceIds": [
+          "product",
+          "c05-native",
+          "product",
+          "c05-native"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "rows",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 11.31,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 3.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "postLength",
+            "value": 3.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "pin",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "bodyDepth",
+            "value": 3.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          273.39,
+          1.95,
+          76.07
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SYSTEM_FAN",
+      "nodeName": "interface:SYSTEM_FAN",
+      "label": "fan-header-4p",
+      "family": "fan-header-4p",
+      "component": "system-fan-header",
+      "matingRole": "board_header",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c05-native"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "male_pin",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "Sapphire Assistive System Fan Control and C05 native FAN IN legend above ARGB OUT. The adjacent field is concealed. Position, exposed length, four PWM posts and the mating clearance are estimated; housing key, pin numbering and wiring are unresolved."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "modeledCount": 4,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "Sapphire Assistive System Fan Control and C05 native FAN IN legend above ARGB OUT. The adjacent field is concealed. Position, exposed length, four PWM posts and the mating clearance are estimated; housing key, pin numbering and wiring are unresolved."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "rows",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "cols",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "width",
+            "value": 11.31,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 3.9,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "postLength",
+            "value": 3.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "pin",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "bodyDepth",
+            "value": 3.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          271.4,
+          1.95,
+          91.4
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865475
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          -2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BIOS_SWITCH",
+      "nodeName": "interface:BIOS_SWITCH",
+      "label": "graphics-card-hardware",
+      "family": "graphics-card-hardware",
+      "component": "bios-selector",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "product",
+        "c05-native"
+      ],
+      "outlineOnly": {
+        "reason": "a relief: a board-specific part with no contacts",
+        "upgrade": "none: a relief stays a job connector"
+      },
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "fan-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "product",
+            "c05-native",
+            "product",
+            "fan-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "missingPositions": [],
+          "numbering": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c05-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": []
+      },
+      "frame": {
+        "positionMm": [
+          22.1,
+          0,
+          17.425
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c05-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "CASE_FASTENING_FLANGE",
+      "nodeName": "interface:CASE_FASTENING_FLANGE",
+      "label": "pci-case-retention-flange",
+      "family": "pci-case-retention-flange",
+      "component": "chassis-fastening-flange",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "bracket-perspective",
+        "product"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "bracket-perspective",
+            "product",
+            "bracket-perspective",
+            "output-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "bracket-perspective",
+            "product",
+            "bracket-perspective",
+            "output-face"
+          ]
+        },
+        "layout": {
+          "rows": 0,
+          "columns": 0,
+          "missingPositions": [],
+          "numbering": "row_major",
+          "status": "verified",
+          "sourceIds": [
+            "bracket-perspective",
+            "product",
+            "bracket-perspective",
+            "output-face"
+          ]
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "c02-native"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 11.4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.45,
+            "sourceIds": [
+              "bracket-perspective"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.45,
+            "sourceIds": [
+              "bracket-perspective"
+            ]
+          },
+          {
+            "name": "gauge",
+            "value": 0.85,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.45,
+            "sourceIds": [
+              "bracket-perspective"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          -5.45,
+          28.5,
+          29.15
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c02-native"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "c02-native"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "BUNDLED_CARD_SUPPORT",
+      "nodeName": "interface:BUNDLED_CARD_SUPPORT",
+      "label": "graphics-card-hardware",
+      "accessory": "Separately packaged graphics card support bracket. Shown in a loose illustrative pose.",
+      "family": "graphics-card-hardware",
+      "component": "bundled-card-support",
+      "matingRole": "mount",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "support-bundle",
+        "product"
+      ],
+      "outlineOnly": {
+        "reason": "a relief: a board-specific part with no contacts",
+        "upgrade": "none: a relief stays a job connector"
+      },
+      "contacts": {
+        "gender": {
+          "value": "unknown",
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "positions": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "support-bundle",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "populated": {
+          "value": 0,
+          "status": "verified",
+          "sourceIds": [
+            "support-bundle",
+            "product",
+            "product",
+            "fan-face"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "missingPositions": [],
+          "numbering": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "modeledCount": 0,
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "support-bundle"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": []
+      },
+      "frame": {
+        "positionMm": [
+          136.4,
+          0,
+          152.75
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "support-bundle"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          1,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "support-bundle"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SYNC_TO_CARD",
+      "nodeName": "interface:SYNC_TO_CARD",
+      "label": "argb-5v-3pin",
+      "family": "argb-5v-3pin",
+      "component": "synchronization-cable-end",
+      "matingRole": "cable_plug",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "product",
+        "light-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "The documented cable mates to the measured C05 three-post tail field with site 3 vacant. The plug bores, sprung contacts, wire order and dimensions are estimated."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            3
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "modeledCount": 3,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "The documented cable mates to the measured C05 three-post tail field with site 3 vacant. The plug bores, sprung contacts, wire order and dimensions are estimated."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "argb-missing-position-3",
+        "status": "estimated",
+        "sourceIds": [
+          "product",
+          "light-detail",
+          "product",
+          "light-detail",
+          "c05-native"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "light-detail"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 10.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 11.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "pinWidth",
+            "value": 0.52,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "contactLength",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "setback",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "sites",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "count",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "springThickness",
+            "value": 0.12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "contactGap",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          43,
+          1.55,
+          177.75
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "light-detail"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          -1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "light-detail"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    },
+    {
+      "id": "SYNC_TO_MOTHERBOARD",
+      "nodeName": "interface:SYNC_TO_MOTHERBOARD",
+      "label": "argb-5v-3pin",
+      "family": "argb-5v-3pin",
+      "component": "synchronization-cable-end",
+      "matingRole": "cable_plug",
+      "identityStatus": "estimated",
+      "sourceIds": [
+        "product",
+        "light-detail"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "female_contact",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "The documented cable mates to the measured C05 three-post tail field with site 3 vacant. The plug bores, sprung contacts, wire order and dimensions are estimated."
+        },
+        "positions": {
+          "value": 4,
+          "status": "nominal",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "populated": {
+          "value": null,
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 4,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [
+            3
+          ],
+          "numbering": "segmented",
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ]
+        },
+        "modeledCount": 3,
+        "geometryEvidence": {
+          "status": "estimated",
+          "sourceIds": [
+            "product",
+            "c05-native"
+          ],
+          "locator": "The documented cable mates to the measured C05 three-post tail field with site 3 vacant. The plug bores, sprung contacts, wire order and dimensions are estimated."
+        },
+        "pin1": {
+          "status": "unknown",
+          "sourceIds": []
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "argb-missing-position-3",
+        "status": "estimated",
+        "sourceIds": [
+          "product",
+          "light-detail",
+          "product",
+          "light-detail",
+          "c05-native"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "light-detail"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "width",
+            "value": 10.25,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "height",
+            "value": 3.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "depth",
+            "value": 11.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "pitch",
+            "value": 2.54,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "bore",
+            "value": 1.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "wall",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "pinWidth",
+            "value": 0.52,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "contactLength",
+            "value": 2.1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "setback",
+            "value": 2.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.2,
+            "sourceIds": [
+              "light-detail"
+            ]
+          },
+          {
+            "name": "sites",
+            "value": 4,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "blank",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "count",
+            "value": 3,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "product"
+            ]
+          },
+          {
+            "name": "springThickness",
+            "value": 0.12,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          },
+          {
+            "name": "contactGap",
+            "value": 0.55,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.1,
+            "sourceIds": [
+              "c05-native"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          211.2,
+          1.55,
+          177.75
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "light-detail"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          1,
+          0,
+          2.220446049250313e-16
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "light-detail"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "accessories": [
+    {
+      "id": "lighting-sync-lead",
+      "label": "ARGB synchronization cable",
+      "members": [
+        "SYNC_CABLE_LOOM",
+        "SYNC_TO_CARD",
+        "SYNC_TO_MOTHERBOARD"
+      ],
+      "glb": "output/accessories/lighting-sync-lead.glb",
+      "sha256": "4892244b1e57d80011863ba39144473dba02d039b7f337ba7d3f5672d6b703ac"
+    },
+    {
+      "id": "bundled-card-support",
+      "label": "BUNDLED CARD SUPPORT",
+      "members": [
+        "BUNDLED_CARD_SUPPORT"
+      ],
+      "glb": "output/accessories/bundled-card-support.glb",
+      "sha256": "f0b9ac40c37d629616a43af5dc7fc016973ded3820f053c20a199ea3ffda46cd"
+    }
+  ]
+}

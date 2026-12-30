@@ -1,0 +1,665 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "kingston-kingston-valueram-ddr-400-cl3-512mb-kvr400x64c3a-512",
+  "identity": {
+    "manufacturer": "Kingston",
+    "model": "Kingston ValueRAM DDR-400 CL3 512MB, KVR400X64C3A/512",
+    "revision": null
+  },
+  "coordinateFrame": {
+    "units": "mm",
+    "handedness": "right",
+    "up": "+Y board normal",
+    "origin": "board corner, top surface"
+  },
+  "sources": [
+    {
+      "id": "datasheet",
+      "kind": "manufacturer_drawing",
+      "file": "resources/datasheet.pdf",
+      "locator": "Manufacturer technical sheet for KVR400X64C3A/512: specification, configuration and module dimensions where shown; includes the product-number table on multi-SKU sheets.",
+      "url": "https://www.kingston.com/datasheets/KVR400X64C3A_512.pdf",
+      "license": "restricted"
+    },
+    {
+      "id": "catalog",
+      "kind": "product_catalogue",
+      "file": "resources/catalog.json",
+      "locator": "Manufacturer listing or manufacturer gallery indexed by the exact MPN KVR400X64C3A/512. Refer to the published color and the single versus dual-module retail configuration.",
+      "url": "https://live.icecat.biz/api?shopname=openIcecat-live&lang=en&Brand=Kingston&ProductCode=KVR400X64C3A%2F512",
+      "license": "restricted"
+    },
+    {
+      "id": "front",
+      "kind": "manufacturer_photo",
+      "file": "resources/front.png",
+      "locator": "Manufacturer product-gallery panel 1. g0.png, first crop (0, 0, 830, 301), then tight bounds plus background (56, 62, 779, 248), retained at 723 × 186 pixels.",
+      "url": "https://images.icecat.biz/img/gallery/2a4da4fb2ea5e0a8961a922842976d5293fe67ce.jpg",
+      "view": "front",
+      "license": "restricted"
+    },
+    {
+      "id": "front-albedo",
+      "kind": "editorial_photo",
+      "title": "Appearance texture derived from the Kingston gallery photo",
+      "file": "resources/front-albedo.png",
+      "locator": "Same 723 × 186 pixel grid as front. The gallery caption overlaps x=50–319, y=109–135. For the texture only, this strip samples the corresponding y and package locations about 360 px to the right, with a feathered perimeter. The obscured pixels are estimates. Use the original front receipt for all measurements and comparisons.",
+      "license": "restricted"
+    }
+  ],
+  "dimensions": {
+    "width": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "depth": {
+      "value": 31.75,
+      "unit": "mm",
+      "status": "nominal",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "thickness": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "sourceIds": []
+    },
+    "envelopeX": {
+      "value": 133.35,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeY": {
+      "value": 3.2,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    },
+    "envelopeZ": {
+      "value": 31.75,
+      "unit": "mm",
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ]
+    }
+  },
+  "interfaces": [
+    {
+      "id": "DIMM-EDGE",
+      "nodeName": "interface:DIMM-EDGE",
+      "label": "ddr1-dimm",
+      "family": "ddr1-dimm",
+      "component": "card-edge",
+      "matingRole": "card_edge",
+      "identityStatus": "verified",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "contacts": {
+        "gender": {
+          "value": "edge_pad",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front"
+          ]
+        },
+        "positions": {
+          "value": 184,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front"
+          ]
+        },
+        "populated": {
+          "value": 184,
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front"
+          ]
+        },
+        "layout": {
+          "rows": null,
+          "columns": null,
+          "segments": [
+            {
+              "firstPosition": 1,
+              "rows": 1,
+              "columns": 52,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 53,
+              "rows": 1,
+              "columns": 40,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 93,
+              "rows": 1,
+              "columns": 52,
+              "numbering": "row_major"
+            },
+            {
+              "firstPosition": 145,
+              "rows": 1,
+              "columns": 40,
+              "numbering": "row_major"
+            }
+          ],
+          "missingPositions": [],
+          "numbering": "segmented",
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front",
+            "datasheet",
+            "front"
+          ]
+        },
+        "modeledCount": 184,
+        "pin1": {
+          "localMm": [
+            60.31999999999999,
+            -0.652,
+            -0.1
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "datasheet",
+            "front"
+          ],
+          "locator": "Kingston p.1 Fig.1 lower elevation marks 1 beside the outer bore on the 52-land bank. With the gallery facing the viewer and fingers down, this bore is at the right (+X) and pad 1 faces away (−Y). The contact-sheet ring projects that reverse-face pad onto front."
+        },
+        "pinout": {
+          "status": "unknown",
+          "sourceIds": [],
+          "pins": []
+        }
+      },
+      "polarization": {
+        "code": "ddr1-dimm-key",
+        "status": "verified",
+        "sourceIds": [
+          "datasheet",
+          "front",
+          "datasheet",
+          "front"
+        ]
+      },
+      "electrical": {},
+      "geometry": {
+        "status": "estimated",
+        "complete": false,
+        "sourceIds": [
+          "datasheet"
+        ],
+        "omittedFeatures": [],
+        "criticalDimensions": [
+          {
+            "name": "pitch",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "shortSpan",
+            "value": 49.53,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "longSpan",
+            "value": 64.77,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "keyStep",
+            "value": 6.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "padWidth",
+            "value": 1,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.05,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "padFilm",
+            "value": 0.018,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "laminateFilm",
+            "value": 0.008,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "tipSetback",
+            "value": 0.2,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "cardThickness",
+            "value": 1.27,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "cardWidth",
+            "value": 133.35,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "edgeDepth",
+            "value": 2.5,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "keyFromBrandLeft",
+            "value": 60.05,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "keyWidth",
+            "value": 1.8,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          },
+          {
+            "name": "cornerRadius",
+            "value": 0.6,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0.15,
+            "sourceIds": [
+              "front"
+            ]
+          },
+          {
+            "name": "keyToLongPad",
+            "value": 2.175,
+            "unit": "mm",
+            "status": "estimated",
+            "toleranceMm": 0,
+            "sourceIds": [
+              "datasheet"
+            ]
+          }
+        ]
+      },
+      "frame": {
+        "positionMm": [
+          66.675,
+          -0.635,
+          30.5
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "datasheet"
+        ]
+      },
+      "insertion": {
+        "outwardNormal": [
+          0,
+          0,
+          1
+        ],
+        "status": "estimated",
+        "sourceIds": [
+          "datasheet"
+        ]
+      },
+      "keepOut": {
+        "status": "unknown",
+        "sourceIds": [],
+        "volumes": []
+      },
+      "checks": []
+    }
+  ],
+  "claims": {
+    "mechanicalFit": "unknown",
+    "assemblyReady": false
+  },
+  "facts": [
+    {
+      "id": "kit-module-quantity",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "DIMMs supplied per retail SKU",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "module-capacity-gb",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Capacity of each supplied DIMM, GB",
+      "value": 0.5,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "kit-capacity-gb",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Total retail memory capacity, GB",
+      "value": 0.5,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "modeled-quantity",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "DIMMs represented by this GLB",
+      "value": 1,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "memory-technology",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "DRAM module generation and desktop form factor",
+      "value": "DDR UDIMM",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "transfer-rate",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Advertised data rate, MT/s",
+      "value": 400,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "cas-latency",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "CAS latency at advertised data rate, cycles",
+      "value": 3,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "contact-count",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Total contact fingers across both faces",
+      "value": 184,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog"
+      ],
+      "locator": "Exact-SKU heading/specification or ordering table and associated product record.",
+      "conditions": "1 independently insertable module(s) supplied. A compatible motherboard and the specified memory mode are required for the rated speed."
+    },
+    {
+      "id": "envelope-length",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Module length mm",
+      "value": 133.35,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Kingston p.1 Fig.1, lower dimensioned elevation. The gallery outline is consistent with this configuration.",
+      "conditions": "Kingston states that the DRAM combination or module height may vary under this part number."
+    },
+    {
+      "id": "envelope-height",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Module height mm",
+      "value": 31.75,
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Kingston p.1 Fig.1, lower dimensioned elevation. The gallery outline is consistent with this configuration.",
+      "conditions": "Kingston states that the DRAM combination or module height may vary under this part number."
+    },
+    {
+      "id": "envelope-thickness",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Overall fitted thickness mm",
+      "value": 3.2,
+      "status": "estimated",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "The front gallery and both Figure 1 elevations show the board face-on. The 3.20 mm fitted estimate comprises a 1.27 mm board and 0.965 mm package relief on each face.",
+      "conditions": "No section or oblique image establishes the fitted thickness."
+    },
+    {
+      "id": "module-configuration",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Layout depicted in this asset",
+      "value": "Eight memory packages per broad face, two groups of four. The gallery wordmark is product-image artwork.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "catalog",
+        "front"
+      ],
+      "locator": "Eight visible packages, two-surface count corroborated by the sixteen-component datasheet description.",
+      "conditions": "Manufacturer permits PCB height or DRAM combinations to vary within this part number."
+    },
+    {
+      "id": "rear-appearance",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Rear face printing and exact embossing",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "datasheet"
+      ],
+      "locator": "The product record has one gallery view. Kingston Fig.1 depicts the opposite TSOP bank in outline and supplies no color, print, or profile view.",
+      "conditions": "Reverse printing, precise package offsets and gloss remain unresolved."
+    },
+    {
+      "id": "physical-pin-one",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Location of the labelled first land",
+      "value": "Outer land of the 52-pad bank on the reverse of front, at the gallery-right bore.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Kingston p.1 Fig.1, numeral 1 in the lower elevation. Mirror the elevation horizontally with the fingers down to align the 73.30 mm long-bank end with the gallery.",
+      "conditions": "The front contact-sheet marker shows the projection through the board. The referenced land is on the far face."
+    },
+    {
+      "id": "contact-numbering",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Identification of the remaining physical sites and electrical signals",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "datasheet",
+        "front"
+      ],
+      "locator": "Kingston Fig.1 labels position 1, shows the banks and gives the land dimensions. The p.1 description gives the total of 184. Neither source labels the remaining pads individually or assigns signals.",
+      "conditions": "Physical indices increase along the 52 then 40 lands on each face, starting the second face opposite pad 1. The contract exports the segmented physical layout together with its indexing. Only position 1 has a printed number in the drawing. Signal pinout is unknown."
+    },
+    {
+      "id": "edge-profile",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Nominal mating-edge geometry in mm",
+      "value": "Four side cuts, 4.00 high × 3.00 deep, centred 10.00 and 17.80 above insertion. The key is 1.80 wide × 3.80 deep, centred 73.30 from the pin-1 end.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kingston p.1 Fig.1, lower elevation and enlarged details at bottom left and right.",
+      "conditions": "In the gallery orientation the key is 60.05 mm from the left end. Round-ended cuts are represented with polygonal arcs."
+    },
+    {
+      "id": "plated-lands",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Plated land dimensions in mm",
+      "value": "Width 1.000 ± 0.050, pitch 1.270, edge setback 0.20 ± 0.15, upper edge 2.50 above insertion.",
+      "status": "documented",
+      "sourceIds": [
+        "datasheet"
+      ],
+      "locator": "Kingston p.1 Fig.1, lower centre detail. The lower left detail dimensions the land-centre step across the key at 6.350 mm.",
+      "conditions": "Table entries with zero tolerance represent drawing nominals for which Kingston gives no tolerance. Plating film thickness is estimated."
+    },
+    {
+      "id": "gallery-artwork",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Surface hidden under the gallery caption",
+      "value": "Appearance estimated from the corresponding part of the unobscured bank in the same photo.",
+      "status": "estimated",
+      "sourceIds": [
+        "front",
+        "front-albedo"
+      ],
+      "locator": "Original front at x=50–319, y=109–135 px. The overlay crosses package resin, lead rows and solder mask. The texture uses the right bank at the same height, about 360 px across.",
+      "conditions": "Exact marks and board finish under the letters are unknown. The original front supplies the registration, structural measurements and reference on the comparison sheets."
+    },
+    {
+      "id": "upper-left-leaded-package",
+      "subject": "KVR400X64C3A/512",
+      "predicate": "Identity and height of the small fitted front package",
+      "value": null,
+      "status": "unknown",
+      "sourceIds": [
+        "front",
+        "datasheet"
+      ],
+      "locator": "Original front, body at about [20,25]–[35.5,47] px with four leads above and four below. The description on Kingston p.1 identifies the SDRAMs and does not identify this package.",
+      "conditions": "The body and leads are fitted visual detail. Heights and the bends of the TSOP leads are estimates from the broad-face photo."
+    }
+  ]
+}

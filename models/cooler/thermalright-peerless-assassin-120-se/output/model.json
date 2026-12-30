@@ -1,0 +1,28 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "cooler",
+    "version": "0.2.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      -8,
+      -8,
+      -66
+    ],
+    "max": [
+      153,
+      157,
+      152
+    ]
+  },
+  "encoding": "gzip"
+}

@@ -1,0 +1,40 @@
+{
+  "glb": "output/model.glb",
+  "units": "metres",
+  "layers": {
+    "appearance": [
+      "visual-details"
+    ],
+    "interfaces": [
+      "interfaces"
+    ]
+  },
+  "report": "output/report.json",
+  "generator": {
+    "id": "case",
+    "version": "1.0.0"
+  },
+  "bodyBoundsMm": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      175,
+      368,
+      420
+    ]
+  },
+  "cableNotes": {
+    "USB3_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "USB2_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "AUDIO_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "POWER_SW_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "HDD_LED_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "POWER_LED_POS": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "POWER_LED_NEG": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown.",
+    "FAN_POWER_LEAD": "Flying cable laid along the lower front-side volume for illustration. The harness endpoint can move; deployed routing and length measured in this case are unknown."
+  },
+  "encoding": "gzip"
+}
